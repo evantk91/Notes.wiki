@@ -58,4 +58,9 @@
 * Handle Feedback
   * reply back with comments about what you appreciated or learned from the feedback
   * resubmit the challenge with the applied feedback
-  * don't become defensive  
+  * don't become defensive
+##Technical Interview Tips
+* Admit When You Don't Know Something
+  * compare it to something you do know
+  * be honest and admit you don't know
+  * "I'm sorry, I don't know the answer to that, but I'll take some time to learn about it after this interview" 
