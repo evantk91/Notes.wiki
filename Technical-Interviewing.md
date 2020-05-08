@@ -21,3 +21,10 @@
 * Pair Programming
   * gauge how you solve problems, how you communicate, and how easy it is to work with 
   you
+  * feel comfortable Googling anything you need to
+  * typically 30-60 minutes
+## In-Person Technical Interviews
+* Trivia
+* Whiteboarding/Pair Programming
+  * want to see working through a solution and communicating effectively
+  * be vocal, candidates don't talk enough in technical interviews
