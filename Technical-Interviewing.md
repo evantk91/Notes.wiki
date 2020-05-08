@@ -12,3 +12,10 @@
   * Trivia
   * Whiteboarding
   * Pair-programming
+## Code Challenges
+* build a feature or application within an allotted time
+* case studies
+* typically comes with a set of instructions, some acceptance criteria, specified due date
+## Technical Phone Screens
+* Trivia
+* Pair Programming
