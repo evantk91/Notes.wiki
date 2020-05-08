@@ -28,3 +28,34 @@
 * Whiteboarding/Pair Programming
   * want to see working through a solution and communicating effectively
   * be vocal, candidates don't talk enough in technical interviews
+##Code Challenge Best Practices.
+* immediately spend one hour on it
+  * understand the directions
+  * APIs/data sources still work
+  * clarify any issues early one and reach out to your point of contact
+* manage expectations
+  * keep it simple
+  * know deadlines
+  * complete the challenge as if it were a real client assignment
+* Deadlines
+  * 3 - 7 days is common
+  * if they ask you to come up with a deadline, spend an hours to work on the challenge, think about how long it might take to finish, and double that number
+  * do not spend more than 7 days on a challenge
+* Doing the work
+  * gathering requirements, research/analysis, implementing features/methods, testing, interacting with people
+  * group multiple questions in one message
+  * be diligent, thoughtful and deliver on time
+* Pay attention to details
+  * keep a sensible Git log
+  * follow single responsibility principle
+* Alert employers of unexpected issues
+* Submission
+  * test it thoroughly
+  * show it to a friend
+  * make sure your submission satisfies all the minimum requirements
+  * provide a narrative on your process
+  * record it
+* Handle Feedback
+  * reply back with comments about what you appreciated or learned from the feedback
+  * resubmit the challenge with the applied feedback
+  * don't become defensive  
