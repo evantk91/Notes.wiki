@@ -19,3 +19,5 @@
 ## Technical Phone Screens
 * Trivia
 * Pair Programming
+  * gauge how you solve problems, how you communicate, and how easy it is to work with 
+  you
