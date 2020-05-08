@@ -59,8 +59,16 @@
   * reply back with comments about what you appreciated or learned from the feedback
   * resubmit the challenge with the applied feedback
   * don't become defensive
-##Technical Interview Tips
+## Technical Interview Tips
 * Admit When You Don't Know Something
   * compare it to something you do know
   * be honest and admit you don't know
-  * "I'm sorry, I don't know the answer to that, but I'll take some time to learn about it after this interview" 
+  * "I'm sorry, I don't know the answer to that, but I'll take some time to learn about it after this interview"
+* What to do if you make a mistake
+  * stay calm and maintain your composure
+  * admit that you dont know something
+  * dont be afraid of asking for clarification 
+* Have fun with it
+  * treat technical interviews as if you are already on the team
+  * ask questions as if you in a group project
+  * treat as if you are already on a team
