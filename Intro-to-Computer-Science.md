@@ -12,4 +12,17 @@
     `}`
     `return !!matches`
   `}`
+
+## Big O notation
+* asymptotic time complexity - as n approaches infinity
+* binary search divides the dataset with each attempt to find a match
+* time complexity is in terms of the leading exponent of our formula
+* upper asymptotic bound
+* multiply the big O of the function by n for each nested loop
+* take the runtime of built-in functions into account
+
+## Recursion
+* functions that call themselves
+* function has a stopping point called the base case
+* choose an example, solve the example and reword our solution using our function. Then find the base case.
  
