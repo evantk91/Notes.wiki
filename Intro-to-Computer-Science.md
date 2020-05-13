@@ -20,6 +20,7 @@
 * upper asymptotic bound
 * multiply the big O of the function by n for each nested loop
 * take the runtime of built-in functions into account
+* amortized time - the worst case happens every once in a while, but once it happens, it won't happen again for a long time
 
 ## Recursion
 * functions that call themselves
