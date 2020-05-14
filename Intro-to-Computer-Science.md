@@ -27,4 +27,10 @@
 * functions that call themselves
 * function has a stopping point called the base case
 * choose an example, solve the example and reword our solution using our function. Then find the base case.
+
+## Sorting Algorithms
+* certain problems become easier when collection is sorted (binary search)
+* Insertion Sort - find the minimum of an array, remove the minimum, then find the minimum of the remaining (big O - O(N^2)
+* Note: Good developers don't lean on their intelligence, they lean on their process
+* 
  
