@@ -30,7 +30,11 @@
 
 ## Sorting Algorithms
 * certain problems become easier when collection is sorted (binary search)
-* Insertion Sort - find the minimum of an array, remove the minimum, then find the minimum of the remaining (big O - O(N^2)
+* Insertion Sort - find the minimum of an array, remove the minimum, then find the minimum of the remaining (big O - O(N^2))
 * Note: Good developers don't lean on their intelligence, they lean on their process
-* 
+* Merge Sort (sorted arrays):
+  * producing one sorted array from two sorted arrays
+  * compare first elements of both arrays, remove smaller of the two and store in sorted array
+  * once one of the arrays is empty, concatenate the remaining from the other array
+  * big O is the sum of the lengths of the two arrays 
  
