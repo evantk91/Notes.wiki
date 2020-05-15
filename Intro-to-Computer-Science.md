@@ -40,5 +40,11 @@
 
 ## Data Structures
 * arrays
-  * space is allocated in memory for the array, variable points to the address in memory, fixed amount is allocated for each element 
+  * space is allocated in memory for the array, variable points to the address in memory, fixed amount is allocated for each element
+  * to retrieve elements, the address is accessed and the element is accessed based on bits allocated to each element
+ * adding or removing elements to the end of the array is of time complexity O(1), adding or removing elements from the beginning of the array is O(N) since it involves reallocating memory
+ * arrays rely on using contiguous locations in memory, which can result in space running out and copying the array to a new memory location
+* linked lists
+
+
  
