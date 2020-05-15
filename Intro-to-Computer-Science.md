@@ -36,5 +36,9 @@
   * producing one sorted array from two sorted arrays
   * compare first elements of both arrays, remove smaller of the two and store in sorted array
   * once one of the arrays is empty, concatenate the remaining from the other array
-  * big O is the sum of the lengths of the two arrays 
+  * big O is the sum of the lengths of the two arrays
+
+## Data Structures
+* arrays
+  * space is allocated in memory for the array, variable points to the address in memory, fixed amount is allocated for each element 
  
