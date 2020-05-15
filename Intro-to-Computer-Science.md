@@ -45,6 +45,12 @@
   * adding or removing elements to the end of the array is of time complexity O(1), adding or removing elements from the beginning of the array is O(N) since it involves reallocating memory
   * arrays rely on using contiguous locations in memory, which can result in space running out and copying the array to a new memory location
 * linked lists
+  * stores data associated with each element and a point to an address in memory (node)
+  * each node can be anywhere in memory and the previous node knows the address
+  * nodes can be represented in javascript as an array and the linked list as a collection
+  * adding an element to a linked list involves finding the node at the location where the new element is inserted. Determining where this node points to, changing the new node to this location and having the node point to the new node (The time cost is the index where the node is added rather than the length of the linked list/array)
+  * linked lists are less costly for frequently changing data  
+
 
 
  
