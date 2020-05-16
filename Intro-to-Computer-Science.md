@@ -55,7 +55,15 @@
   * root node is the only node without a parent
   * recursive data structure
   * binary search tree:
-    *   
+    * nodes can have no more than two children
+    * each left child node is than than its parent and each right node is more than the parent node
+    * trees hold data in one direction, each parent knows about its children (directed tree)
+    * each node has its own data, its right child, and its left child
+    * Add node to a tree:
+      1. Take the number we are looking to insert and starting at the root node, compare against current node
+      2. We look at the left or right depending on whether the new node is smaller or larger
+      3. If there is no existing node, we insert the node. Otherwise, we go through the process of comparing again
+    
 
 
 
