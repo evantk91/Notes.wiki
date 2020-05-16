@@ -50,7 +50,12 @@
   * nodes can be represented in javascript as an array and the linked list as a collection
   * adding an element to a linked list involves finding the node at the location where the new element is inserted. Determining where this node points to, changing the new node to this location and having the node point to the new node (The time cost is the index where the node is added rather than the length of the linked list/array)
   * linked lists are less costly for frequently changing data
-* Trees  
+* Trees
+  * connects parent-child node relationship
+  * root node is the only node without a parent
+  * recursive data structure
+  * binary search tree:
+    *   
 
 
 
