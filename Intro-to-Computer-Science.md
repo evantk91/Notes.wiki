@@ -63,6 +63,12 @@
       1. Take the number we are looking to insert and starting at the root node, compare against current node
       2. We look at the left or right depending on whether the new node is smaller or larger
       3. If there is no existing node, we insert the node. Otherwise, we go through the process of comparing again
+ * Graphs
+   * pairwise connections between items
+   * points(vertices) and edges(lines)
+   * edges can be directed or undirected
+   * a graph can also be cyclic
+   *
     
 
 
