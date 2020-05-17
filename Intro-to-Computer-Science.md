@@ -68,7 +68,9 @@
    * points(vertices) and edges(lines)
    * edges can be directed or undirected
    * a graph can also be cyclic
-   *
+   * graph is recursive - consisting of components
+   * Breath First Approach:
+     * Queue - data structure where we add and remove elements. elements only get added to the back of the queue and only gets removed if it was the first element added to the queue
     
 
 
