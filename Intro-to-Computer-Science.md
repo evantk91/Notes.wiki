@@ -80,6 +80,9 @@
 ## Hashes
  * supports key based lookup
  * cost is O(1) once we know where to look
+ * a hash function is used to determine where to place an element and associated data. The information in the key also determines where to retrieve data.
+ * if a slot is already filled, we run into a collision. Using separate chaining, the data is stored in a linked list.
+ * choose a hash function that minimizes the chance of collision
 
 
 
