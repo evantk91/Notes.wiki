@@ -71,7 +71,8 @@
    * graph is recursive - consisting of components
    * Breath First Approach:
      * Queue - data structure where we add and remove elements. elements only get added to the back of the queue and only gets removed if it was the first element added to the queue
-    
+    * start at a given vertex and mark it as visited
+    * visit adjacent vertices and add it to the queue. A vertex is marked as explored if all of its adjacent vertices have been visited.
 
 
 
