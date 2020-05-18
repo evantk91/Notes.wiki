@@ -77,6 +77,9 @@
      * push on until a dead end is reached
      * start at a given vertex, every time we visit a vertex we place it on a stack (last in first out)
      * explore every line fully then backtrack to explore other lines
+## Hashes
+ * supports key based lookup
+ * cost is O(1) once we know where to look
 
 
 
