@@ -21,3 +21,17 @@ my_dict = {'a': 'jill', 'b': 'tom', 'c': 'tim'}
 for key in my_dict:
   print(key + ', ' + my_dict[key])
 ```
+
+## Conditional Statements
+
+* keywords: if, else, elif
+* comparison operators: >, <, ==
+```
+num = 5
+if num < 5:
+    print('The number is smaller than 5.')
+elif num == 5:
+    print('The number equals 5.')
+else:
+    print('The number is greater than 5.')
+```
