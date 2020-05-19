@@ -35,3 +35,14 @@ elif num == 5:
 else:
     print('The number is greater than 5.')
 ```
+* conditional statements can be also used to check if an element exists in an array
+
+```
+def when_offered(courses, course):
+    semesters = []
+    for semester in courses:
+        if course in courses[semester]:
+            semesters.append(semester)
+
+    return semesters 
+```
