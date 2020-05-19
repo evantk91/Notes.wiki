@@ -8,4 +8,16 @@ my_list = [0, 1, 2, 3, 4, 5]
 
 for item in my_list:
   print('The value of item is: ' + str(item))
+
+for i, value in enumerate(my_list):
+  print('The index value is: ' + str(i) + '. The value at i is: ' + str(value))
+
+i = 0
+while(i < 10):
+  print(i)
+  i += 1
+
+my_dict = {'a': 'jill', 'b': 'tom', 'c': 'tim'}
+for key in my_dict:
+  print(key + ', ' + my_dict[key])
 ```
