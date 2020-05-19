@@ -1,1 +1,2 @@
 * [Computer Science](https://github.com/evantk91/Notes/wiki/Computer-Science)
+* [Python](https://github.com/evantk91/Notes/wiki/Python)
