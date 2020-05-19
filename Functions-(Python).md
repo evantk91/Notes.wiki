@@ -25,7 +25,7 @@ my_gen = all_even()
 for i in range(5):
     print(next(my_gen())
 ```
-* Sudoku Checker
+* Example - Sudoku Checker
   * write a function that checks sudoku squares for correctness
   * a valid sudoku square satisfies two properties:
     * Each column of the square contains each of the whole numbers from 1 to n exactly once
