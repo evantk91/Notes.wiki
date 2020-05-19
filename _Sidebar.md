@@ -1,1 +1,1 @@
-* Javascript
+* Computer Science
