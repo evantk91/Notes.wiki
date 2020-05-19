@@ -1,1 +1,1 @@
-* Computer Science
+* [Computer Science](https://github.com/evantk91/Notes/wiki/Computer-Science)
