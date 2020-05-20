@@ -12,3 +12,20 @@ Thus, sorting the elements in the array takes O(s*a log a)
 
 Thus, the total runtime is O(a*s(log a + log s))
 ```
+2. The following code sums the values of all the nodes in a balanced binary search tree:
+```
+int sum(Node node) {
+    if (node == null) {
+        return 0;
+    }
+    return sum(node.left) + node.value + sum(node.right)
+}
+```
+What is its runtime?
+```
+This code touches each node in the tree once and does a constant amount of work with each touch. Thus, the runtime is O(N)
+
+This is a recursive function. The runtime of a recursive function is O(2^D) where D is depth.
+
+What is the depth? The depth of a binary search tree is log N. Thus, the runtime is O(N).
+```
