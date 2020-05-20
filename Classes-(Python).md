@@ -12,3 +12,7 @@ class Person:
     def getName(self):
         return self.person_name
 ```
+To create an instance,
+```
+bob = Person('Bob', 32)
+```
