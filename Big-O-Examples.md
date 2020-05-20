@@ -1,4 +1,4 @@
-* Suppose we have an algorithm that took an array of strings, sorted each string, and then sorted the full array. What would the runtime be?
+1. Suppose we have an algorithm that took an array of strings, sorted each string, and then sorted the full array. What would the runtime be?
 ```
 Let s be the length of the longest string
 Let a be the length of the array
