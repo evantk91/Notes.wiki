@@ -57,3 +57,5 @@ while date1 is before date2:
     date1 = advance to next day
     days += 1
 ```
+* Develop a simple mechanical solution
+* Don't optimize prematurely
