@@ -43,3 +43,11 @@ function isPrime(int n) {
     return true;
 }
 ```
+Solution:
+```
+The work inside the loop is constant. Therefore, we just need to know how many iterations the loop runs.
+
+It is not N. The loop only needs to go up to the square root of N since if it is divisible by a number greater than the square root then it is divisible by a number less than the square root.
+
+Therefore, the runtime is O(sqrt(N))
+```
