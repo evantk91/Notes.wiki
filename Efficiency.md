@@ -20,6 +20,12 @@
 * Multi-Part Algorithms
   * When do we multiply runtimes? If algorithm is in the form "do this each time you do that"
   * When do we add runtimes? If algorithm is in the form "do this, then after you are done, do that"
-    
+* Amortized Time Cost
+  * when worst case happens once in a while
+  * Once the worst case does happen it wont happen again for a long time
+  * Time cost is "amortized" and does not have to be accounted for
+* Common Runtimes
+  * O(log N) - when the number of elements considered get halved each time (binary search)
+  * recursive functions - with B branches and N depth, O(B^N)
 * time complexity is in terms of the leading exponent of our formula
 * also referred to as the _order_ of the algorithm
