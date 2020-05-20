@@ -32,3 +32,14 @@ where D is depth.
 What is the depth? The depth of a binary search tree is log N. 
 Thus, the runtime is O(N).
 ```
+3. What is the time complexity of the following:
+```
+function isPrime(int n) {
+    for(int x = 2; x * x <= n; x++) {
+        if(n % x == 0) {
+            return false;
+        }
+    }
+    return true;
+}
+```
