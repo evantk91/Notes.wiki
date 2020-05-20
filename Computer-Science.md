@@ -1,1 +1,1 @@
-* Efficiency and Big O Notation
+* [Efficiency and Big O Notation](https://github.com/evantk91/Notes/wiki/Efficiency)
