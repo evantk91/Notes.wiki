@@ -51,3 +51,17 @@ It is not N. The loop only needs to go up to the square root of N since if it is
 
 Therefore, the runtime is O(sqrt(N))
 ```
+4. The following code prints all Fibonacci numbers from 0 to n. What is its time complexity?
+```
+void allFib(int n) {
+    for (int i = 0; i < n; i++) {
+        System.out.println(i + ":" + fib(i));
+    }
+}
+
+int fib(int n) {
+    if (n <= 0) return 0;
+    else if (n == 1) return 1;
+    return fib(n - 1) + fib(n - 2);
+}
+```
