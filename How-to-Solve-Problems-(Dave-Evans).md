@@ -193,3 +193,11 @@ def test():
    assert daysBetweenDates(2013, 1, 1, 2014, 1, 1) == 365
    print "Test finished"
 ```
+## Conclusion
+* Problem Solving Steps:
+  * Dont Panic!
+  * What are the inputs?
+  * What are the outputs?
+  * Work through some examples by hand
+  * Simple mechanical solution
+  * Develop a solution incrementally and test as we go (thin vertical slices)
