@@ -104,3 +104,4 @@ def daysBetweenDates(year1, month1, day1, year2, month2, day2):
       days += 1
    return days
 ```
+* This allows for the case when the dates are equal, but excludes all cases when date 2 is before date 1
