@@ -1,1 +1,14 @@
 * allows functions and related data to be grouped together
+* self is used to reference a class's own variables and functions within the class definition
+```
+class Person:
+    def __init__(self, name, age):
+        self.person_name = name
+        self.person_age = age
+ 
+    def birthday(self):
+        self.person_age += 1
+
+    def getName(self):
+        return self.person_name
+```
