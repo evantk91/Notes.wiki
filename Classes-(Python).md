@@ -16,3 +16,4 @@ To create an instance,
 ```
 bob = Person('Bob', 32)
 ```
+Public class variables can be accessed. To make class variables private, we could put double underscores in front of the variable: __person_age
