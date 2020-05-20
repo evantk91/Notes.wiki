@@ -70,3 +70,19 @@ def nextDay(year, month, day):
       else:
          return year + 1, 1, 1
 ```
+* we are making progress!
+  * write small bits of code and test them
+  * know what they do
+
+* Lets define daysBetweenDates using nextDay. Lets do this before refining nextDay
+```
+def dateIsBefore(year1, month1, day1, year2, month2, day2):
+   if year1 < year2:
+      return true
+   if year1 == year2:
+      if month1 < month2:
+         return True
+      if month1 == month2:
+         return day1 < day2
+   return False
+```
