@@ -29,3 +29,4 @@
   * recursive functions - with B branches and N depth, O(B^N)
 * time complexity is in terms of the leading exponent of our formula
 * also referred to as the _order_ of the algorithm
+* Deep comprehension is important. You can't rely on memorizing common runtimes.
