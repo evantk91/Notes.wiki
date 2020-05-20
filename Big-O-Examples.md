@@ -65,3 +65,21 @@ int fib(int n) {
     return fib(n - 1) + fib(n - 2);
 }
 ```
+Solution:
+```
+many will rush to conclude that its O(n * 2^n)
+
+The error is n is changing.
+
+Lets walk through each call,
+    fib(1) => 2 ^ 1
+    fib(2) => 2 ^ 2
+    fib(3) => 2 ^ 3
+    fib(4) => 2 ^ 4
+    ...
+    fib(n) => 2 ^ n
+
+2 + 2 ^ 2 + 2 ^ 3 + 2 ^ 4 + ... + 2 ^ n = 2 ^ (n + 1) - 2
+
+Thus, the runtime is O(2 ^ n)
+```
