@@ -109,3 +109,26 @@ def daysBetweenDates(year1, month1, day1, year2, month2, day2):
 ## Dealing with Real World Complexity
 * we need to add the real world complexity that all months dont have the same number of days
 * we solved the majority of the problem and now need to address this
+* we start with a stub daysInMonth function that returns 30 days for all months
+```
+def daysInMonth(year, month)
+   return 30
+
+def nextDay(year, month, day):
+   if day < daysInMonth(year, month):
+      return year, month, day + 1
+   else:
+      if month < 12:
+         return year, month + 1, 1
+      else:
+         return year + 1, 1, 1
+```
+* write test cases to test the functions:
+```
+def test():
+   assert daysBetweenDates(2013, 1, 1, 2013, 1, 1) == 0
+   assert daysBetweenDates(2013, 1, 1, 2013, 1, 2) == 1
+   assert nextDay(2013, 1, 1) == (2013, 1, 2)
+   assert nextDay(2013, 4, 30) == (2013, 5, 1)
+   assert nextDay(2012, 12, 31) == (2013, 1, 1)
+```
