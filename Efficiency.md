@@ -11,7 +11,7 @@
 * different lines of code may demand different numbers of operations
 ## Big O notation
 * asymptotic time complexity - as n approaches infinity
-* _worst case_ efficiency is often the most important
+* _worst case_ efficiency is often the most important (best case, average case, worst case should be specified during an interview)
 * nested loops - multiply the time complexity by n for each nested loop
 * time complexity is in terms of the leading exponent of our formula
 * also referred to as the _order_ of the algorithm
