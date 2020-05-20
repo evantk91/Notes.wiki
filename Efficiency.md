@@ -1,0 +1,24 @@
+## Time Complexity
+* how long does a procedure take to run
+* count how many lines of code are run
+* time cost varies with the size of the input
+```
+function stringIncludes(word, letter) {
+    let matches;
+    for(let i = 0; i < word.length; i++) {
+      if(word[i] === letter) {
+        matches = true
+      }
+    }
+    return !!matches`
+  }
+```
+## Big O notation
+* asymptotic time complexity - as n approaches infinity
+* binary search divides the dataset with each attempt to find a match
+* time complexity is in terms of the leading exponent of our formula
+* upper asymptotic bound
+* multiply the big O of the function by n for each nested loop
+* take the runtime of built-in functions into account
+* amortized time - the worst case happens every once in a while, but once it happens, it won't happen again for a long time
+* deep comprehension and derivation is important rather than memorizing common runtimes
