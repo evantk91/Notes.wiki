@@ -23,9 +23,12 @@ int sum(Node node) {
 ```
 What is its runtime?
 ```
-This code touches each node in the tree once and does a constant amount of work with each touch. Thus, the runtime is O(N)
+This code touches each node in the tree once and does a constant amount of work 
+with each touch. Thus, the runtime is O(N)
 
-This is a recursive function. The runtime of a recursive function is O(2^D) where D is depth.
+This is a recursive function. The runtime of a recursive function is O(2^D) 
+where D is depth.
 
-What is the depth? The depth of a binary search tree is log N. Thus, the runtime is O(N).
+What is the depth? The depth of a binary search tree is log N. 
+Thus, the runtime is O(N).
 ```
