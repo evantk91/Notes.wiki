@@ -85,4 +85,22 @@ def dateIsBefore(year1, month1, day1, year2, month2, day2):
       if month1 == month2:
          return day1 < day2
    return False
+
+def daysBetweenDates(year1, month1, day1, year2, month2, day2):
+   days = 0
+   while dateIsBefore(year1, month1, day1, year2, month2, day2):
+      year1, month1, day1 = nextDay(year1, month1, day1)
+      days += 1
+   return days
+```
+* Program defensively: what do we do if an input is invalid? What should happen if date 1 is not before date 2?
+* Lets add an assertion to the code to catch invalid inputs:
+```
+def daysBetweenDates(year1, month1, day1, year2, month2, day2):
+   assert not dateIsBefore(year2, month2, day2, year1, month1, day1)
+   days = 0
+   while dateIsBefore(year1, month1, day1, year2, month2, day2):
+      year1, month1, day1 = nextDay(year1, month1, day1)
+      days += 1
+   return days
 ```
