@@ -38,3 +38,6 @@ Return a number giving the number of days between the first date and the second 
   * ...
 
 ## Solving the problem: pseudocode
+```
+days = 
+```
