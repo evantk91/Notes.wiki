@@ -10,3 +10,26 @@ Given your birthday and the current date, calculate your age in days. Compensate
 * defensive programming: check if the dates are after 15 Oct 1582 and check if second date is after the first date
 * How are inputs represented?
   * six parameters: year1, month1, day1, year2, month2, day2
+
+## Understand the output
+Return a number giving the number of days between the first date and the second date
+
+## Solving the problem: Work out examples
+daysBetweenDates(2012, 12, 7, 2012, 12, 7) => 0
+daysBetweenDates(2012, 12, 7, 2012, 12, 8) => 1
+daysBetweenDates(2012, 12, 8, 2012, 12, 7) => undefined
+daysBetweenDates(2012, 6, 29, 2013, 6, 29) => 365
+daysBetweenDates(2012, 6, 29, 2013, 6, 31) => undefined
+
+## Solving the problem: work out by hand
+* Try: daysBetweenDates(2013, 1, 24, 2013, 6, 29)
+
+January 2013 => 7, February 2013 => 28, March 2013 => 31, April 2013 => 30, May 2013 => 31, June 2013 => 29
+
+Total: 156
+
+* Try: daysBetweenDates(2012, 12, 7, 2024, 6, 29)
+
+2014 => 365, 2015 => 365, 2016 => 366, ...
+
+## Solving the problem: pseudocode
