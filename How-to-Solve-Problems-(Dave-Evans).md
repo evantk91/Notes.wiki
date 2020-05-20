@@ -105,3 +105,7 @@ def daysBetweenDates(year1, month1, day1, year2, month2, day2):
    return days
 ```
 * This allows for the case when the dates are equal, but excludes all cases when date 2 is before date 1
+
+## Dealing with Real World Complexity
+* we need to add the real world complexity that all months dont have the same number of days
+* we solved the majority of the problem and now need to address this
