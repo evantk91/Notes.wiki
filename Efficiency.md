@@ -8,6 +8,7 @@
 ## Algorithms
 * series of steps for solving a problem
 * to be an effective problem solver, you need to be able to look at a problem, identify algorithms that could be used, and contrast those algorithms to consider efficiency
+* different lines of code may demand different numbers of operations
 ## Big O notation
 * asymptotic time complexity - as n approaches infinity
 * nested loops - multiply the time complexity by n for each nested loop
