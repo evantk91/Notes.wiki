@@ -1,4 +1,4 @@
-## Time Complexity
+## Time Efficiency
 * how long does a procedure take to run
 * count how many lines of code are run
 * time cost varies with the size of the input
