@@ -13,5 +13,13 @@
 * asymptotic time complexity - as n approaches infinity
 * _worst case_ efficiency is often the most important (best case, average case, worst case should be specified during an interview)
 * nested loops - multiply the time complexity by n for each nested loop
+* Academic Considerations:
+  * O - describes an upper bound on time
+  * omega - describes the lower bound on time
+  * theta - means both O and omega
+* Multi-Part Algorithms
+  * When do we multiply runtimes? If algorithm is in the form "do this each time you do that"
+  * When do we add runtimes? If algorithm is in the form "do this, then after you are done, do that"
+    
 * time complexity is in terms of the leading exponent of our formula
 * also referred to as the _order_ of the algorithm
