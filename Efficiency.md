@@ -2,17 +2,9 @@
 * how long does a procedure take to run
 * count how many lines of code are run
 * time cost varies with the size of the input
-```
-function stringIncludes(word, letter) {
-    let matches;
-    for(let i = 0; i < word.length; i++) {
-      if(word[i] === letter) {
-        matches = true
-      }
-    }
-    return !!matches`
-  }
-```
+## Space Efficiency
+* amount of space the program will require in the computer's memory
+* often a trade off between time and space efficiency
 ## Big O notation
 * asymptotic time complexity - as n approaches infinity
 * binary search divides the dataset with each attempt to find a match
