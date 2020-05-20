@@ -156,3 +156,40 @@ def test():
    assert daysBetweenDates(2013, 1, 1, 2014, 1, 1) == 365
    print "Test finished"
 ```
+* we now write a function to determine if a year is a leap year
+```
+def isLeapYear(year):
+   if year % 400 == 0:
+      return True
+   if year % 100 == 0:
+      return False
+   if year % 4 == 0:
+      return True
+   return False
+
+def daysInMonth(year, month):
+   if month in (1, 3, 5, 8, 10, 12):
+      return 31
+   else:
+      if month == 2:
+         if isLeapYear(year):
+             return 29
+         else:
+             return 28
+      return 30
+```
+* we can add additional tests
+```
+def test():
+   assert daysBetweenDates(2013, 1, 1, 2013, 1, 1) == 0
+   assert daysBetweenDates(2013, 1, 1, 2013, 1, 2) == 1
+   assert nextDay(2013, 1, 1) == (2013, 1, 2)
+   assert nextDay(2013, 4, 30) == (2013, 5, 1)
+   assert nextDay(2012, 12, 31) == (2013, 1, 1)
+   assert nextDay(2013, 2, 28) == (2013, 3, 1)
+   assert nextDay(2013, 9, 30) == (2013, 10, 1)
+   assert nextDay(2012, 2, 28) == (2012, 2, 29)
+   assert daysBetweenDates(2012, 1, 1, 2013, 1, 1) == 366  
+   assert daysBetweenDates(2013, 1, 1, 2014, 1, 1) == 365
+   print "Test finished"
+```
