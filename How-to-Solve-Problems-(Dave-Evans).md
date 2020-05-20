@@ -49,3 +49,11 @@ while year1 < year2:
   days += days in year1
 ```
 * this does not handle input dates in the same month, month2 < month1, counting days in leap years
+
+## Solving the problem: different approach
+```
+days = 0
+while date1 is before date2:
+    date1 = advance to next day
+    days += 1
+```
