@@ -1,9 +1,5 @@
+## Overview
 * All elements on a web page live inside a box
-* overflow property
-  * controls what happens to content when it breaks the bounds of its container
-  * visible - allows us to see the container spill over
-  * hidden - hides part of the child element
-  * scroll - allows overflow hidden with a scroll bar
 * Box Model:
   * width and height of content
   * padding - space between content and border
@@ -13,6 +9,7 @@
 * borders can be specified with a width, style, and color (default is medium none color)
 * padding is used to expand the background color and make content look less cramped
 * margin is used to set the distance between border and neighboring elements
+## Box Model Properties
 * auto value instructs the browser to adjust the margins until the element is centered 
 in its containing element. The width of the containing element must be set.
 * margin collapse - vertical margins do not add, the larger of the two elements is used.
@@ -25,3 +22,8 @@ in its containing element. The width of the containing element must be set.
 }
 ```
 * visibility allows contents of the element to be hidden from view
+* overflow property
+  * controls what happens to content when it breaks the bounds of its container
+  * visible - allows us to see the container spill over
+  * hidden - hides part of the child element
+  * scroll - allows overflow hidden with a scroll bar
