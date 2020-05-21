@@ -126,5 +126,5 @@ fib(5)
 
 At each call to fib(i), we have already computed and stored fib(i - 1) and fib(i - 2). We just look up the relevant values, sum them and store the result. This takes a constant amount of time.
 
-Thus, the runtime is O(N), This is known as _memoization_ and is a very common way to optimize recursive algorithms.
+Thus, the runtime is O(N). This is known as _memoization_ and is a very common way to optimize recursive algorithms.
 ```
