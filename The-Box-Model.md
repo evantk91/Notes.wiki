@@ -4,4 +4,14 @@
   * visible - allows us to see the container spill over
   * hidden - hides part of the child element
   * scroll - allows overflow hidden with a scroll bar
-* 
+* Box Model:
+  * width and height of content
+  * padding - space between content and border
+  * border - thickness and style of the border
+  * margin - space between border and outside edge of element
+* properties set in pixels will be the same on all devices
+* borders can be specified with a width, style, and color (default is medium none color)
+* padding is used to expand the background color and make content look less cramped
+* margin is used to set the distance between border and neighboring elements
+* auto value instructs the browser to adjust the margins until the element is centered 
+in its containing element
