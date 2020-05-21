@@ -14,4 +14,13 @@
 * padding is used to expand the background color and make content look less cramped
 * margin is used to set the distance between border and neighboring elements
 * auto value instructs the browser to adjust the margins until the element is centered 
-in its containing element
+in its containing element. The width of the containing element must be set.
+* margin collapse - vertical margins do not add, the larger of the two elements is used.
+* minimums and maximums can be set to set limits on element size for window sizing
+* margin and padding is often reset
+```
+* {
+    margin: 0;
+    padding: 0;
+}
+```
