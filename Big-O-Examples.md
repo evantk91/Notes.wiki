@@ -83,3 +83,48 @@ Lets walk through each call,
 
 Thus, the runtime is O(2 ^ n)
 ```
+5. The following code prints all Fibonacci numbers from 0 to n. However, this time, it stores previously computed values in an integer array. If it has already been computed, it just returns the cache. What is its runtime?
+```
+void allFib(int n) {
+    int[] memo = new int[n + 1];
+    for (int i = 0; i < n; i++) {
+        System.out.printIn(i + ": " + fib(i, memo));
+    }
+}
+
+int fib(int n, int[] memo) {
+    if (n <= 0) return 0;
+    else if (n == 1) return 1;
+    else if (memo[n] > 0) return memo[n];
+
+    memo[n] = fib(n - 1, memo) + fib(n - 2, memo);
+    return memo[n];
+}
+```
+
+```
+lets walk through the algorithm
+
+fib(0) => return 0
+fib(1) => return 1
+fib(2)
+    fib(0) => return 0
+    fib(1) => return 1
+    store 1 at memo[2]
+fib(3)
+    fib(2) => lookup memo[2] => return 1
+    fib(1) => return 1
+    store 2 at memo[3]
+fib(4)
+    fib(3) => lookup memo[3] => return 2
+    fib(2) => lookup memo[2] => return 1
+    store 3 at memo[4]
+fib(5)
+    fib(4) => lookup memo[4] => return 3
+    fib(3) => lookup memo[3] => return 2
+    store 5 at memo[5]
+
+At each call to fib(i), we have already computed and stored fib(i - 1) and fib(i - 2). We just look up the relevant values, sum them and store the result. This takes a constant amount of time.
+
+Thus, the runtime is O(N), This is known as _memoization_ and is a very common way to optimize recursive algorithms.
+```
