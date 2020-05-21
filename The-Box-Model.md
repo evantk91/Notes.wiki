@@ -27,3 +27,7 @@ in its containing element. The width of the containing element must be set.
   * visible - allows us to see the container spill over
   * hidden - hides part of the child element
   * scroll - allows overflow hidden with a scroll bar
+## Box Sizing Property
+* box sizing controls the type of box model the browser should use when interpreting 
+a web page
+* content-box is the default which sets a box model affected by border thickness and padding
