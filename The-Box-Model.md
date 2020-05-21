@@ -30,4 +30,5 @@ in its containing element. The width of the containing element must be set.
 ## Box Sizing Property
 * box sizing controls the type of box model the browser should use when interpreting 
 a web page
-* content-box is the default which sets a box model affected by border thickness and padding
+* **content-box** is the default which sets a box model affected by border thickness and padding. Border and padding are added to the specified width and height.
+* setting box sizing to **border-box** - the border thickness and padding will be included inside the box. The overall dimensions of the box do not change
