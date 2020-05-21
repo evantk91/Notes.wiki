@@ -17,10 +17,11 @@
 in its containing element. The width of the containing element must be set.
 * margin collapse - vertical margins do not add, the larger of the two elements is used.
 * minimums and maximums can be set to set limits on element size for window sizing
-* margin and padding is often reset
+* margin and padding is often reset:
 ```
 * {
     margin: 0;
     padding: 0;
 }
 ```
+* visibility allows contents of the element to be hidden from view
