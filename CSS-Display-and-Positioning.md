@@ -32,3 +32,11 @@
     * fill entire width of page by default
     * width can be set by width property
     * h1 through h6, p, div and footer are block display by default
+  * Inline-Block
+    * allows elements to appear next to each other
+    * height and width can be specified
+    * commonly used with images
+## Float
+   * moves element to the far left or far right
+   * works for static and relative positioned elements
+   * width needs to be specified to see a noticeable difference
