@@ -40,3 +40,6 @@
    * moves element to the far left or far right
    * works for static and relative positioned elements
    * width needs to be specified to see a noticeable difference
+   * clear property sets how elements behave when they bump into each other
+   * setting clear to left or right will allow elements to clear neighboring elements
+
