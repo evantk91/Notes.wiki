@@ -19,6 +19,7 @@
 * Saturation is the intensity of the color, Lightness is how light or dark the color is
 
 ## Opacity and Alpha
+* hsla (hue, saturation, lightness, alpha)
 * opacity is set using a fourth value (alpha)
 * transparent keyword can be used to set alpha to zero
 
