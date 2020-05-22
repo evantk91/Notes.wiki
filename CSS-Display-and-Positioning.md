@@ -13,4 +13,6 @@
 }
 ``` 
 * absolute
+  * all elements on the page will ignore the element
+  * element will be positioned relative to its closest positioned parent element
 * fixed
