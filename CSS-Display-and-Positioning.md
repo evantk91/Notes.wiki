@@ -15,4 +15,20 @@
 * absolute
   * all elements on the page will ignore the element
   * element will be positioned relative to its closest positioned parent element
+  * element will scroll with the rest of the document when a user scrolls
 * fixed
+  * fixes element to a specific position
+  * often used for navigation bars
+## Z-Index
+  * controls how far "back" or how far forward an element should appear when elements overlap
+  * relative values instruct the order in which elements should be displayed
+  * z-index does not work on static elements
+## Display
+  * Inline 
+    * box wraps tightly around content
+    * does not require a new line after each element
+    * cannot be altered in size with height or width properties
+  * Block
+    * fill entire width of page by default
+    * width can be set by width property
+    * h1 through h6, p, div and footer are block display by default
