@@ -15,4 +15,4 @@
 * padding and margin percentages - calculated based on the **width** of the parent element
   * vertical padding and margins are based on parent width
   * the parents height changes based on the child, so padding and margins are not based on height
-
+* when using relative sizing, ems and rems or percentage should be used throughout the page to create a consistent layout 
