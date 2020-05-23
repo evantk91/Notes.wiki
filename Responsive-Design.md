@@ -7,3 +7,8 @@
 * rem - root em, checks the root element (16px for most browsers)
 * if you are interested in sizing elements consistently across entire website, use **rem**
 * if you are interested in sizing elements in comparison to elements nearby, use **em**
+
+# Percentages
+* size non-text HTML elements relative to their parent elements
+* be careful to avoid erroneous sizing if the dimensions of the parent element aren't set first
+* setting width to 100% may cause overflow. 100% should only be used when content will not have padding, border, or width
