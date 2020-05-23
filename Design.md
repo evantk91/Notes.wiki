@@ -2,3 +2,4 @@
 * [CSS Display and Positioning](https://github.com/evantk91/Notes/wiki/CSS-Display-and-Positioning)
 * [Color](https://github.com/evantk91/Notes/wiki/Color)
 * [Typography](https://github.com/evantk91/Notes/wiki/Typography)
+* [Responsive Design](https://github.com/evantk91/Notes/wiki/Responsive-Design)
