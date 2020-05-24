@@ -23,8 +23,25 @@ div.container {
 ## align-items
 * spaces flex items vertically
 * values for align-items:
-  * flex-start - all elements will be positioned at the top of the parent container
-  * flex-end - all elements will be positioned at the bottom of the parent container
-  * center - all elements will be positioned at the center between top and bottom
-  * baseline - bottom of the content of all items will be aligned with each other
-  * stretch - items will stretch from top to bottom of container
+  * **flex-start** - all elements will be positioned at the top of the parent container
+  * **flex-end** - all elements will be positioned at the bottom of the parent container
+  * **center** - all elements will be positioned at the center between top and bottom
+  * **baseline** - bottom of the content of all items will be aligned with each other
+  * **stretch** - items will stretch from top to bottom of container
+## flex-grow
+* allows items to grow to fill the container and also which items should grow proportionally
+* flex grow is set to a numerical value to determine how much each elements will grow
+* if a max-width is set for an element, it will not grow larger
+## flex-shrink
+* allows items to shrink with the container and which items should shrink proportionally
+* default value of flex-shrink is 1, while the default for flex-grow is 0
+* margins are unaffected by flex-grow and flex-shrink
+## flex-basis
+* allows us to specify the width of an item before it stretches or shrinks
+* flex grow, flex shrink, flex basis can be specified on one line:
+```
+.big {
+   flex: 1 2 100px;
+}
+```
+
