@@ -71,4 +71,9 @@ is displayed
   * and (max-width: 480px)
     * media feature - conditions that must be met in order to render CSS within media query
     * instructs compiler to only apply to devices of width 480px or smaller
+* media queries can be set for a range of screen sizes
+* media queries can also target screen resolution ranges to determine if high resolution images and other media
+should be used
+* and - if multiple media queries must be satisfied
+* if only one of multiple media queries is required, media features can be separated by a comma
 
