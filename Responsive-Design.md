@@ -76,4 +76,8 @@ is displayed
 should be used
 * and - links media queries if multiple media queries must be satisfied
 * if only one of multiple media queries is required, media features can be separated by a comma
+* Breakpoints:
+  * screen sizes at which the web page does not appear properly
+  * best practice is to resize browser to view where website naturally breaks
+  * in this way you can set media query breakpoints on a project by project basis
 
