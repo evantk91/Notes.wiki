@@ -15,8 +15,8 @@ div.container {
 ## justify-content
 * specifies how flex items spread out along main axis
 * values for justify-content:
-  * flex-start: all items positioned in order from the left with no space between them or before them
-  * flex-end: all items positioned in order from the right with no space between them or before them
-  * center: all items positioned in order in the center with no space between them or before them
-  * space-around: all items positioned with equal space before and after each item
-  * space-between: all items positioned with equal space between each item, but no space before the first or after the last elements
+  * **flex-start**: all items positioned in order from the left with no space between them or before them
+  * **flex-end**: all items positioned in order from the right with no space between them or before them
+  * **center**: all items positioned in order in the center with no space between them or before them
+  * **space-around**: all items positioned with equal space before and after each item
+  * **space-between**: all items positioned with equal space between each item, but no space before the first or after the last elements
