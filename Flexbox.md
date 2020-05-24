@@ -75,3 +75,12 @@ div.container {
   * **row-reverse** - elements will be positioned from right to left from top right corner 
   * **column** - elements will be positioned from top to bottom from top left corner
   * **row-reverse** - elements will be positioned from bottom to top from bottom left corner
+## flex-flow
+* combines flex-wrap and flex-direction in one line
+```
+.container {
+    display: flex;
+    flex-flow: column wrap;
+}
+```
+* first value is the flex direction and the second is the flex wrap
