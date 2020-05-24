@@ -38,4 +38,6 @@
 }
 ```
 * setting overflow to hidden ensures any content with dimensions larger than the container will be hidden from view
+* height of image is auto scaled proportionally with width
+* display is set to block, this prevents images from attempting to align with other content on the page
  
