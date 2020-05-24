@@ -21,4 +21,20 @@
 * ensure content is legible by limiting the minimum and maximum
 * in units of pixels to ensure hard limits
 * applies to width and height
+
+## Scaling Images and Videos
+* common design pattern used to scale images and videos proportionally
+```
+.container {
+    width: 50%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+```
  
