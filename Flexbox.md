@@ -84,3 +84,5 @@ div.container {
 }
 ```
 * first value is the flex direction and the second is the flex wrap
+## Nested Flexboxes
+* flex containers can be nest into other flex containers
