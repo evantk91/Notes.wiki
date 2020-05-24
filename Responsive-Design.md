@@ -52,4 +52,13 @@ body {
 ```
 * instructs not to repeat image, centers image, and scales the image to cover the element
 * keeps the image in proportion. If dimensions of the image exceed the dimensions of the container, only a portion
-is displayed 
+is displayed
+## Media Queries
+* detect the size of current screen and applies different CSS styles depending on the width of the screen
+```
+@media only screen and (max-width: 480px) {
+    body {
+        font-size: 12px;
+    }
+}
+``` 
