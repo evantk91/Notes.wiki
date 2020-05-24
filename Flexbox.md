@@ -59,5 +59,19 @@ div.container {
   * **space-between** - spaced evenly from top to bottom with no space above first or below last
   * **space-around** - spaced evenly from top to bottom with same space around each element
 * if a minimum height or no height is specified, the elements will stretch to fill the container
- 
-
+## flex-direction
+* by default, major axis is horizontal and cross axis is vertical
+* The following apply to the major axis:
+  * justify-content
+  * flex-wrap
+  * flex-grow
+  * flex-shrink
+* The following apply to the minor axis:
+  * align-items
+  * align-content
+* if flex-direction is set to **column**, flex items will be ordered vertically
+* flex-direction has four possible values:
+  * **row** - elements will be positioned from left to right from top left corner (default)
+  * **row-reverse** - elements will be positioned from right to left from top right corner 
+  * **column** - elements will be positioned from top to bottom from top left corner
+  * **row-reverse** - elements will be positioned from bottom to top from bottom left corner
