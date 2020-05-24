@@ -3,3 +3,4 @@
 * [Color](https://github.com/evantk91/Notes/wiki/Color)
 * [Typography](https://github.com/evantk91/Notes/wiki/Typography)
 * [Responsive Design](https://github.com/evantk91/Notes/wiki/Responsive-Design)
+* [Flexbox](https://github.com/evantk91/Notes/wiki/Flexbox)
