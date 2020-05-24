@@ -20,3 +20,11 @@ div.container {
   * **center**: all items positioned in order in the center with no space between them or before them
   * **space-around**: all items positioned with equal space before and after each item
   * **space-between**: all items positioned with equal space between each item, but no space before the first or after the last elements
+## align-items
+* spaces flex items vertically
+* values for align-items:
+  * flex-start - all elements will be positioned at the top of the parent container
+  * flex-end - all elements will be positioned at the bottom of the parent container
+  * center - all elements will be positioned at the center between top and bottom
+  * baseline - bottom of the content of all items will be aligned with each other
+  * stretch - items will stretch from top to bottom of container
