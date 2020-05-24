@@ -37,4 +37,5 @@
     display: block;
 }
 ```
+* setting overflow to hidden ensures any content with dimensions larger than the container will be hidden from view
  
