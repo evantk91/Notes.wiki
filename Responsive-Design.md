@@ -62,3 +62,13 @@ is displayed
     }
 }
 ``` 
+* defines rule for screens smaller than 480px (approximately the width of many smartphones)
+* components of the media query:
+  * @media is the keyword the media query begins with
+  * only screen 
+    * indicates what types of devices should use this rule
+    * only screen indicates that this rule only applies to one media type
+  * and (max-width: 480px)
+    * media feature - conditions that must be met in order to render CSS within media query
+    * instructs compiler to only apply to devices of width 480px or smaller
+
