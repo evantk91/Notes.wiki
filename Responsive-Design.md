@@ -40,4 +40,16 @@
 * setting overflow to hidden ensures any content with dimensions larger than the container will be hidden from view
 * height of image is auto scaled proportionally with width
 * display is set to block, this prevents images from attempting to align with other content on the page
- 
+## Scaling Background Images
+* common design pattern:
+```
+body {
+    background-image: url('#');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+```
+* instructs not to repeat image, centers image, and scales the image to cover the element
+* keeps the image in proportion. If dimensions of the image exceed the dimensions of the container, only a portion
+is displayed 
