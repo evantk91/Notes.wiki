@@ -44,4 +44,20 @@ div.container {
    flex: 1 2 100px;
 }
 ```
+## flex-wrap
+* allows flex items to move to the next line when necessary
+* values for flex-wrap:
+  * **wrap** - child elements will move down to next line
+  * **wrap-reverse** - order of rows within a flex container is reversed
+  * **nowrap** - default value, prevents wrapping, only necessary as an override
+## align-content
+* if container has multiple rows, used to space rows from top to bottom
+* values for align-content:
+  * **flex-start** - positioned at top with no extra space
+  * **flex-end** - positioned at bottom with no extra space
+  * **center** - positioned at center with no extra space
+  * **space-between** - spaced evenly from top to bottom with no space above first or below last
+  * **space-around** - spaced evenly from top to bottom with same space around each element
+* if a minimum height or no height is specified, the elements will stretch to fill the container
+ 
 
