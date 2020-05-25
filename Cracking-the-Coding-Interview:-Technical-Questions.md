@@ -9,4 +9,25 @@
 4. Type your code as is into the computer
    * list all errors you make so you can keep them in mind during the interview
 ## What You Need To Know
-# Core Data Structures, Algorithms, and Concepts
+* Core Data Structures, Algorithms, and Concepts
+  * most interviewers will not ask about specific algorithms
+  * Know the basics:
+    * Data Structures
+      * Linked Lists
+      * Trees, Tries & Graphs
+      * Stacks & Queues
+      * Heaps
+      * Vectors/ArrayLists
+      * Hash Tables
+    * Algorithms
+      * Breadth-First Search
+      * Depth-First Search
+      * Binary Search
+      * Merge Sort
+      * Quick Sort
+    * Concepts
+      * Bit Manipulation
+      * Memory (Stack vs. Heap)
+      * Recursion
+      * Dynamic Programming
+      * Big O Time & Space
