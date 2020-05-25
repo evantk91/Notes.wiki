@@ -15,9 +15,21 @@
   npm init
   ```
   * install mocha packages
-```
-npm install mocha -D
-```
+  ```
+  npm install mocha -D
+  ```
   * you can then find the packages and all their dependencies in the node_modules folder
+* running mocha:
+  * to call it directly from **node_modules**:
+  ```
+  ./node_modules/mocha/bin/mocha
+  ```
+  * the recommended alternative is to add a script to package.json as follows:
+  ```
+  "scripts": {
+     "test": "mocha"
+  }
+  ```
+
 
  
