@@ -34,6 +34,22 @@
      ```
      npm test
      ```
-
+* describe and it blocks
+  * group tests using the **describe** function and define test using the **it** function
+  * make your test suite complete, maintainable, and expressive:
+    * structure your test suite: nested groups that reflect the structure of your implementation
+    * provide informative messages
+  * both describe and it accept a descriptive string and a callback
+    * use **describe** to resemble the structure of the implementation
+    * use **it** for individual tests
+  ```
+  describe('Math', () => {
+    describe('.min', () => {
+      it('returns the argument with the lowest value', () => {
+      
+      });
+    });
+  });
+  ```
 
  
