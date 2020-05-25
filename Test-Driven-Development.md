@@ -11,25 +11,29 @@
 * install mocha:
   * set up a javaScript project:
   * change to the directory and create a package.json
-  ```
-  npm init
-  ```
+     ```
+     npm init
+     ```
   * install mocha packages
-  ```
-  npm install mocha -D
-  ```
+     ```
+     npm install mocha -D
+     ```
   * you can then find the packages and all their dependencies in the node_modules folder
 * running mocha:
   * to call it directly from **node_modules**:
-  ```
-  ./node_modules/mocha/bin/mocha
-  ```
+     ```
+     ./node_modules/mocha/bin/mocha
+     ```
   * the recommended alternative is to add a script to package.json as follows:
-  ```
-  "scripts": {
-     "test": "mocha"
-  }
-  ```
+     ```
+     "scripts": {
+        "test": "mocha"
+     }
+     ```
+  * mocha can then be run using:
+     ```
+     npm test
+     ```
 
 
  
