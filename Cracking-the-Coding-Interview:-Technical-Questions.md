@@ -50,6 +50,35 @@
    * dont want to give off the impression that you dont see an easy solution
    * explain what the space and time complexity is and then dive into improvements
    * starting point for optimization and helps wrap your head around the problem
-4. 
-4. 
+4. Optimize
+   * few techniques that work well are:
+     * look for any unused information
+     * use a fresh example
+     * solve it "incorrectly"
+     * make time vs. space tradeoff
+     * precompute information
+     * use a hash table (widely used in interviews)
+     * best conceivable runtime
+5. Walk Through
+   * take a moment to solidify understanding of the algorithm
+   * walk through your algorithm and get a feel for the structure of the code
+   * know what the variables are and when they change
+   * pseudocode with basic steps (for example, (1) search array, (2) find biggest, (3) insert in heap)
+6. Implement
+   * write beautiful code meaning:
+     * modularized code
+     * error checks
+     * use other classes/structs where appropriate
+     * good variable names
+   * if you see something you can refactor later on, then explain this to your interviewer
+7. Testing
+   * try this approach:
+     * start with a "conceptual" test
+     * weird looking code
+     * hot spots (base cases in recursive code, integer division, null nodes in binary trees, start and end of iteration through a linked list) 
+     * small test cases
+     * special cases
+  * when a bug is discovered, carefully analyze why the bug occurred and ensure that your fix is the best one
+
+      
 
