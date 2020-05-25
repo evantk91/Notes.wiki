@@ -11,9 +11,9 @@
 * install mocha:
   * set up a javaScript project:
   * change to the directory and create a package.json
-```
-npm init
-```
+  ```
+  npm init
+  ```
   * install mocha packages
 ```
 npm install mocha -D
