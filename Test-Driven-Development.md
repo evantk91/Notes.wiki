@@ -51,5 +51,35 @@
     });
   });
   ```
+  * writing tests:
+    * compares an expected outcome with an actual outcome
+    * assert.ok() allows you to compare values and throw errors as needed
+    * import assert as a Node module at the top of the file:
+      ```
+      const assert = require('assert');
+      ```
+    * call assert function as follows:
+      ```
+      assert.ok(a === 3);
+      ```
+    * tests should be separated into setup, exercise, and verify
+      * setup - create objects, variables, and set conditions that your test depends on
+      * exercise - execute the functionality you are testing
+      * verify - check your expectations against the result of the exercise phase
+      ```
+      describe('.pop', () => {
+         it('returns the last element in the array', () => {
+             // setup
+             const knightString = 'knight';
+             const jediPath = ['padawan', knightString];
+
+             // exercise
+             const popped = jediPath.pop();
+
+             // verify
+             assert.ok(popped === knightString);
+         })
+      });
+      ```
 
  
