@@ -18,7 +18,7 @@
       * Stacks & Queues
       * Heaps
       * Vectors/ArrayLists
-      * Hash Tables
+      * Hash Tables (particularly important)
     * Algorithms
       * Breadth-First Search
       * Depth-First Search
@@ -31,3 +31,25 @@
       * Recursion
       * Dynamic Programming
       * Big O Time & Space
+  * make sure to understand how to use and implement
+  * space and time complexity where applicable
+* Powers of 2 Table - useful to know for scalability or any sort of memory limitation
+## Problem Solving Process
+1. Listen Carefully
+   * mentally record any **unique** information in the problem
+   * reasonable to assume information is given for a reason
+   * write out pertinent information on a whiteboard
+2. Draw an example
+   * dramatically improves ability to solve an interview question
+   * create an example that is:
+     * specific, should use real numbers or strings
+     * sufficiently large to show patterns
+     * not a special case
+3. State Brute Force Algorithm
+   * state even if it is obvious and terrible
+   * dont want to give off the impression that you dont see an easy solution
+   * explain what the space and time complexity is and then dive into improvements
+   * starting point for optimization and helps wrap your head around the problem
+4. 
+4. 
+
