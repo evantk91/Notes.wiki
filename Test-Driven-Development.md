@@ -42,15 +42,15 @@
   * both describe and it accept a descriptive string and a callback
     * use **describe** to resemble the structure of the implementation
     * use **it** for individual tests
-  ```
-  describe('Math', () => {
-    describe('.min', () => {
-      it('returns the argument with the lowest value', () => {
+    ```
+    describe('Math', () => {
+      describe('.min', () => {
+        it('returns the argument with the lowest value', () => {
       
+        });
       });
     });
-  });
-  ```
+    ```
   * writing tests:
     * compares an expected outcome with an actual outcome
     * assert.ok() allows you to compare values and throw errors as needed
