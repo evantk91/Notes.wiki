@@ -8,6 +8,9 @@ A-I-Q-Y-B-J-R-Z C-K-S-A-D-L-T-B E-M-U-C-F-N-V-D G-O-W-E-H-P-X-F
 ## Solution
 * As a first step, we set up the encoding examples:
 ```
+const assert = require('assert');
+const { encode } = require('../index')
+
 describe("Encoding examples", () => {
     it("returns the correct decimal value for 'A'", () => {
         const input = "A";
@@ -19,3 +22,51 @@ describe("Encoding examples", () => {
     })
 })
 ```
+* initially, hard code the return value for encode to test the framework
+```
+module.exports = {
+   encode,
+}
+
+function encode() {
+   return 16777217
+}
+```
+* add the other encoding examples:
+```
+const assert = require('assert');
+const { encode } = require('../index')
+
+describe("Encoding examples", () => {
+    it("returns the correct decimal value for 'A'", () => {
+        const input = "A";
+        const output = 16777217;
+
+        const encoded = encode(input);
+
+        assert.ok(encoded === output);
+    })
+
+    it("returns the correct decimal value for 'FRED'", () => {
+        const input = "FRED";
+        const output = 251792692;
+
+        const encoded = encode(input);
+
+        assert.ok(encoded === output);
+    })
+
+    it("returns the correct decimal value for ' :^)'", () => {
+        const input = " :^)";
+        const output = 79094888;
+
+        const encoded = encode(input);
+
+        assert.ok(encoded === output);
+    })
+})
+```
+* this will give you a basis for decomposing the problem
+
+* lets start and the end and work backward => if I have a binary number, can we get the equivalent encoded number?
+
