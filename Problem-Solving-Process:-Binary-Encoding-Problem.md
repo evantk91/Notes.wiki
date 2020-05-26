@@ -155,24 +155,73 @@ function binaryToDecimal(binary) {
 ## Scrambling the binary number
 * get the scrambled binary number from the 32-bit binary number
 * lets write a test based on the given information:
-```
-describe("scrambleBits", () => {
-    const inputBinary = [
-        0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0,
-        0, 1, 0, 0, 0, 0, 0, 1
-    ]
+   ```
+   describe("scrambleBits", () => {
+       it("should scramble the bits from example #1 correctly", {
+           const inputBinary = [
+               0, 0, 0, 0, 0, 0, 0, 0,
+               0, 0, 0, 0, 0, 0, 0, 0,
+               0, 0, 0, 0, 0, 0, 0, 0,
+               0, 1, 0, 0, 0, 0, 0, 1
+           ]
+    
+           const outputBinary = [
+               0, 0, 0, 0, 0, 0, 0, 1,
+               0, 0, 0, 0, 0, 0, 0, 0,
+               0, 0, 0, 0, 0, 0, 0, 0,
+               0, 0, 0, 0, 0, 0, 0, 1
+           ]
+    
+           const result = scrambleBits(inputBinary)
+    
+           assert.equal(result, outputBinary)
+       })  
+   })
+   ```
+* write the function scrambleBits to map the input binary number to the output using the encoding given. The mapping can be coded into an object using pattern recognition.
+   ```
+   function scrambleBits(inputBinary) {
+      const mapping = {
+           0: 0,
+           1: 4,
+           2: 8,
+           3: 12,
+           4: 16,
+           5: 20,
+           6: 24,
+           7: 28,
+           8: 1,
+           9: 5,
+           10: 9,
+           11: 13,
+           12: 17,
+           13: 21,
+           14: 25,
+           15: 29,
+           16: 2,
+           17: 6.
+           18: 10,
+           19: 14,
+           20: 18,
+           21: 22,
+           22: 26,
+           23: 30,
+           24: 3,
+           25: 7,
+           26: 11,
+           27: 15,
+           28: 19,
+           29: 23,
+           30: 27,
+           31: 31, 
+       }
 
-    const outputBinary = [
-        0, 0, 0, 0, 0, 0, 0, 1,
-        0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 1
-    ]
+       const outputBinary = []
+       for (let i = 0; i < inputBinary.length; i++) {
+           outputBinary[mapping[0]] = inputBinary[i]
+       }
 
-    const result = scrambleBits(inputBinary)
+       return outputBinary
+   }
+   ```
 
-    assert.equal(result, outputBinary)
-})
-```
