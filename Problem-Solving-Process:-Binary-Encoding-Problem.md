@@ -111,5 +111,23 @@ function binaryToDecimal(binary) {
    }, 0)
 }
 ```
+* lets test the next level example:
+```
+describe("binaryToDecimal", () => {
+    it("converts 0 from binary to decimal", () => {
+        const binary = [0]
+        const decimal = 0
+        const convertedBinary = binaryToDecimal(binary);
+        assert.ok(convertedBinary === decimal);
+    })
+
+    it("converts 1 from binary to decimal", () => {
+        const binary = [1]
+        const decimal = 1
+        const convertedBinary = binaryToDecimal(binary);
+        assert.ok(convertedBinary === decimal);
+    })
+})
+```
 
 
