@@ -127,12 +127,19 @@ describe("binaryToDecimal", () => {
         const convertedBinary = binaryToDecimal(binary);
         assert.ok(convertedBinary === decimal);
     })
+
+    it("converts 2 from binary to decimal", () => {
+        const binary = [1, 0]
+        const decimal = 2
+        const convertedBinary = binaryToDecimal(binary);
+        assert.ok(convertedBinary === decimal);
+    })
 })
 ```
 * to convert binary to decimal, we reverse the indices of binary array and use the indices to accumulate the value of the decimal. If there is a bit, add value using the index.
 ```
 function binaryToDecimal(binary) {
-    return binary.reduce((sum, bit, index) => {
+    return binary.reverse().reduce((sum, bit, index) => {
         return (bit)
             ? sum + Math.pow(2, index)
             : sum
