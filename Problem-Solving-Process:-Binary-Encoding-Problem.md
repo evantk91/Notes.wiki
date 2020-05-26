@@ -129,5 +129,16 @@ describe("binaryToDecimal", () => {
     })
 })
 ```
+* to convert binary to decimal, we reverse the indices of binary array and use the indices to accumulate the value of the decimal
+```
+function binaryToDecimal(binary) {
+    return binary.reduce((sum, bit, index) => {
+        return (bit)
+            ? sum + Math.pow(2, index)
+            : sum
+        return sum;
+    }, 0)
+}
+```
 
 
