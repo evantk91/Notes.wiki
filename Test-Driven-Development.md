@@ -84,7 +84,22 @@
   * some tests require **teardown** - resetting any conditions that were changed
   * **hooks** are pieces of code that are executed when a certain event happens
   * hooks can be used to execute teardown even when an error occurs
+## Write Expressive Tests
+* an expressive test is easy to read and descriptive, useful as a form of documentation
+* one way is to cLarify the verify phase
+* the assert library provides methods that help you write more expressive verification code
+* the functions in the assert library compare values and throw errors as needed
+## assert functions
+* assert.ok
+  * if an argument passed evaluates to false, an error is thrown
+  * if an argument passed evaluates to true, no error is thrown
+  * assert.equal can be used to make this more expressive
+    ```
+    assert.equal(landAnimals[2] == waterAnimals[2])   
+    ```
   
+
+
 
 
  
