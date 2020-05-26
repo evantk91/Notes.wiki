@@ -151,3 +151,28 @@ function binaryToDecimal(binary) {
 * dealing with binary requires low level language
 * JavaScript is compiled into C++ and then complied down further
 * golang is its own language thus would do this orders of magnitude faster
+
+## Scrambling the binary number
+* get the scrambled binary number from the 32-bit binary number
+* lets write a test based on the given information:
+```
+describe("scrambleBits", () => {
+    const inputBinary = [
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 1, 0, 0, 0, 0, 0, 1
+    ]
+
+    const outputBinary = [
+        0, 0, 0, 0, 0, 0, 0, 1,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 1
+    ]
+
+    const result = scrambleBits(inputBinary)
+
+    assert.equal(result, outputBinary)
+})
+```
