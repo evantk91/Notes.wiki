@@ -151,4 +151,3 @@ function binaryToDecimal(binary) {
 * dealing with binary requires low level language
 * JavaScript is compiled into C++ and then complied down further
 * golang is its own language thus would do this orders of magnitude faster
-* 
