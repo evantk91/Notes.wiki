@@ -238,4 +238,108 @@ describe("characterToBinary", () => {
         assert.deepEqual(result, output)
     })
 })
-``` 
+```
+* in order to accomplish this, we need to convert the character to ASCII
+* once we have the ASCII value, the ASCII value can be converted to binary
+* lets first write tests for decimal to binary: 
+```
+describe("decimalToBinary", () => {
+    it("should encode 0 to binary", () => {
+        const input = 0
+        const output = [0, 0, 0, 0, 0, 0, 0, 0]
+        const result = decimalToBinary(input)
+        assert.deepEqual(result, output)
+    })
+
+    it("should encode 1 to binary", () => {
+        const input = 1
+        const output = [0, 0, 0, 0, 0, 0, 0, 1]
+        const result = decimalToBinary(input)
+        assert.deepEqual(result, output)
+    })
+})
+```
+ * then, we can determine a function to pass this test
+```
+function decimalToBinary(decimal) {
+   if (decimal === 0) {
+       return [0, 0, 0, 0, 0, 0, 0, 0]
+   }
+
+   const binary = []
+   while (decimal) {
+       const remainder = decimal % 2
+       binary.push(remainder)
+       decimal = Math.floor(decimal / 2)
+   }
+
+   return binary
+}
+```
+* The issue is that the binary number returned is not an 8-digit number we need a function that pads the number with zeroes
+* Lets write tests:
+```
+describe("padBinary", () => {
+    it("should not pad a full binary number", () => {
+        const input = [0, 0]
+        const result = padBinary(input, 2)
+        assert.deepEqual(result, input)
+    })
+
+    it("should pad a 1 position number to 2", () => {
+        const input = [0]
+        const output = [0, 0]
+        const result = padBinary(input, 2)
+        assert.deepEqual(result, output)
+    })
+
+    it("should pad a 1 position number to 8", () => {
+        const input = [0]
+        const output = [0, 0, 0, 0, 0, 0, 0, 0]
+        const result = padBinary(input, 8)
+        assert.deepEqual(result, output)
+    })
+})
+```
+* then, lets write the function:
+```
+function padBinary(binary, size) {
+    if(binary.length == size) {
+        return binary
+    }
+
+    const length = binary.length
+    while(length < size) {
+        binary.unshift(0)
+        size--    
+    }
+
+    return binary
+}
+```
+* Now, we can convert decimals to 8-bit binary numbers as follows:
+```
+function decimalToBinary(decimal) {
+   if (decimal === 0) {
+       return [0, 0, 0, 0, 0, 0, 0, 0]
+   }
+
+   const binary = []
+   while (decimal) {
+       const remainder = decimal % 2
+       binary.push(remainder)
+       decimal = Math.floor(decimal / 2)
+   }
+
+   return padBinary(binary, 8)
+}
+```
+* Then, we can convert characters to ASCII then to binary:
+```
+function characterToBinary(char) {
+    const ascii = char.charCodeAt(0)
+    return decimalToBinary(ascii)
+}
+```
+* which fulfills the initial test converting 'A' to the appropriate binary
+## Convert String to 32-bit Binary
