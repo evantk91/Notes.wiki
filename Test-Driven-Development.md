@@ -90,13 +90,15 @@
 * the assert library provides methods that help you write more expressive verification code
 * the functions in the assert library compare values and throw errors as needed
 ## assert functions
-* assert.ok
+* **assert.ok**
   * if an argument passed evaluates to false, an error is thrown
   * if an argument passed evaluates to true, no error is thrown
-  * assert.equal can be used to make this more expressive
-    ```
-    assert.equal(landAnimals[2] == waterAnimals[2])   
-    ```
+* **assert.equal** can be used to make this more expressive
+  ```
+  assert.equal(landAnimals[2] == waterAnimals[2])   
+  ```
+* **assert.strictEqual** can be used for evaluating a strict equality
+* **assert.deepEqual** can be used to compare the values within two objects
   
 
 
