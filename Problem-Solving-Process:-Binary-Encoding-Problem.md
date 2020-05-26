@@ -70,3 +70,38 @@ describe("Encoding examples", () => {
 
 * lets start and the end and work backward => if I have a binary number, can we get the equivalent encoded number?
 
+* Lets review binary:
+  * binary is base 2 numeral system
+  * For example, 01011001 represents 89, since 2^6 + 2^4 + 2^3 + 2^0 = 89
+
+* we need to take the 32-bit binary number and get the encoded number
+
+* Lets write a test suite to test turning a binary into a decimal
+```
+describe("binaryToDecimal", () => {
+    it("converts 0 from binary to decimal", () => {
+        const binary = [0]
+        const decimal = 0
+        const convertedBinary = binaryToDecimal(binary);
+        assert.ok(convertedBinary === decimal);
+    })
+
+    it.skip("converts 16777217 from binary to decimal", () => {
+        const binary = [
+           0, 0, 0, 0, 0, 0, 0, 1,
+           0, 0, 0, 0, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 1,       
+        ]
+
+        const decimal = 16777217
+
+        const convertedBinary = binaryToDecimal(binary);
+
+        assert.ok(convertedBinary === decimal);
+    })
+})
+```
+
+
+
