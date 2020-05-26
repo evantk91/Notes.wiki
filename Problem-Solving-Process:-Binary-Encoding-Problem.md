@@ -102,6 +102,14 @@ describe("binaryToDecimal", () => {
     })
 })
 ```
-
+* specifying "skip" skips the test
+* we can write binaryToDecimal to get the test for zero to pass:
+```
+function binaryToDecimal(binary) {
+   reutrn binary.reduce((sum, bit, index) => {
+      return sum;
+   }, 0)
+}
+```
 
 
