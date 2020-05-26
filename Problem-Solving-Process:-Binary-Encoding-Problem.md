@@ -70,7 +70,7 @@ describe("Encoding examples", () => {
 
 * lets start and the end and work backward => if I have a binary number, can we get the equivalent encoded number?
 
-##Convert Binary Number to Decimal
+## Convert Binary Number to Decimal
 * Lets review binary:
   * binary is base 2 numeral system
   * For example, 01011001 represents 89, since 2^6 + 2^4 + 2^3 + 2^0 = 89
@@ -225,4 +225,17 @@ function binaryToDecimal(binary) {
        return outputBinary
    }
    ```
-
+## Converting String to Binary Number
+* how do I get the binary 32-bit number?
+* we need to get the binary representation of each character
+* lets write the appropriate test:
+```
+describe("characterToBinary", () => {
+    it("should encode 'A' in binary", () => {
+        const input = 'A'
+        const output = [0, 1, 0, 0, 0, 0, 0, 1]
+        const result = characterToBinary(input)
+        assert.deepEqual(result, output)
+    })
+})
+``` 
