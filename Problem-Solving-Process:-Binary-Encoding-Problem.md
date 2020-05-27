@@ -327,7 +327,7 @@ function decimalToBinary(decimal) {
    const binary = []
    while (decimal) {
        const remainder = decimal % 2
-       binary.push(remainder)
+       binary.unshift(remainder)
        decimal = Math.floor(decimal / 2)
    }
 
@@ -343,3 +343,73 @@ function characterToBinary(char) {
 ```
 * which fulfills the initial test converting 'A' to the appropriate binary
 ## Convert String to 32-bit Binary
+* we need to convert the string to a 32-bit binary number. The tests are written as follows:
+```
+describe("stringToBinary", () => {
+    it("should convert 'A' to 32-bit binary", () => {
+        const string = 'A'
+        const binary = [
+          0, 0, 0, 0, 0, 0, 0, 0,
+          0, 0, 0, 0, 0, 0, 0, 0,
+          0, 0, 0, 0, 0, 0, 0, 0,
+          0, 1, 0, 0, 0, 0, 0, 1  
+        ]
+        const result = stringToBinary(string)
+        assert.deepEqual(result, binary)
+    })
+
+    it("should convert 'FRED' to 32-bit binary", () => {
+        const string = 'FRED'
+        const binary = [
+          0, 1, 0, 0, 0, 1, 0, 0,
+          0, 1, 0, 0, 0, 1, 0, 1,
+          0, 1, 0, 1, 0, 0, 1, 0,
+          0, 1, 0, 0, 0, 1, 1, 0  
+        ]
+        const result = stringToBinary(string)
+        assert.deepEqual(result, binary)
+    })
+
+    it("should convert ' :^)' to 32-bit binary", () => {
+        const string = ' :^)'
+        const binary = [
+          0, 0, 1, 0, 1, 0, 0, 1,
+          0, 1, 0, 1, 1, 1, 1, 0,
+          0, 0, 1, 1, 1, 0, 1, 0,
+          0, 0, 1, 0, 0, 0, 0, 0  
+        ]
+        const result = stringToBinary(string)
+        assert.deepEqual(result, binary)
+    })
+})
+```
+* we can use the written character to binary function and the binary padding function to convert to a 32-bit binary number as follows:
+```
+function stringToBinary(string) {
+    let binary = []
+    for (let i = 0; i < string.length; i++) {
+        let char = string[i]
+        binary.unshift(...characterToBinary(char))
+    }
+
+    return padBinary(binary, 32)
+}
+```
+## Bringing It All Together
+* Now, we can:
+  * convert the string into binary by:
+    * converting each character into binary, after converting the character to ASCII, and converting the decimal into binary
+    * padding each character binary to 8 bits
+    * padding each string binary to 32 bits
+  * scramble the 32-bit binary according to the given mapping
+  * converting the scrambled binary number into a decimal
+* Now, lets put it all together
+```
+function encode(string) {
+    const binary = stringToBinary(string)
+    const scrambledBinary = scrambleBits(binary)
+     
+    return binaryToDecimal(scrambledBinary) 
+}
+```
+* Our encoding works!
