@@ -72,6 +72,7 @@ int fib(int n) {
 Solution:
 ```
 many will rush to conclude that its O(n * 2^n)
+fib(n) is called n times (once for each number).
 
 The error is n is changing.
 
