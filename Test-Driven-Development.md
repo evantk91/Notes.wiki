@@ -135,7 +135,7 @@
   * ability to add, change or remove tests with ease
   * frameworks, like Mocha, built to help you with maintainability
 * expressive
-  * build a test suite that is descriptive enough for another developer to read and better understand the purpose of the web appication
-  *
+  * build a test suite that is descriptive enough for another developer to read and better understand the purpose of the web application
+  * it is more likely to stay up-to-date than a README or other documentation
 
  
