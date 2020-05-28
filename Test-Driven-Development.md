@@ -99,7 +99,17 @@
   ```
 * **assert.strictEqual** can be used for evaluating a strict equality
 * **assert.deepEqual** can be used to compare the values within two objects
-  
+## Red-Green-Refactor
+* Red
+  * write tests that describe the intended behavior of implementation code
+  * tests should always fail at first
+  * implementation code is always written in response to a failing test
+* Green
+  * write enough code to make the test pass
+  * executes intended behavior
+* Refactor
+  * clean up and optimize the code following the characteristics of a good test
+  * the tests are passing and should continue to pass through this phase
 
 
 
