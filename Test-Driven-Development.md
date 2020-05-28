@@ -110,8 +110,32 @@
 * Refactor
   * clean up and optimize the code following the characteristics of a good test
   * the tests are passing and should continue to pass through this phase
-
-
-
+## Characteristics of a Good Test
+* Any changes to your test suite should increase its value in at least one of these characteristics:
+  * Fast
+  * Complete
+  * Reliable
+  * Isolated
+  * Maintainable
+  * Expressive
+* Fast
+  * unit tests are fast, while integration tests may end up taking longer
+  * even a small improvement in speed can have a significant impact
+* Complete
+  * provides confidence that your software is working as expected
+  * often in conflict with building a fast test suite
+  * strategies to optimize your test suite for speed and completeness
+* Reliable
+  * consistent and accurate feedback
+  * while addressing a bug in their codebase, the test suite is run several times
+* Isolated
+  * tests that run without impacting other tests in the suite
+  * cleanup persisting data after you run a test
+* maintainable
+  * ability to add, change or remove tests with ease
+  * frameworks, like Mocha, built to help you with maintainability
+* expressive
+  * build a test suite that is descriptive enough for another developer to read and better understand the purpose of the web appication
+  *
 
  
