@@ -71,4 +71,13 @@
 
   console.log(sum); // 10
   ```
+## Objects
+* stores unordered key-value pairs
+* keys are unique, but values are not
+* key-value pairs are also referred to as _properties_
+* **dot notation** is used to access values. chaining key names can be used to access nested values
+* **delete** operator can be used to delete properties
+* objects are **mutable**
+* objects may have property values that are functions known as **object methods**
+
  
