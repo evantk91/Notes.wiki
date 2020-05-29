@@ -17,20 +17,22 @@
     * similar jobs
   * reach out to the person who posted the job. If you dont hear from the person within 5 business days, submit the application
   * How to reach out to a job poster:
-   ```
-   Hi [name],
 
-   I noticed that [Company name] is looking for [your target job title]s. [Insert something here about why you’re 
-   excited about the company and mention something specific that the company does that you think is great.]
+      ```
+      Hi [name],
 
-   [Insert part/most of your elevator pitch that helps the person who posted the job understand who you are] and 
-   I’m very interested in an opportunity where I can [insert something that you want to do that the company also 
-   does, like work with APIs].
+      I noticed that [Company name] is looking for [your target job title]s. [Insert something here about why 
+      you’re excited about the company and mention something specific that the company does that you think is 
+      great.]
 
-   Would you be up for a conversation to talk further about what you’re looking for in this role and how I might 
-   be able to contribute to the team?
+      [Insert part/most of your elevator pitch that helps the person who posted the job understand who you are] 
+      and I’m very interested in an opportunity where I can [insert something that you want to do that the company 
+      also does, like work with APIs].
 
-   Looking forward to hearing from you!
+      Would you be up for a conversation to talk further about what you’re looking for in this role and how I 
+      might be able to contribute to the team?
 
-   [your name] [your email] [your phone number]
-   ```
+      Looking forward to hearing from you!
+
+      [your name] [your email] [your phone number]
+      ```
