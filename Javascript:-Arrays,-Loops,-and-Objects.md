@@ -112,7 +112,7 @@
 * **this** keyword is used to access properties of the object
 * when a function is defined outside of an object, this refers to the global object
 * arrow functions do not have their own this context. Thus, using this with arrow functions is generally a poor choice.
-* getter and setter methods:
+* **getter and setter methods**:
   * offer a way to intercept property access and assignment
   * allow for additional actions to be performed before changes go into effect
     ```
