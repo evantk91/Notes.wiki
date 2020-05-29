@@ -11,6 +11,6 @@
 ## Arrays
 * arrays are accessed by index values
 * length property indicates the number of elements in array
-* .push() adds elements to end of array
-* .pop() removes the last element from an array and returns the element
+* **.push()** adds elements to end of array
+* **.pop()** removes the last element from an array and returns the element
 * arrays are mutable and contents can be manipulated even if declared with const
