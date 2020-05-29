@@ -131,3 +131,16 @@
        }
     }
     ```
+* factory functions accept parameters in order to customize the returned object
+    ```
+    const dogFactory = (name, age, breed) => {
+       return {
+          name: name,
+          age: age,
+          breed: breed,
+          bark() {
+             console.log('Woof!');  
+          }
+       };
+    };
+   ```
