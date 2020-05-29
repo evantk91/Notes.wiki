@@ -17,6 +17,10 @@
     * faster than system test, slower than unit tests
 * number and types of unit and integration tests form the **testing pyramid**
 ## Outside-In Test-Driven Development
+* a failing test does not always inform you to write new implementation code
+* it may require you to implement new functionality at a different level
+* start at the top of the stack and work your way down
+* restart TDD cycle until you need to drop to another layer or address the reason for dropping to the current layer
 
 
 
