@@ -151,5 +151,12 @@
       invented: '1974',
       largestCube: '17x17x17'
    };
+
    const {possiblePermutations, invented, largestCube} = rubiksCubeFacts;
    ```
+* shorthand propert name syntax - object is created with properties that match variables which already exist
+   ```
+   const activity = 'Surfing';
+   const beach = { activity };
+   console.log(beach); // { activity: 'Surfing' }
+   ``` 
