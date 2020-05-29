@@ -154,7 +154,7 @@
 
    const {possiblePermutations, invented, largestCube} = rubiksCubeFacts;
    ```
-* shorthand propert name syntax - object is created with properties that match variables which already exist
+* **shorthand property name syntax** - object is created with properties that match variables which already exist
    ```
    const activity = 'Surfing';
    const beach = { activity };
