@@ -98,5 +98,14 @@
   // by reference and are therefore mutable.
   console.log(origObj.color);
   ```
+* **for...in** loop can be used to iterate over the keys of an object
+  ```
+  let mobile = {
+    brand: 'Samsung',
+    model: 'Galaxy Note 9'
+  };
 
- 
+  for (let key in mobile) {
+    console.log(`${key}: ${mobile[key]}`);
+  }
+  ```
