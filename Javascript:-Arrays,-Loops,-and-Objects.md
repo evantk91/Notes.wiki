@@ -109,3 +109,25 @@
     console.log(`${key}: ${mobile[key]}`);
   }
   ```
+* **this** keyword is used to access properties of the object
+* when a function is defined outside of an object, this refers to the global object
+* arrow functions do not have their own this context. Thus, using this with arrow functions is generally a poor choice.
+* getter and setter methods:
+  * offer a way to intercept property access and assignment
+  * allow for additional actions to be performed before changes go into effect
+    ```
+    const myCat = {
+       _name: 'Snickers',
+       get name(){
+          return this._name
+       },
+       set name(newName){
+          //Verify that newName is a non-empty string before setting as name property
+          if (typeof newName === 'string' && newName.length > 0){
+             this._name = newName; 
+          } else {
+             console.log("ERROR: name must be a non-empty string"); 
+          }
+       }
+    }
+    ```
