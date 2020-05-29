@@ -131,7 +131,7 @@
        }
     }
     ```
-* factory functions accept parameters in order to customize the returned object
+* **factory functions** accept parameters in order to customize the returned object
     ```
     const dogFactory = (name, age, breed) => {
        return {
@@ -143,4 +143,13 @@
           }
        };
     };
+   ```
+* **destructuring assignment** allows object properties to be extracted into specific variables
+   ```
+   const rubiksCubeFacts = {
+      possiblePermutations: '43,252,003,274,489,856,000',
+      invented: '1974',
+      largestCube: '17x17x17'
+   };
+   const {possiblePermutations, invented, largestCube} = rubiksCubeFacts;
    ```
