@@ -44,5 +44,31 @@
     console.log(number);
   }); 
   ```
-* **.map()** - executes callback on each element in an array. returns new array made up of the return values
-* 
+* **.map()** - executes callback on each element in an array. returns new array made up of the return values. original array does not get altered.
+  ```
+  const finalParticipants = ['Taylor', 'Donald', 'Don', 'Natasha', 'Bobby'];
+
+  const announcements = finalParticipants.map(member => {
+    return member + ' joined the contest.';
+  })
+
+  console.log(announcements);
+  ```
+* **.filter()** - executes a callback function on each element, returns only elements for each elements where callback returns true. Returned array is a new array with elements for which callback returns true.
+  ```
+  const randomNumbers = [4, 11, 42, 14, 39];
+  const filteredArray = randomNumbers.filter(n => {  
+     return n > 5;
+  });
+  ```
+* **.reduce()** - iterates through an array and returns a single value. callback takes in two parameters: an accumulator and current element.
+  ```
+  const arrayOfNumbers = [1, 2, 3, 4];
+
+  const sum = arrayOfNumbers.reduce((accumulator, currentValue) => {  
+    return accumulator + currentValue;
+  });
+
+  console.log(sum); // 10
+  ```
+ 
