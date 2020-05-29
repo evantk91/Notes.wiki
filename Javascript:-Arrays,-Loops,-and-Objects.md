@@ -18,4 +18,17 @@
 * **for** loop - set initialization, stopping condition, and iteration statement
 * **while** loop - executed as long as specified condition evaluates to true
 * **do...while** loop - executes a block of code once, checks if a condition is true, and then repeats the loop as long as the condition is true
-* **break** keyword is used to exit the loop immediately  
+* **break** keyword is used to exit the loop immediately
+## Iterators
+* functions can be assigned as values to variables
+* functions can be passed into other functions as parameters or returned from them as well
+* **.forEach()** - executes a callback on each of the elements in an array
+```
+const numbers = [28, 77, 45, 99, 27];
+
+numbers.forEach(number => {  
+  console.log(number);
+}); 
+```
+* **.map()** - executes callback on each element in an array. returns new array made up of the return values
+* 
