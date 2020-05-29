@@ -22,13 +22,27 @@
 ## Iterators
 * functions can be assigned as values to variables
 * functions can be passed into other functions as parameters or returned from them as well
-* **.forEach()** - executes a callback on each of the elements in an array
-```
-const numbers = [28, 77, 45, 99, 27];
+  ```
+  const isEven = (n) => {
+     return n % 2 == 0;
+  }
 
-numbers.forEach(number => {  
-  console.log(number);
-}); 
-```
+  let printMsg = (evenFunc, num) => {
+     const isNumEven = evenFunc(num);
+     console.log(`The number ${num} is an even number: ${isNumEven}.`)
+  }
+
+  // Pass in isEven as the callback function
+  printMsg(isEven, 4); 
+  // Prints: The number 4 is an even number: True.
+  ```
+* **.forEach()** - executes a callback on each of the elements in an array
+  ```
+  const numbers = [28, 77, 45, 99, 27];
+
+  numbers.forEach(number => {  
+    console.log(number);
+  }); 
+  ```
 * **.map()** - executes callback on each element in an array. returns new array made up of the return values
 * 
