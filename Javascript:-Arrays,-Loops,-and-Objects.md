@@ -79,5 +79,6 @@
 * **delete** operator can be used to delete properties
 * objects are **mutable**
 * objects may have property values that are functions known as **object methods**
+* objects are passed _by reference_ and therefore accessible and mutable
 
  
