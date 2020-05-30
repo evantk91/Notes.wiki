@@ -36,3 +36,20 @@
 
       [your name] [your email] [your phone number]
       ```
+  * only explicitly ask for a job when you are reaching out to a recruiter or HR
+  * avoid directly asking to be a linkedIn connection if you never met the person. Find a way to email that person first
+## Leveraging LinkedIn Groups
+* swarming with recruiters
+* three key activities:
+  * conversations
+    * read the posts and add content
+    * start a conversation and be seen as a thought leader
+    * like or comment on a post from another member
+    * answer a question posted
+    * get attention for yourself and your ideas since this could lead to employers checking out your profile
+  * job board
+    * most groups have their own job board
+  * member list
+    * great place to network with people who can lead to your next position
+    * pull up a list of everyone in the group - find recruiters, hiring managers, and employees of the companies you are interested in
+    * direct message anyone in the group, up to 15 messages a month
