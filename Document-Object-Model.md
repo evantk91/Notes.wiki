@@ -19,3 +19,4 @@
     * script will mostly interact with DOM nodes of type elements
   * **document** object allows access to the root node
   * specific elements are accessed through the document object
+  * **innerHTML** property - accesses the contents of an element. Contents can then be changed.
