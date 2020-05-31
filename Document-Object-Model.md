@@ -16,3 +16,6 @@
     * descendants of the root nod are the HTML elements
     * **parent node** - closest connected node to another node in the direction towards the root
     * **child node** - closest connected node to another node in the direction away from the root
+    * script will mostly interact with DOM nodes of type elements
+  * **document** object allows access to the root node
+  * specific elements are accessed through the document object
