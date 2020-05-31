@@ -8,3 +8,11 @@
   * **defer** attribute - loads the script file, but executes after parsing the rest of the HTML elements
   * **async** attribute - HTML parser will continue parsing the rest of the HTML as the script is downloaded in the background (async should be used for scripts that are independent of other scripts)
   * if it doesnt matter when the script file is executed, **async** optimizes web page loading
+* Document Object Model
+  * language agnostic structure implemented by browsers to allow scripting languages to access, modify, and update the structure of an HTML web page in an organized way
+  * link between HTML and scripting language
+  * DOM tree:
+    * top most node is the **root node**
+    * descendants of the root nod are the HTML elements
+    * **parent node** - closest connected node to another node in the direction towards the root
+    * **child node** - closest connected node to another node in the direction away from the root
