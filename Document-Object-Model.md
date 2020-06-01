@@ -24,3 +24,10 @@
   * **querySelector()** - allows specification of a CSS selector and then returns the first element that matches that selector
   * **getElementByID()** - accesses elements directly by ID
   * **style** property - provides access to the the inline style of that HTML tag
+* Create and Insert Elements
+  * **createElement(tagName)** - creates a new empty element based on the specified tag name passed in
+  * In order to add it to the webpage, it must be assigned to be a child of a DOM element
+  * **appendChild()** - adds a child element as the last child node
+  * **removeChild()** - removes a specified child from a parent
+  * **hidden** property - allows you to hide an element (this is not the same as setting the visibility to hidden)
+  
