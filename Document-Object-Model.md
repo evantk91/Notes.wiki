@@ -30,4 +30,5 @@
   * **appendChild()** - adds a child element as the last child node
   * **removeChild()** - removes a specified child from a parent
   * **hidden** property - allows you to hide an element (this is not the same as setting the visibility to hidden)
+  * **parentNode** - returns the parent node, **children** - returns a list of element's children 
   
