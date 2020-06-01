@@ -20,3 +20,7 @@
   * **document** object allows access to the root node
   * specific elements are accessed through the document object
   * **innerHTML** property - accesses the contents of an element. Contents can then be changed.
+* DOM selectors
+  * **querySelector()** - allows specification of a CSS selector and then returns the first element that matches that selector
+  * **getElementByID()** - accesses elements directly by ID
+  * **style** property - provides access to the the inline style of that HTML tag
