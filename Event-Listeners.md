@@ -49,4 +49,8 @@
     * **mousedown** - fires when mouse is pressed down
     * **mouseup** - fires when mouse is released
     * **mouseover** - fires when mouse enters the content of an element
-    * **mouseout** - fires when mouse leaves the content of an element 
+    * **mouseout** - fires when mouse leaves the content of an element
+  * keyboard events:
+    * **keydown** - fires when key is pressed down
+    * **keyup** - fires when user releases key
+    * **keypress** - fires when key is pressed then released 
