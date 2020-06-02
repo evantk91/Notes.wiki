@@ -6,7 +6,10 @@
   * specific event causes a specific response
   * events in the browser take place without being noticed with no event handler associated
   * registered events are interpreted as **event objects** with properties and methods
-  * event handler function is registered as a property attached to the DOM element or **event target**
+  * event handler:
+    * **event target** is first accessed
+    * event handler property is created which consists of the **event target** followed by the **event name**
+    * event handler function is assigned to the property
     ```
     let eventTarget = document.getElementById('targetElement');
     eventTarget.onclick = function() {
