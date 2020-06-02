@@ -32,7 +32,7 @@
        eventTarget.addEventListener('click', eventHandlerFunction);
        ``` 
     * addEventListener must be used if multiple event handlers are registered
-    * removeEventListener stops the code from listening for an event to fire when it no longer needs to
+    * **removeEventListener** stops the code from listening for an event to fire when it no longer needs to
 
        ```
        eventTarget.removeEventListener('click', eventHandlerFunction);
