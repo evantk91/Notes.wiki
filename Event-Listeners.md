@@ -41,4 +41,12 @@
   * events are stored in objects with their related data and functionality as properties and methods
   * **target** property - access the element that triggered the event
   * **type** property - access the name of the event
-  * **timeStamp** property - access the number of milliseconds that passed since the document loaded and the event was triggered 
+  * **timeStamp** property - access the number of milliseconds that passed since the document loaded and the event was triggered
+* event types
+  * most events in the DOM take place without being noticed because there are no event handlers connected to them
+  * some registered events don’t depend on user interactions to fire
+  * mouse events:
+    * **mousedown** - fires when mouse is pressed down
+    * **mouseup** - fires when mouse is released
+    * **mouseover** - fires when mouse enters the content of an element
+    * **mouseout** - fires when mouse leaves the content of an element 
