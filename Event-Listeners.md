@@ -26,9 +26,14 @@
 
        eventTarget.onclick = eventHandlerFunction;
        ```
-    * addEventListener is another common syntax, it waits for a specific event to occur
+    * **addEventListener** is another common syntax, it waits for a specific event to occur
 
        ```
        eventTarget.addEventListener('click', eventHandlerFunction);
        ``` 
     * addEventListener must be used if multiple event handlers are registered
+    * removeEventListener stops the code from listening for an event to fire when it no longer needs to
+
+       ```
+       eventTarget.removeEventListener('click', eventHandlerFunction);
+       ```
