@@ -3,3 +3,4 @@
 * [Arrays, Loops, and Objects](https://github.com/evantk91/Notes/wiki/Javascript:-Arrays,-Loops,-and-Objects)
 * [Document Object Model](https://github.com/evantk91/Notes/wiki/Document-Object-Model)
 * [Event Listeners](https://github.com/evantk91/Notes/wiki/Event-Listeners)
+* [Handlebars](https://github.com/evantk91/Notes/wiki/Handlebars)
