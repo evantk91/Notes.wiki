@@ -37,3 +37,8 @@
        ```
        eventTarget.removeEventListener('click', eventHandlerFunction);
        ```
+* event object properties
+  * events are stored in objects with their related data and functionality as properties and methods
+  * **target** property - access the element that triggered the event
+  * **type** property - access the name of the event
+  * **timeStamp** property - access the number of milliseconds that passed since the document loaded and the event was triggered 
