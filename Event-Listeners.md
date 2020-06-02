@@ -53,4 +53,5 @@
   * keyboard events:
     * **keydown** - fires when key is pressed down
     * **keyup** - fires when user releases key
-    * **keypress** - fires when key is pressed then released 
+    * **keypress** - fires when key is pressed then released
+    * key property stores the value of the key pressed by the user 
