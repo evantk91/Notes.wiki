@@ -10,9 +10,21 @@
     * **event target** is first accessed
     * event handler property is created which consists of the **event target** followed by the **event name**
     * event handler function is assigned to the property
-    ```
-    let eventTarget = document.getElementById('targetElement');
-    eventTarget.onclick = function() {
+       ```
+       let eventTarget = document.getElementById('targetElement');
+       eventTarget.onclick = function() {
 
-    }
-    ``` 
+       }
+       ```
+    * event handlers can be named to allow code to remain organized and reuseable
+       ```
+       let eventHandlerFunction = function() {
+
+       }
+
+       eventTarget.onclick = eventHandlerFunction;
+       ```
+    * addEventListener is another common syntax, it waits for a specific event to occur
+       ```
+       eventTarget.addEventListener('click', eventHandlerFunction);
+       ``` 
