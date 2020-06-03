@@ -9,6 +9,11 @@
      ```
 
   2. create a handlebars script in HTML file
+
+     ```
+     <script id="ice-cream" type="text/x-handlebars-template"></script>
+     ```
+
   3. in JavaScript file, grab the HTML stored in the handlebars scripts
   4. use **handlebars.compile()** to return templating function
   5. pass in a **context** object into the templating function to get a complied temperate
