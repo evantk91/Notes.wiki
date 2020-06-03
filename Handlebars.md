@@ -42,3 +42,10 @@
 ## Handlebar expressions
   * expressions are wrapped in double braces, {{...}}
   * the expressions are replaced with the corresponding value defined in the context object
+  * if expression: the code block between those expressions will be added to the final HTML template if the argument provided is truthy.
+
+     ```
+     {{#if argument}}
+        // Code to include if the provided argument is truthy 
+     {{/if}}
+     ```
