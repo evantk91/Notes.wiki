@@ -60,4 +60,12 @@
      {{/each}}
      ```
     someArray is passed in by the context object, this expression is replaced by elements of the array
+
+  * this expression is also used to access properties of the object
+    
+    ```
+    {{#each someArray}}
+       <p>The current shape is: {{this.shape}}!</p>
+    {{/each}}
+    ```
   
