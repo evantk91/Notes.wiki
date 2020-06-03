@@ -59,4 +59,5 @@
         <p>{{this}} is the current element!</p>
      {{/each}}
      ```
+    someArray is passed in by the context object, this expression is replaced by elements of the array
   
