@@ -51,4 +51,12 @@
         // Code to include if the provided argument is falsy  
      {{/if}}
      ```
+
+  * **each expression**: allows you to iterate through an array
+    
+     ```
+     {{#each someArray}}
+        <p>{{this}} is the current element!</p>
+     {{/each}}
+     ```
   
