@@ -15,9 +15,30 @@
      ```
 
   3. in JavaScript file, grab the HTML stored in the handlebars scripts
+
+     ```
+     const source = document.getElementById('ice-cream').innerHTML
+     ```
+
   4. use **handlebars.compile()** to return templating function
+
+     ```
+     const template = Handlebars.compile(source)
+     ```
   5. pass in a **context** object into the templating function to get a complied temperate
+
+     ```
+     const context = {
+         flavor: 'vanilla'
+     }
+     const compliedHTML = template(context)
+     ```
   6. render on the web page
+
+     ```
+     const iceCreamText = document.getElementById('scream')
+     iceCreamText.innerHTML = compliedHTML
+     ```
 ## Handlebar expressions
   * expressions are wrapped in double braces, {{...}}
   * the expressions are replaced with the corresponding value defined in the context object
