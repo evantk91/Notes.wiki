@@ -97,3 +97,6 @@
       }
    }
    ```
+* **extends** makes the methods of the animal class available inside of the cat class
+* **super** calls the constructor of the parent class
+* **super** must always be called before using the **this** keyword
