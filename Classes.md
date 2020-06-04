@@ -44,3 +44,24 @@
 * getter syntax is similar to objects
 * methods are not separated by commas
 * properties prepended by underscores indicates properties that should not be accessed directly
+
+   ```
+   class Dog {
+      constructor(name) {
+         this._name = name;
+         this._behavior = 0;
+      }
+
+      get name() {
+         return this._name;
+      }
+
+      get behavior() {
+         return this._behavior;
+      }
+
+      incrementBehavior() {
+         this._behavior++;
+      }
+   }
+   ```
