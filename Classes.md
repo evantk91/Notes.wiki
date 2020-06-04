@@ -100,5 +100,23 @@
 * **extends** makes the methods of the animal class available inside of the cat class
 * **super** calls the constructor of the parent class
 * **super** must always be called before using the **this** keyword
+
 * the benefits of inheritance grow as the number and size of your subclasses increase
 * you can change the properties of multiple subclasses using a parent class
+## Static Methods
+* methods called directly from the class, but not from an instance of the class
+* denoted using the **static** keyword
+  ```
+  class Animal {
+    constructor(name) {
+      this._name = name;
+      this._behavior = 0;
+    }
+
+    static generateName() {
+      const names = ['Angel', 'Spike', 'Buffy', 'Willow', 'Tara'];
+      const randomNumber = Math.floor(Math.random()*5);
+      return names[randomNumber];
+    }
+  } 
+  ```
