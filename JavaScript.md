@@ -4,3 +4,4 @@
 * [Document Object Model](https://github.com/evantk91/Notes/wiki/Document-Object-Model)
 * [Event Listeners](https://github.com/evantk91/Notes/wiki/Event-Listeners)
 * [Handlebars](https://github.com/evantk91/Notes/wiki/Handlebars)
+* [Classes](https://github.com/evantk91/Notes/wiki/Classes)
