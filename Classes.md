@@ -65,3 +65,35 @@
       }
    }
    ```
+
+## Inheritance
+* when multiple classes share properties or methods, they can **inherit** from a parent class
+   ```
+   class Animal {
+      constructor(name) {
+         this._name = name;
+         this._behavior = 0;
+      }
+
+      get name() {
+         return this._name;
+      }
+
+      get behavior() {
+         return this._behavior;
+      }   
+
+      incrementBehavior() {
+         this._behavior++;
+      }
+   } 
+   ```
+* We can extend the shared properties and methods to the subclass, Cat:
+   ```
+   class Cat extends Animal {
+      constructor(name, usesLitter) {
+         super(name);
+         this._usesLitter = usesLitter;
+      }
+   }
+   ```
