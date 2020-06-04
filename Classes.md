@@ -106,6 +106,7 @@
 ## Static Methods
 * methods called directly from the class, but not from an instance of the class
 * denoted using the **static** keyword
+
   ```
   class Animal {
     constructor(name) {
