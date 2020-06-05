@@ -5,3 +5,13 @@
    * reuse and recycle defined logic in different parts of our application
    * keep information private and protected from other modules
    * prevent pollution of the global namespace and potential naming collisions, by cautiously selecting variables and behavior we load into a program
+## Module exports
+* making modules available for use in another file
+* Every JavaScript file run in Node has a local **module** object with an **exports** property used to define what should be exported from the file
+
+  ```
+  let Menu = {};
+  Menu.specialty = "Roasted Beet Burger with Mint Sauce";
+
+  module.exports = Menu; 
+  ```
