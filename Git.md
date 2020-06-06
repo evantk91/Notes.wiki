@@ -7,4 +7,9 @@
 * **git status** - tracks status of changes
 * **git add** - adds file to the staging area
 * **git diff** - check the differences between the working directory and the staging area
-* **git commit** - permanently stores changes from the staging area inside the repository.
+* **git commit** - permanently stores changes from the staging area inside the repository
+
+  ```
+  git commit -m "message"
+  ```
+* **git log** - displays list of commits
