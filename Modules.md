@@ -42,9 +42,10 @@
 * Use the module and its properties within a program
 ## Export Default
 * As of ES6, JavaScript supports a new more readable and flexible syntax
-* default export - allows for one export per file
+* **default export** - allows for one export per file
 
   ```
   let Menu = {};
   export default Menu;
   ```
+* ES6 syntax is typically used for front-end development while module.exports is used for Node.js development
