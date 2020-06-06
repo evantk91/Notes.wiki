@@ -5,3 +5,4 @@
 * [Event Listeners](https://github.com/evantk91/Notes/wiki/Event-Listeners)
 * [Handlebars](https://github.com/evantk91/Notes/wiki/Handlebars)
 * [Classes](https://github.com/evantk91/Notes/wiki/Classes)
+* [Modules](https://github.com/evantk91/Notes/wiki/Modules)
