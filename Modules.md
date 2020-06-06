@@ -74,4 +74,5 @@
   console.log(specialty);
   ```
 
-* variables and functions can be exported upon declaration 
+* variables and functions can be exported upon declaration
+* exports and imports can be aliased using **as** keyword 
