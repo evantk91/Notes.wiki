@@ -40,3 +40,11 @@
 
 * Import the module using require() and assign it to a local variable
 * Use the module and its properties within a program
+## Export Default
+* As of ES6, JavaScript supports a new more readable and flexible syntax
+* default export - allows for one export per file
+
+  ```
+  let Menu = {};
+  export default Menu;
+  ```
