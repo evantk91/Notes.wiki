@@ -15,6 +15,16 @@
 
   module.exports = Menu; 
   ```
+* any collection of data and functions can be exported as an object using **module.exports**
+
+  ```
+  module.exports = {
+     specialty: "Roasted Beet Burger with Mint Sauce",
+     getSpecialty: function() {
+        return this.specialty;
+     } 
+  }; 
+  ```
 
 * use require to import exported modules,
 
