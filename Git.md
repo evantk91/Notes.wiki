@@ -5,3 +5,4 @@
    2. Staging Area - lists the changes you make to the working directory
    3. Repository - stores those changes as different versions of the project
 * **git status** - tracks status of changes
+* **git add** - adds file to the staging area
