@@ -13,3 +13,9 @@
   git commit -m "message"
   ```
 * **git log** - displays list of commits
+## Git Backtracking
+* **head commit** - git commit you are currently on
+
+   ```
+   git show HEAD
+   ```
