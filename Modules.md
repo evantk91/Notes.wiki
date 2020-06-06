@@ -15,3 +15,18 @@
 
   module.exports = Menu; 
   ```
+
+* use require to import exported modules,
+
+  ```
+  const Menu = require('./menu.js');
+
+  function placeOrder() {
+     console.log('My order is: ' + Menu.specialty);
+  }
+
+  placeOrder(); 
+  ```
+
+* Import the module using require() and assign it to a local variable
+* Use the module and its properties within a program
