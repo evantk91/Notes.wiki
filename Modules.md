@@ -72,4 +72,6 @@
   ```
   import { specialty, isVegetarian } from './menu';
   console.log(specialty);
-  ``` 
+  ```
+
+* variables and functions can be exported upon declaration 
