@@ -55,7 +55,7 @@
   import Menu from './menu';
   ```
 
-* **Named exports** - each export is stored in its own variable
+* **named exports** - each export is stored in its own variable
 
   ```
   let specialty = '';
