@@ -54,3 +54,15 @@
   ```
   import Menu from './menu';
   ```
+
+* **Named exports** - each export is stored in its own variable
+
+  ```
+  let specialty = '';
+  function isVegetarian() {
+  }; 
+  function isLowSodium() {
+  }; 
+
+  export { specialty, isVegetarian };
+  ``` 
