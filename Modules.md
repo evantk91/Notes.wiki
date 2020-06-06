@@ -75,4 +75,6 @@
   ```
 
 * variables and functions can be exported upon declaration
-* exports and imports can be aliased using **as** keyword 
+* exports and imports can be aliased using **as** keyword
+* if an export is aliased, import using aliased name
+* imports can be aliased at import if not at export 
