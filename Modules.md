@@ -49,3 +49,8 @@
   export default Menu;
   ```
 * ES6 syntax is typically used for front-end development while module.exports is used for Node.js development
+* import keyword is used for importing objects:
+  
+  ```
+  import Menu from './menu';
+  ```
