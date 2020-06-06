@@ -1,1 +1,6 @@
-* 
+## Basic Git Workflow
+* **git init** - sets up all the tools Git needs to begin tracking changes made to the project
+* git projects are made of three parts:
+   1. Working Directory
+   2. Staging Area - lists the changes you make to the working directory
+   3. Repository - stores those changes as different versions of the project
