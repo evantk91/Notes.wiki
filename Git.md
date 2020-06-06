@@ -4,3 +4,4 @@
    1. Working Directory
    2. Staging Area - lists the changes you make to the working directory
    3. Repository - stores those changes as different versions of the project
+* **git status** - tracks status of changes
