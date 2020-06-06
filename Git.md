@@ -6,3 +6,4 @@
    3. Repository - stores those changes as different versions of the project
 * **git status** - tracks status of changes
 * **git add** - adds file to the staging area
+* **git diff** - check the differences between the working directory and the staging area
