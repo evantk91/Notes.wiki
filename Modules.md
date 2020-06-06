@@ -65,4 +65,11 @@
   }; 
 
   export { specialty, isVegetarian };
+  ```
+
+* **named imports** - each import is stored in its own variable
+
+  ```
+  import { specialty, isVegetarian } from './menu';
+  console.log(specialty);
   ``` 
