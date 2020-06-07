@@ -68,3 +68,9 @@
   fencing version of line
   >>>>>>> fencing
   ```
+* To resolve, delete the markups and leave the version of the code chosen
+* After the branch has been integrated into master, it has served its purpose and can be deleted,
+
+  ```
+  git branch -d branch_name
+  ```
