@@ -34,3 +34,10 @@
    ```
    git reset commit_SHA
    ```
+## Git Branching
+* allows experimentation with different versions of the project
+* separate branches have no affect on the master branch until merged
+
+  ```
+  git branch branch_name
+  ```
