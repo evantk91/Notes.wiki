@@ -47,3 +47,8 @@
   ```
   git branch branch_name
   ```
+* To switch to a new branch,
+  
+  ```
+  git checkout branch_name
+  ```
