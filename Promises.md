@@ -1,0 +1,16 @@
+## Introduction
+* asynchronous operation - allows the computer to “move on” to other tasks while waiting for the asynchronous operation to complete
+* time-consuming operations don’t have to bring everything else in our programs to a halt
+* JavaScript allows us to execute other tasks while awaiting their compile
+* **Promise** - object representing the eventual outcome of an asynchronous operation
+* Promise can have three states: pending, fulfilled, rejected
+* Construct a new promise with the following,
+   
+   ```
+   const executorFunction = (resolve, reject) => { };
+   const myFirstPromise = new Promise(executorFunction);
+   ```
+   * **executor** function generally starts an asynchronous operation and dictates how the promise should be settled
+   * executor is passed two functions as arguments resolve and reject
+   * **resolve()** will change the promise’s status from pending to fulfilled, and the promise’s resolved value will be set to the argument passed into resolve()
+   * **reject()** will change the promise’s status from pending to rejected, and the promise’s rejection reason will be set to the argument passed into reject()
