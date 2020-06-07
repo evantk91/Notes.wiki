@@ -59,3 +59,12 @@
   ```
 * **merge conflict** - occurs when master and branch have differences
 * merge conflicts occur when the branch is merged into master
+* git indicates the conflict as follows:
+
+  ```
+  <<<<<<< HEAD
+  master version of line
+  =======
+  fencing version of line
+  >>>>>>> fencing
+  ```
