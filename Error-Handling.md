@@ -27,32 +27,4 @@
   * Fix the identified bug and run your code again
 * Use google, documentation, or stack overflow for reference
 ## Error Handling
-* the process of programmatically anticipating and addressing errors
-* runtime error
-  * error that occurs during the execution of the code
-  * runtime errors stop the execution of the code
-* JavaScript errors are objects with a name and a message property
-* **Error** function - creates a custom error object
-  
-  ```
-  Error(message string)
-  ```
-* an error must be thrown to halt the program
-* To throw an error, use the throw keyword,
-
-  ```
-  throw Error(message)
-  ```
-* try...catch statement is used to anticipate and handle errors
-  * try block - code that we anticipate might throw an error
-  * catch block - accepts the thrown error, contains code to handle the error
-
-    ```
-    try {
-       throw Error('This error will get caught');
-    } catch(e) {
-       console.log('The thrown error that was caught');
-    }
-    ```
-  * handles thrown error and allows program to continue running
-  * beneficial when we need to use data from an external source
+* process of programmatically anticipating and handling errors
