@@ -78,8 +78,15 @@
 ## Git Teamwork
 * Git offers a suite of collaboration tools to make working with others on a project easier
 * remote git repository - allows multiple collaborators to work on the same Git project from different locations
-* To get your own copy of a remote repository, use the **clone** command:
+* To get local copy of a remote repository, use the **clone** command:
 
   ```
   git clone remote_location clone_name
+  ```
+
+* the remote addressed is named origin on the local repository
+* the list of remote branches are displayed by calling
+  
+  ```
+  git remote -v
   ```
