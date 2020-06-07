@@ -46,3 +46,11 @@
 * try...catch statement is used to anticipate and handle errors
   * try block - code that we anticipate might throw an error
   * catch block - accepts the thrown error, contains code to handle the error
+
+    ```
+    try {
+       throw Error('This error will get caught');
+    } catch(e) {
+       console.log('The thrown error that was caught in the try...catch statement');
+    }
+    ```
