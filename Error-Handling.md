@@ -16,3 +16,9 @@
   * Syntax Error
   * Reference Error
   * Type Error
+* Error Handling Process:
+  1. Run your code. Using the first error’s stack trace, identify the error’s type, description, and location.
+  2. Go to the file name and line number indicated by the error stack trace. Using the error type and description, identify the bug in your code.
+  3. Fix the bug and re-run your code.
+  4. Repeat steps 1-3 until your code no longer throws any errors.
+* Locating silent bugs caused by improper logic are determined by printing out results
