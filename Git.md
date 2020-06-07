@@ -97,3 +97,9 @@
   ```
 
 * fetch does not merge the changes to the local repo, but creates a local remote branch
+* workflow for Git collaborations:
+  * Fetch and merge changes from the remote
+  * Create a branch to work on a new project feature
+  * Develop the feature on your branch and commit your work
+  * Fetch and merge from the remote again
+  * Push your branch up to remote for review
