@@ -84,9 +84,16 @@
   git clone remote_location clone_name
   ```
 
-* the remote addressed is named origin on the local repository
+* the remote addressed is named **origin** on the local repository
 * the list of remote branches are displayed by calling
   
   ```
   git remote -v
   ```
+* To see if changes have been made to the remote and to bring down changes to a local branch,
+
+  ```
+  git fetch
+  ```
+
+* fetch does not merge the changes to the local repo, but creates a local remote branch
