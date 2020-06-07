@@ -25,3 +25,4 @@
   * Print out all starting variables, existing values, and arguments
   * Add console.log() statements to ensure updated variables have the values that you now expect and that the block of code is being executed
   * Fix the identified bug and run your code again
+* Use google, documentation, or stack overflow for reference
