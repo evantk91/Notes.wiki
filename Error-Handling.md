@@ -27,3 +27,8 @@
   * Fix the identified bug and run your code again
 * Use google, documentation, or stack overflow for reference
 ## Error Handling
+* the process of programmatically anticipating and addressing errors
+* **runtime error** - error that occurs during the execution of the code
+* runtime errors stop the execution of the code
+* JavaScript errors are objects with a name and a message property
+* **Error** function - creates a custom error object
