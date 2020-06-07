@@ -103,3 +103,8 @@
   * Develop the feature on your branch and commit your work
   * Fetch and merge from the remote again
   * Push your branch up to remote for review
+* To push your remote branch up to master for review and merging, 
+
+  ```
+  git push origin head
+  ```
