@@ -28,7 +28,18 @@
 * Use google, documentation, or stack overflow for reference
 ## Error Handling
 * the process of programmatically anticipating and addressing errors
-* **runtime error** - error that occurs during the execution of the code
-* runtime errors stop the execution of the code
+* runtime error
+  * error that occurs during the execution of the code
+  * runtime errors stop the execution of the code
 * JavaScript errors are objects with a name and a message property
 * **Error** function - creates a custom error object
+  
+  ```
+  Error(message string)
+  ```
+* an error must be thrown to halt the program
+* To throw an error, use the throw keyword,
+
+  ```
+  throw Error(message)
+  ```
