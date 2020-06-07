@@ -19,3 +19,8 @@
    ```
    git show HEAD
    ```
+* To restore the directory to exactly as it did when you made the last commit
+
+   ```
+   git checkout HEAD filename
+   ```
