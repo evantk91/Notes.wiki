@@ -6,3 +6,4 @@
 * [Handlebars](https://github.com/evantk91/Notes/wiki/Handlebars)
 * [Classes](https://github.com/evantk91/Notes/wiki/Classes)
 * [Modules](https://github.com/evantk91/Notes/wiki/Modules)
+* [Error Handling](https://github.com/evantk91/Notes/wiki/Error-Handling)
