@@ -24,3 +24,8 @@
    ```
    git checkout HEAD filename
    ```
+* To resets the file in the staging area to be the same as the HEAD commit,
+
+   ```
+   git reset HEAD filename
+   ```
