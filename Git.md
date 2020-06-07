@@ -57,3 +57,5 @@
   ```
   git merge branch_name
   ```
+* **merge conflict** - occurs when master and branch have differences
+* merge conflicts occur when the branch is merged into master
