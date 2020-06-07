@@ -14,3 +14,5 @@
    * executor is passed two functions as arguments resolve and reject
    * **resolve()** will change the promise’s status from pending to fulfilled, and the promise’s resolved value will be set to the argument passed into resolve()
    * **reject()** will change the promise’s status from pending to rejected, and the promise’s rejection reason will be set to the argument passed into reject()
+## Handling Promise Objects
+* setTimeout()
