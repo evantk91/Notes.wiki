@@ -37,6 +37,12 @@
 ## Git Branching
 * allows experimentation with different versions of the project
 * separate branches have no affect on the master branch until merged
+* To check current branch,
+
+  ```
+  git branch
+  ```
+* To create a new branch,
 
   ```
   git branch branch_name
