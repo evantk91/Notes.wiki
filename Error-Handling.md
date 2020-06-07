@@ -43,3 +43,6 @@
   ```
   throw Error(message)
   ```
+* try...catch statement is used to anticipate and handle errors
+  * try block - code that we anticipate might throw an error
+  * catch block - accepts the thrown error, contains code to handle the error
