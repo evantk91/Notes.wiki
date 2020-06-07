@@ -15,4 +15,17 @@
    * **resolve()** will change the promise’s status from pending to fulfilled, and the promise’s resolved value will be set to the argument passed into resolve()
    * **reject()** will change the promise’s status from pending to rejected, and the promise’s rejection reason will be set to the argument passed into reject()
 ## Handling Promise Objects
-* setTimeout()
+* setTimeout() - node API that uses callback functions to schedule tasks to be performed after a delay in milliseconds)
+
+   ```
+   const delayedHello = () => {
+      console.log('Hi! This is an asynchronous greeting!');
+   };
+
+   setTimeout(delayedHello, 2000);
+   ```
+
+* Asynchronous JavaScript runs on an event loop
+  * After the delay, the callback is added to the queue
+  * Before it can run, synchronous code in front in the queue will run
+  * Then, the callback is executed when it is reached in the queue
