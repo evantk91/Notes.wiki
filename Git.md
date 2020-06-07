@@ -52,3 +52,8 @@
   ```
   git checkout branch_name
   ```
+* To update master branch with current branch,
+
+  ```
+  git merge branch_name
+  ```
