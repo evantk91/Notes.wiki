@@ -12,3 +12,7 @@
   * What type of error was thrown?
   * What is the error message?
 * A large part of debugging errors is recognizing which pieces of information are useful and which ones aren’t 
+* Error Types:
+  * Syntax Error
+  * Reference Error
+  * Type Error
