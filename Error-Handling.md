@@ -54,3 +54,5 @@
        console.log('The thrown error that was caught');
     }
     ```
+  * handles thrown error and allows program to continue running
+  * beneficial when we need to use data from an external source
