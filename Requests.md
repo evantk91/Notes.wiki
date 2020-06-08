@@ -42,4 +42,6 @@
   * PUT - updates a specific resource
   * DELETE - remove a specific resource by id
 * In the header, the client sends the type of content that it is able to receive from the server
+* paths should be designed to help the client know what is going on
+* the server must include a content type in the header of the response
 
