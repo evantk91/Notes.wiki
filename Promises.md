@@ -87,6 +87,7 @@
   * if every promise resolves, an array containing the resolve value from each promise is returned
   * if any promise is rejected, single promise is returned with reason promise was rejected
 
+
    ```
    let myPromises = Promise.all([returnsPromOne(), returnsPromTwo(), returnsPromThree()]);
 
