@@ -12,3 +12,14 @@
   GET / HTTP/1.1
   Host: www.codecademy.com
   ```
+* The server's response may be:
+
+  ```
+  HTTP/1.1 200 OK
+  Content-Type: text/html
+  ```
+
+* HTTP status code signifies that the resource was found
+## Representational State Transfer
+* characterized by how they are stateless and separate the concerns of client and server
+* As long as each side knows what format of messages to send to the other, client and server can be kept modular and separate. 
