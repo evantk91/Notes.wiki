@@ -78,6 +78,23 @@
            console.log(secondResolveVal);
         });
      ```
-* common pitfalls:
+* **common pitfalls:**
   * avoid nesting promises instead of chaining
   * forgetting to return a promise (since this wont cause an error it can be difficult to debug)
+* promise composition is a great way to handle situations where asynchronous operations depend on each other or execution order matters
+* **Promise.all()** is used to run promises concurrently when order of execution does not matter
+  * accepts an array of promises and returns a single promise
+  * if every promise resolves, an array containing the resolve value from each promise is returned
+  * if any promise is rejected, single promise is returned with reason promise was rejected
+
+   ```
+   let myPromises = Promise.all([returnsPromOne(), returnsPromTwo(), returnsPromThree()]);
+
+   myPromises
+   .then((arrayOfValues) => {
+      console.log(arrayOfValues);
+   })
+   .catch((rejectionReason) => {
+      console.log(rejectionReason);
+   });
+   ```
