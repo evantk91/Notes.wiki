@@ -44,5 +44,5 @@
 * easier to maintain and debug code
 * easier to store and refer to promises further back in the chain
 ## Error Handling
-* using along with try...catch, we are able to handle errors similar to synchronous code
-* we can use async-await in combination with catch to catch asynchronous and synchronous errors
+* using along with **try...catch**, we are able to handle errors similar to synchronous code
+* we can use async-await in combination with **catch** to catch asynchronous and synchronous errors
