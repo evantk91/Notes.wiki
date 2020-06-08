@@ -57,3 +57,5 @@
       console.log(await firstPromise, await secondPromise);
    }
    ```
+* alternatively, we can apply await to Promises.all(). This promise will resolve when all of the promises in the argument array have resolved.
+* Promises.all allows us to take advantage of asynchronicity and has the benefit of failing fast when any one has been rejected
