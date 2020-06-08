@@ -34,24 +34,36 @@
     * success handler - contains logic for promise resolving
     * failure handler - contains logic for promise rejecting
   * always returns a promise
+  * returns a promise with the same settled value if no appropriate handler was provided
   
-  ```
-  let prom = new Promise((resolve, reject) => {
-     let num = Math.random();
-     if (num < .5 ){
-        resolve('Yay!');
-     } else {
-        reject('Ohhh noooo!');
-     }
-  });
+     ```
+     let prom = new Promise((resolve, reject) => {
+        let num = Math.random();
+        if (num < .5 ){
+           resolve('Yay!');
+        } else {
+           reject('Ohhh noooo!');
+        }
+     });
 
-  const handleSuccess = (resolvedValue) => {
-     console.log(resolvedValue);
-  };
+     const handleSuccess = (resolvedValue) => {
+        console.log(resolvedValue);
+     };
 
-  const handleFailure = (rejectionReason) => {
-     console.log(rejectionReason);
-  };
+     const handleFailure = (rejectionReason) => {
+        console.log(rejectionReason);
+     };
 
-  prom.then(handleSuccess, handleFailure);
-  ```
+     prom.then(handleSuccess, handleFailure);
+     ```
+* .catch() - used as a failure handler after the then
+
+     ```
+     prom
+        .then((resolvedValue) => {
+           console.log(resolvedValue);
+        })
+        .catch((rejectionReason) => {
+           console.log(rejectionReason);
+        });
+     ```
