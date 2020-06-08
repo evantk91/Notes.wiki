@@ -56,7 +56,7 @@
 
      prom.then(handleSuccess, handleFailure);
      ```
-* .catch() - used as a failure handler after the then
+* **.catch()** - used as a failure handler after the then
 
      ```
      prom
@@ -65,5 +65,16 @@
         })
         .catch((rejectionReason) => {
            console.log(rejectionReason);
+        });
+     ```
+* **composition** - process of chaining promises together
+
+     ```
+     firstPromiseFunction()
+        .then((firstResolveVal) => {
+           return secondPromiseFunction(firstResolveVal);
+        })
+        .then((secondResolveVal) => {
+           console.log(secondResolveVal);
         });
      ```
