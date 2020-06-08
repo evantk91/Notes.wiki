@@ -7,4 +7,5 @@
 * [Classes](https://github.com/evantk91/Notes/wiki/Classes)
 * [Modules](https://github.com/evantk91/Notes/wiki/Modules)
 * [Error Handling](https://github.com/evantk91/Notes/wiki/Error-Handling)
-* [Promises](https://github.com/evantk91/Notes/wiki/Promises) 
+* [Promises](https://github.com/evantk91/Notes/wiki/Promises)
+* [Async-Await](https://github.com/evantk91/Notes/wiki/Async-Await) 
