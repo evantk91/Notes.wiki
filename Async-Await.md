@@ -30,3 +30,4 @@
   asyncFuncExample();
   ```
 * this handles the logic for a promise in a way that reads like synchronous code
+* Note: function will run without desired results if await is excluded
