@@ -28,4 +28,18 @@
   * improved scalability by simplifying server components
   * allows each component to evolve independently
   * different clients hit the same REST endpoints, perform the same actions, and receive the same responses
+* **statelessness** means server does not need to know anything about what state the client is in
+* statelessness is enforced through the use of **resources**, which are the nouns of the web
+## HTTP requests
+* consists of:
+  * HTTP verb
+  * header, information about the request
+  * path to a resource
+  * optional message with data
+* HTTP verbs:
+  * GET - retrieves a specific resource or collection of resources
+  * POST - create a new resource
+  * PUT - updates a specific resource
+  * DELETE - remove a specific resource by id
+* In the header, the client sends the type of content that it is able to receive from the server
 
