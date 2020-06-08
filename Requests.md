@@ -6,3 +6,9 @@
 * client asks the internet Domain Name Server to return the IP address
 * Once the TCP connection is established, the client sends a HTTP GET request to the serve to retrieve the webpage
 * After the server has sent the response, it closes the TCP connection
+* GET request:
+
+  ```
+  GET / HTTP/1.1
+  Host: www.codecademy.com
+  ```
