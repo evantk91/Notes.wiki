@@ -1,1 +1,32 @@
-*
+## Introduction
+* event loop allows other tasks to be executed while awaiting the completion of asynchronous actions
+* callbacks encourage complexly nested code
+* ES8 introduced the new syntax **async...await**
+* does not introduce new functionality, it rather improves readability and scalability
+## Async keyword
+* indicates the function that handle asynchronous actions
+
+  ```
+  async function myFunc() {
+     // Function body here
+  };
+
+  const myFunc = async () => {
+    // Function body here
+  };
+  ```
+* async functions always return a promise
+* .then and .catch can be used with async functions
+## Await operator
+* returns the resolved value of a promise
+* await pauses the execution of the async function until a given promise is resolved
+
+  ```
+  async function asyncFuncExample(){
+  let resolvedValue = await myPromise();
+     console.log(resolvedValue);
+  }
+
+  asyncFuncExample();
+  ```
+* this handles the logic for a promise in a way that reads like synchronous code
