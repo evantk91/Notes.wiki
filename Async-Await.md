@@ -46,3 +46,14 @@
 ## Error Handling
 * using along with **try...catch**, we are able to handle errors similar to synchronous code
 * we can use async-await in combination with **catch** to catch asynchronous and synchronous errors
+## Handling independent promises
+* promises can be executed concurrently
+* await is applied at output
+
+   ```
+   async function concurrent() {
+      const firstPromise = firstAsyncThing();
+      const secondPromise = secondAsyncThing();
+      console.log(await firstPromise, await secondPromise);
+   }
+   ```
