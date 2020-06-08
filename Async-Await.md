@@ -31,3 +31,13 @@
   ```
 * this handles the logic for a promise in a way that reads like synchronous code
 * Note: function will run without desired results if await is excluded
+* multiple dependent promises can be chained as follows:
+
+  ```
+  async function asyncAwaitVersion() {
+     let firstValue = await returnsFirstPromise();
+     console.log(firstValue);
+     let secondValue = await returnsSecondPromise(firstValue);
+     console.log(secondValue);
+  }
+  ```
