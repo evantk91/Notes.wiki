@@ -29,3 +29,29 @@
   * After the delay, the callback is added to the queue
   * Before it can run, synchronous code in front in the queue will run
   * Then, the callback is executed when it is reached in the queue
+* **.then()** - executes after promise settles
+  * takes two callback functions
+    * success handler - contains logic for promise resolving
+    * failure handler - contains logic for promise rejecting
+  * always returns a promise
+  
+  ```
+  let prom = new Promise((resolve, reject) => {
+     let num = Math.random();
+     if (num < .5 ){
+        resolve('Yay!');
+     } else {
+        reject('Ohhh noooo!');
+     }
+  });
+
+  const handleSuccess = (resolvedValue) => {
+     console.log(resolvedValue);
+  };
+
+  const handleFailure = (rejectionReason) => {
+     console.log(rejectionReason);
+  };
+
+  prom.then(handleSuccess, handleFailure);
+  ```
