@@ -23,3 +23,9 @@
 ## Representational State Transfer
 * characterized by how they are stateless and separate the concerns of client and server
 * As long as each side knows what format of messages to send to the other, client and server can be kept modular and separate. 
+* Advantages from separation:
+  * improved flexibility across platforms
+  * improved scalability by simplifying server components
+  * allows each component to evolve independently
+  * different clients hit the same REST endpoints, perform the same actions, and receive the same responses
+
