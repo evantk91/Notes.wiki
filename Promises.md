@@ -78,3 +78,6 @@
            console.log(secondResolveVal);
         });
      ```
+* common pitfalls:
+  * avoid nesting promises instead of chaining
+  * forgetting to return a promise (since this wont cause an error it can be difficult to debug)
