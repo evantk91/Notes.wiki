@@ -29,7 +29,6 @@
 
   asyncFuncExample();
   ```
-* this handles the logic for a promise in a way that reads like synchronous code
 * Note: function will run without desired results if await is excluded
 * multiple dependent promises can be chained as follows:
 
@@ -41,3 +40,9 @@
      console.log(secondValue);
   }
   ```
+* this handles the logic for a promise in a way that reads like synchronous code
+* easier to maintain and debug code
+* easier to store and refer to promises further back in the chain
+## Error Handling
+* using along with try...catch, we are able to handle errors similar to synchronous code
+* we can use async-await in combination with catch to catch asynchronous and synchronous errors
