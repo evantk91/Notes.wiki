@@ -65,4 +65,9 @@
 * **open()** is used to set the request time and the specified URL to send the request to
 * **send()** is used to send the XMLHttpRequest to the specified URL
 * URL may contain additional data in the query string
+* query string contains a ket value pair and is separated by a question mark
+
+  ```
+  https://api.datamuse.com/words?key=value
+  ```
 
