@@ -88,3 +88,9 @@
   xhr.send(data)
   ```
 ## Fetch API
+* fetch() uses promises to handle requests
+* fetch() function:
+   * creates a request object that contains relevant information that an API needs
+   * sends that request object to the API endpoint provided
+   * returns promise that resolves into a response object
+   * the response contains the status of the promise and the information the API sends back
