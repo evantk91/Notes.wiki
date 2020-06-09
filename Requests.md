@@ -129,3 +129,4 @@
   })
   .then(jsonResponse => {})
   ```
+* fetch call takes in endpoint and an object that contains the method, headers, and data
