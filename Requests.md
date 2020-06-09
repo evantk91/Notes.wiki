@@ -94,3 +94,20 @@
    * sends that request object to the API endpoint provided
    * returns promise that resolves into a response object
    * the response contains the status of the promise and the information the API sends back
+* boilerplate fetch GET request:
+
+  ```
+  fetch('https://api-to-call.com/endpoint')
+     .then(response => {
+        if(response.ok) {
+           return response.json()
+        }
+        throw new Error('Request failed!');
+     }, 
+     networkError => {
+        console.log(networkError.message)
+     })
+     .then(jsonResponse => {
+        return jsonResponse
+     })
+  ```
