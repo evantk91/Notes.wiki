@@ -10,4 +10,17 @@
 ## Babel
 * ECMA made ES6 backwards compatible with ES5
 * transpiles ES6 to ES5
-*  
+* first, place ES6 JavaScript file in a directory called **src**
+* use **npm** to access and manage Node packages
+* run **npm init** to create a **package.json** file - the terminals prompts you to fill in fields for the project's metadata
+* **package.json** file contains information:
+  * metadata
+  * a list of node packages required for the project
+  * key-value pairs for command line scripts
+* **npm install** creates a node_modules folder - copies package files and all dependencies for the given package
+* install Babel with two commands:
+  
+  ```
+  npm install babel-cli -D
+  npm install babel-present-env -D
+  ```
