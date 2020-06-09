@@ -44,4 +44,21 @@
 * In the header, the client sends the type of content that it is able to receive from the server
 * paths should be designed to help the client know what is going on
 * the server must include a content type in the header of the response
+## XHR requests
+* XMLHttpRequest API
+* Boilerplate GET Request:
 
+   ```
+   const xhr = new XMLHttpRequest();
+   const url = 'https://api-to-call.com/endpoint';
+   xhr.responseType = 'json';
+
+   xhr.onreadystatechange = () => {
+      if (xhr.readyState === XMLHttpRequest.DONE) {
+         return xhr.response;
+      }
+   };
+
+   xhr.open('GET', url);
+   xhr.send()
+   ```
