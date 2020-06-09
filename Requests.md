@@ -130,3 +130,20 @@
   .then(jsonResponse => {})
   ```
 * fetch call takes in endpoint and an object that contains the method, headers, and data
+* with async-await syntax, the fetch call can be made simpler
+* boilerplate async-await GET request:
+
+   ```
+   const getData = async () => {
+      try {
+         const response = await fetch('https://api-to-call.com/endpoint');
+         if (response.ok) {
+            const jsonResponse = await response.json();
+            return jsonResponse;
+         }
+         throw new Error('Request failed!');
+      } catch(error) {
+         console.log(error)
+      }
+   };
+   ```
