@@ -62,3 +62,5 @@
    xhr.open('GET', url);
    xhr.send()
    ```
+* **open()** is used to set the request time and the specified URL to send the request to
+* **send()** is used to send the XMLHttpRequest to the specified URL
