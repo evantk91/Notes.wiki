@@ -20,3 +20,4 @@
   );
   ```
 * JSX expression must have _exactly one outermost element_
+## Rendering JSX elements
