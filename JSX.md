@@ -25,6 +25,7 @@
 * **ReactDOM.render()** creates a corresponding tree of DOM nodes and adds that tree to the DOM
    * the first argument is a JSX expression
    * the second argument is where the first argument is appended
+
    
    ```
    ReactDOM.render(<h1>Render me!</h1>, document.getElementById('container'));
