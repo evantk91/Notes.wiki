@@ -50,5 +50,8 @@
   * **src** - instructs babel to transpile all code inside the src directory
   * **-d** - instructs babel to write the transpiled code to a directory
   * **lib** - writes the transpiled code to a directory called lib 
+* Now, we call the build script from the command line to transpile and write ES5 code to lib as follows:
 
-  
+  ```
+  npm run build
+  ```
