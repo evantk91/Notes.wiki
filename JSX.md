@@ -86,3 +86,12 @@
         );
      }
      ```
+  * ternary operator can be used within a JSX element
+
+     ```
+     const headline = (
+        <h1>
+           { age >= drinkingAge ? 'Buy Drink' : 'Do Teen Stuff' }
+        </h1>
+     );
+     ```
