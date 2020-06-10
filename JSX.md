@@ -117,7 +117,7 @@
    <ul>{listItems}</ul>
    ```
 
-* keys are used to internally track lists. If you don't use keys when you're supposed to, React might accidentally scramble list items. list needs keys if:
+* **keys** are used to internally track lists. If you don't use keys when you're supposed to, React might accidentally scramble list items. list needs keys if:
    * list items have memory from one render to the next
    * list order might be shuffled
 
