@@ -6,3 +6,16 @@
   ```
   <h1>Hello world</h1>
   ```
+* JSX elements are treated as JS expressions
+* JSX elements can have attributes
+* JSX elements can be nested, multi-line JSX expressions are wrapped in parentheses
+
+  ```
+  const theExample = (
+     <a href="https://www.example.com">
+        <h1>
+           Click me!
+        </h1>
+     </a>
+  );
+  ```
