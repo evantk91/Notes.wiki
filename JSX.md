@@ -35,3 +35,9 @@
 
 * variables can also be passed to ReactDOM.render() if the variable evaluates to a JSX expression
 * ReactDOM.render() _only updates DOM elements that have changed_
+## Advanced JavaScript
+* In JSX, since class is a JS keyword, **className** is used instead of class as an attribute
+   
+   ```
+   <h1 className="big">Hey</h1>
+   ```
