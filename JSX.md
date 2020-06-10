@@ -69,7 +69,7 @@
   ```
 
 * JSX Conditionals:
-   * if...else statement can be used to determine which JSX element is rendered
+   * **if...else** statement can be used to determine which JSX element is rendered
  
      ```
      if (user.age >= drinkingAge) {
@@ -86,7 +86,7 @@
         );
      }
      ```
-  * ternary operator can be used within a JSX element
+  * **ternary operator** can be used within a JSX element
 
      ```
      const headline = (
@@ -96,7 +96,7 @@
      );
      ```
 
-  * && - used when there is an instance when nothing is done
+  * **&&** - used when there is an instance when nothing is done
 
      ```
      const tasty = (
@@ -109,10 +109,22 @@
         </ul>
      );
      ```
-* .map in JSX - used to create a list of JSX elements
+* **.map** in JSX - used to create a list of JSX elements
 
    ```
    const strings = ['Home', 'Shop', 'About Me'];
    const listItems = strings.map(string => <li>{string}</li>);
    <ul>{listItems}</ul>
    ```
+
+* keys are used to internally track lists. If you don't use keys when you're supposed to, React might accidentally scramble list items. list needs keys if:
+   * list items have memory from one render to the next
+   * list order might be shuffled
+
+   ```
+   const peopleLis = people.map((person, i) =>
+      // expression goes here:
+      <li key={'person_' + i}>{person}</li>
+   );
+   ```
+
