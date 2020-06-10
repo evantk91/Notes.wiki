@@ -35,4 +35,16 @@
       "presets": ["env"]
    }
    ```
+## Babel Source Lib
+* specify a script in package.json initiates the ES6+ to ES5 transpilation
+* package.json property "scripts" holds an object for specifying command line shortcuts
+* we can add a "build" script as follows:
+
+  ```
+  "scripts": {
+     "test": "echo \"Error: no test specified\" && exit 1",
+     "build": "babel src -d lib"
+  }
+  ``` 
+
   
