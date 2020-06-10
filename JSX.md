@@ -29,4 +29,6 @@
    ```
    ReactDOM.render(<h1>Render me!</h1>, document.getElementById('container'));
    ```
+
 * variables can also be passed to ReactDOM.render() if the variable evaluates to a JSX expression
+* ReactDOM.render() _only updates DOM elements that have changed_
