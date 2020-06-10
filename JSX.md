@@ -67,3 +67,22 @@
   ```
   <img onClick={myFunc} />
   ```
+
+* JSX Conditionals:
+   * if...else statement can be used to determine which JSX element is rendered
+ 
+     ```
+     if (user.age >= drinkingAge) {
+        message = (
+           <h1>
+              Hey, check out this alcoholic beverage!
+           </h1>
+        );
+     } else {
+        message = (
+           <h1>
+              Hey, check out these earrings I got at Claire's!
+           </h1>
+        );
+     }
+     ```
