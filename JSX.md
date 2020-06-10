@@ -26,7 +26,7 @@
    * the first argument is a JSX expression
    * the second argument is where the first argument is appended
 
-   
    ```
    ReactDOM.render(<h1>Render me!</h1>, document.getElementById('container'));
    ```
+* variables can also be passed to ReactDOM.render() if the variable evaluates to a JSX expression
