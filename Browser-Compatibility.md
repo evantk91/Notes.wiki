@@ -28,3 +28,11 @@
 * -D flag instructs npm to add each package to **devDependencies** in **package.json**
 * one packages are added to package.json, others can run 
 * **npm install** to install all required node packages
+* **.babelrc** - specifies the initial JavaScript version, the presets are set to transpile JavaScript code from versions ES6 and later
+
+   ```
+   {
+      "presets": ["env"]
+   }
+   ```
+  
