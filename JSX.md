@@ -43,3 +43,9 @@
    ```
 * self-closing tag in JSX requires a slash
 * code wrapped in curly braces are treated as a JavaScript expression
+* variables can be accessed inside of JSX expression
+
+  ```
+  const name = 'Gerdo';
+  const greeting = <p>Hello, {name}!</p>;
+  ```
