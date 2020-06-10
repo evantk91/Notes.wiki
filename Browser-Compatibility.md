@@ -25,4 +25,6 @@
   npm install babel-present-env -D
   ```
 * **babel-cli** includes command line tools, **babel-preset-env** has code that maps any JavaScript feature to ES5
-* -D flag instructs npm to add each package to devDependencies in **package.json**
+* -D flag instructs npm to add each package to **devDependencies** in **package.json**
+* one packages are added to package.json, others can run 
+* **npm install** to install all required node packages
