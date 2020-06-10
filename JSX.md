@@ -19,3 +19,4 @@
      </a>
   );
   ```
+* JSX expression must have _exactly one outermost element_
