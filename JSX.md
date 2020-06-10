@@ -127,4 +127,12 @@
       <li key={'person_' + i}>{person}</li>
    );
    ```
+* When a JSX element is compiled, the complier transforms the JSX elements using React.createElement()
 
+  ```
+  const h1 = React.createElement(
+     "h1",
+     null,
+     "Hello, world"
+  )
+  ```
