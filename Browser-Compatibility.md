@@ -37,14 +37,18 @@
    ```
 ## Babel Source Lib
 * specify a script in package.json initiates the ES6+ to ES5 transpilation
-* package.json property "scripts" holds an object for specifying command line shortcuts
-* we can add a "build" script as follows:
+* package.json property **"scripts"** holds an object for specifying command line shortcuts
+* we can add a **"build"** script as follows:
 
   ```
   "scripts": {
      "test": "echo \"Error: no test specified\" && exit 1",
      "build": "babel src -d lib"
   }
-  ``` 
+  ```
+  * **babel** - command call to transpile code
+  * **src** - instructs babel to transpile all code inside the src directory
+  * **-d** - instructs babel to write the transpiled code to a directory
+  * **lib** - writes the transpiled code to a directory called lib 
 
   
