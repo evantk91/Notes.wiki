@@ -109,3 +109,10 @@
         </ul>
      );
      ```
+* .map in JSX - used to create a list of JSX elements
+
+   ```
+   const strings = ['Home', 'Shop', 'About Me'];
+   const listItems = strings.map(string => <li>{string}</li>);
+   <ul>{listItems}</ul>
+   ```
