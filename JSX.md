@@ -62,3 +62,8 @@
       width={sideLength} />
   );
   ```
+* event listener is created by giving a JSX element a special attribute with a callback function value
+
+  ```
+  <img onClick={myFunc} />
+  ```
