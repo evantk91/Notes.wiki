@@ -1,1 +1,1 @@
-* [Career Resources](https://github.com/evantk91/Notes/wiki/Career-Resources)
+* [Opening the Line of Communication](https://github.com/evantk91/Notes/wiki/Opening-the-Line-of-Communication)
