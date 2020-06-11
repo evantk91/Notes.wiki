@@ -27,7 +27,9 @@
 
    Hi Katie,
 
-   I recently graduated from the Flatiron School's Software Engineering program. I'm very intrigued by [Company X]. It's astonishing how you are able to measure 7 billion daily interactions across all the social platforms.
+   I recently graduated from the Flatiron School's Software Engineering program. 
+   I'm very intrigued by [Company X]. It's astonishing how you are able to measure 
+   7 billion daily interactions across all the social platforms.
 
   
    ``` 
