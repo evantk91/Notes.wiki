@@ -42,12 +42,13 @@
    Thanks, and hope to hear from you soon!
 
    Vanessa
-   ``` 
-   * clearly states who the sender is
-   * why they are contacting the recipient
-   * displays their interest
-   * one specific ask
-   * includes link to portfolio
+   ```
+   * Email above is successful since: 
+      * clearly states who the sender is
+      * why they are contacting the recipient
+      * displays their interest
+      * one specific ask
+      * includes link to portfolio
    
    ```
    Subject: Great Meeting You at [Event Name]!
@@ -67,16 +68,17 @@
 
    Vanessa  
    ```
-   * reminds recipient who they are
-   * references specific conversation
-   * clear ask with suggested timeframe
-   * reiterates interest in recipient's company
+   * Email above is successful since:
+      * reminds recipient who they are
+      * references specific conversation
+      * clear ask with suggested timeframe
+      * reiterates interest in recipient's company
 
-* Few things to keep in mind when emailing cold:
-   * the person is targeted
-   * why you are reaching out
-   * try to make it personal - find a connection point that makes you stand out from the rest
-   * you are relevant - make sure you are qualified
+   * Few things to keep in mind when emailing cold:
+      * the person is targeted
+      * why you are reaching out
+      * try to make it personal - find a connection point that makes you stand out from the rest
+      * you are relevant - make sure you are qualified
 ## Follow-Up Email
 * If you send an email and the person doesn't respond, follow up to 5 business days later
 * follow up should be compelling, courteous, make a specific ask and communicate the following:
