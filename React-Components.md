@@ -83,3 +83,18 @@
      }
   }
   ```
+## this keyword
+* refers to an instance of the class
+* more generally, this refers to the object on which the enclosing method is called
+
+  ```
+  class IceCreamGuy extends React.Component {
+     get food() {
+        return 'ice cream';
+     }
+
+     render() {
+        return <h1>I like {this.food}.</h1>;
+     }
+  }
+  ```
