@@ -23,4 +23,4 @@
 
    }
    ```
-* when you declare a new component class, class names must begin with capital letters
+* when you declare a new component class, class names must begin with **capital letters**
