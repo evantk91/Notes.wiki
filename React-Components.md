@@ -5,3 +5,22 @@
   ```
   import React from 'react';
   ```
+
+* methods imported from 'react-dom' are for interacting with the DOM
+
+  ```
+  import ReactDOM from 'react-dom';
+  ```
+* methods imported from 'react' are for purely react purposes
+## Component Class
+* every component comes from a component class
+* a component class creates components
+* to make a component class, use a base class: **React.Component**
+* your component class is a _subclass_ of React.Component
+
+   ```
+   class ComponentName extends React.Component {
+
+   }
+   ```
+* when you declare a new component class, class names must begin with capital letters
