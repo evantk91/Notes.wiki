@@ -77,7 +77,7 @@
    * why you are reaching out
    * try to make it personal - find a connection point that makes you stand out from the rest
    * you are relevant - make sure you are qualified
-
+## Follow-Up Email
 * If you send an email and the person doesn't respond, follow up to 5 business days later
 * follow up should be compelling, courteous, make a specific ask and communicate the following:
    * you are genuinely interested
