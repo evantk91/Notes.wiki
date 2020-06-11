@@ -22,6 +22,7 @@
    * referred by [name of shared contact]
 * keep in mind that only about 10% of cold emails result in a reply
 ## Good Networking Email Examples
+
    ```
    Subject: Quick Question About Company X
 
@@ -31,5 +32,39 @@
    I'm very intrigued by [Company X]. It's astonishing how you are able to measure 
    7 billion daily interactions across all the social platforms.
 
-  
+   It looks like you're mainly recruiting for senior-level positions right now,
+   so I was curious as to whether perhaps a more junior role might be coming up in
+   the future, or even an internship. Might you have just a few minutes next week 
+   to talk about what it's like to work at [Company X]?
+
+   Attached is a link to my online portfolio
+
+   Thanks, and hope to hear from you soon!
+
+   Vanessa
    ``` 
+   * successful email:
+      * clearly states who the sender is
+      * why they are contacting the recipient
+      * displays their interest
+      * one specific ask
+      * includes link to portfolio
+   
+   ```
+   Subject: Great Meeting You at [Event Name]!
+
+   Hi Jason,
+
+   It was great to meet you at the [Event Name] meetup last night. Thank you for 
+   your enthusiasm for my karaoke app - I had a great time talking with you about
+   your dream music apps.
+
+   I'm in school through the end of next week, but would love to meet and talk
+   sometime soon. Do you have any time late next week? I'd love to hear what you
+   are most excited about regarding the future of [Company X], and to get your 
+   perspective on what it's like to work at such a fast growing company.
+
+   Looking forward to speaking more!
+
+   Vanessa  
+   ```
