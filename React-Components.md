@@ -98,3 +98,21 @@
      }
   }
   ```
+## Event Listeners in Components
+* event listener are defined on the render function
+* event handler is defined in the class definition outside of the render()
+
+  ```
+  class MyClass extends React.Component {
+     myFunc() {
+        alert('Stop it.  Stop hovering.');
+     }
+
+     render() {
+        return (
+           <div onHover={this.myFunc}>
+           </div>
+        );
+     }
+  }
+  ```
