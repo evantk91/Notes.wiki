@@ -1,1 +1,1 @@
-* Opening
+* [Career Resources](https://github.com/evantk91/Notes/wiki/Career-Resources)
