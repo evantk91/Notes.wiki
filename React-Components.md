@@ -72,3 +72,14 @@
   }
 
   ```
+
+* any logic calculations must be performed inside the render function
+
+  ```
+  class Random extends React.Component {
+     render() {
+        const n = Math.floor(Math.random() * 10 + 1);
+        return <h1>The number is {n}!</h1>;
+     }
+  }
+  ```
