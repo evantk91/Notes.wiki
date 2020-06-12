@@ -21,3 +21,7 @@
 * **package-lock.json** - contains the exact dependency tree installed in **node_modules**
 * **public** - directory contains assets that will be served directly without additional processing
 * **src** - contains javaScript that will be processed by webpack and serves as the heart of the app
+## Starting the React App Development Server
+* run **npm start** to begin serving the development server
+* should auto open in http://localhost:3000/
+* any changes in src/App.js will live update
