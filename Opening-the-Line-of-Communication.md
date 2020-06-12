@@ -121,3 +121,10 @@
 
   Dave Turner, Flatiron School 2017
    ```
+  * the email above:
+     * connects the dots between what they have in common
+     * further breaks the ice
+     * builds commonality and reason to connect
+     * expresses enthusiasm and curiosity
+     * congratulatory
+     * offers value
