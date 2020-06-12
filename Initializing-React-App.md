@@ -13,3 +13,5 @@
 * **package.json** - outlines all the settings for the React app
 * **node_modules** - contains dependencies and sub-dependencies of packages used by the current React app
 * **package-lock.json** - contains the exact dependency tree installed in **node_modules**
+* **public** - directory contains assets that will be served directly without additional processing
+* **src** - contains javaScript that will be processed by webpack and serves as the heart of the app
