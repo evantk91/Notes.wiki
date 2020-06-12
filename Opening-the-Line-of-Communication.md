@@ -103,19 +103,19 @@
    Dear Sue,
 
    I hope you had a wonderful weekend. I'm reaching out to follow up my email from
-   January 8th regarding potentially meeting for a coffee chat. Being a fellow bootcamp
-   grad and [field of study] enthusiast who relocated from Seattle from Vancouver, I'm
-   eager to learn about what local strategies or resources you found helpful in making
-   the transition to your role at [Company]; Congrats, by the way!
+   January 8th regarding potentially meeting for a coffee chat. Being a fellow 
+   bootcamp grad and [field of study] enthusiast who relocated from Seattle from 
+   Vancouver, I'm eager to learn about what local strategies or resources you found 
+   helpful in making the transition to your role at [Company]; Congrats, by the way!
 
   Having recently started exploring the Seattle [field of study] scene, I've starting
-  compiling a list of must-attend events and seminars that I'd be happy to share, if they
-  could be helpful to you in any way. I also think it's fascinating that you're now working
-  at [Company], and I'm curious to learn what it's like to work there and the cool types of
-  things you're building.
+  compiling a list of must-attend events and seminars that I'd be happy to share, if 
+  they could be helpful to you in any way. I also think it's fascinating that you're 
+  now working at [Company], and I'm curious to learn what it's like to work there and 
+  the cool types of things you're building.
 
-  Would a brief meeting be possible over coffee (my treat)? I'm available weekdays after 5pm.
-  Thanks very much for your time!
+  Would a brief meeting be possible over coffee (my treat)? I'm available weekdays 
+  after 5pm. Thanks very much for your time!
 
   Sincerely,
 
