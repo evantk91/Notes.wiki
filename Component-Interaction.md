@@ -1,4 +1,4 @@
-## Introduction
+## Import/Export
 * React applications are made up of components
 * components interact with each other
 * components can also render other components
@@ -17,5 +17,14 @@
    }
    ```
 * if the components are declared in different files, we must import the component from one file into the other file
+* for a component to be imported, it must be exported from another file
+* named exports - export each variable individually, always wrap imported names in curly braces
+## Props
+* components can pass information to another component
+* information can be passed along with a component as attributes
 
-  
+   ```
+   <Greeting name="Frarthur" town="Flundon" age={2} haunted={false} />
+   ``` 
+* props is an object that holds information about the component
+* to see a component's props object, use expression **this.props**
