@@ -47,3 +47,7 @@
       }
    }
    ```
+* **this.setState()** takes an object and merges the object with the component's current state
+* if there are properties in the current state that are not part of the object, these properties are unaffected
+
+  
