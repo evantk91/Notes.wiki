@@ -77,3 +77,5 @@
       }
    }
    ```
+* if a user clicks on the element, you want your passed in function to get called
+* function needs to be attached to the element as an event handler
