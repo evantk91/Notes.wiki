@@ -29,7 +29,7 @@
       }
    }
    ```
-* Just like with props, a component's state can be accessed by any property defined inside a component class using this.state
+* Just like with props, a component's state can be accessed by any property defined inside a component class using **this.state**
 
    ```
    class TodayImFeeling extends React.Component {
