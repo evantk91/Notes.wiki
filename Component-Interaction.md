@@ -62,20 +62,32 @@
 * event handler can be defined as a method on the component class
 
    ```
-   class Example extends React.Component {
-      handleEvent() {
-         alert(`I am an event handler. If you see this message,
-         then I have been called.`);
+   class Talker extends React.Component {
+      talk() {
+         let speech = '';
+         for (let i = 0; i < 10000; i++) {
+            speech += 'blah ';
+         }
+         alert(speech);
       }
-
+  
       render() {
-         return (
-            <h1 onClick={this.handleEvent}>
-               Hello world
-            </h1>
-         );
+         return <Button talk={this.talk} />;
       }
    }
    ```
 * if a user clicks on the element, you want your passed in function to get called
 * function needs to be attached to the element as an event handler
+
+   ```
+   export class Button extends React.Component {
+      render() {
+         return (
+            <button onClick={this.props.talk}>
+               Click me!
+            </button>
+         );
+      }
+   }
+   ```
+
