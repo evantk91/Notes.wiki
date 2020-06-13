@@ -74,3 +74,5 @@
   this.makeSomeFog = this.makeSomeFog.bind(this)
   ```
 * you cant call **this.setState()** inside of a render function
+   * any time this.setState is called, render() is automatically called as soon as the state has changed
+   * calling this.setState within render() would result in an infinite loop
