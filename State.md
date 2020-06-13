@@ -29,3 +29,21 @@
       }
    }
    ```
+* Just like with props, a component's state can be accessed by any property defined inside a component class using this.state
+
+   ```
+   class TodayImFeeling extends React.Component {
+      constructor(props) {
+         super(props);
+         this.state = { mood: 'decent' };
+      }
+
+      render() {
+         return (
+            <h1>
+               I'm feeling {this.state.mood}!
+            </h1>
+         );
+      }
+   }
+   ```
