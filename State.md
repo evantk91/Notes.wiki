@@ -73,4 +73,4 @@
   ```
   this.makeSomeFog = this.makeSomeFog.bind(this)
   ```
-* you cant call this.setState() inside of a render function
+* you cant call **this.setState()** inside of a render function
