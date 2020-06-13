@@ -122,3 +122,5 @@
    ```
 * Note: onClick has special meaning, only for HTML like elements where it creates an event listener
 * in the instance of a component instance, onClick is just an arbitray attribute name with no special meaning
+* every component's props object has a children property
+* **this.props.children** will return everything between the components opening and closing JSX tags 
