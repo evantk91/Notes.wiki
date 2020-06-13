@@ -123,4 +123,37 @@
 * Note: onClick has special meaning, only for HTML like elements where it creates an event listener
 * in the instance of a component instance, onClick is just an arbitray attribute name with no special meaning
 * every component's props object has a children property
-* **this.props.children** will return everything between the components opening and closing JSX tags 
+* **this.props.children** will return everything between the components opening and closing JSX tags (the children elements in an array)
+
+   ```
+   class App extends React.Component {
+      render() {
+         return (
+            <div>
+               <List type='Living Musician'>
+                  <li>Sachiko M</li>
+                  <li>Harvey Sid Fisher</li>
+               </List>
+               <List type='Living Cat Musician'>
+                  <li>Nora the Piano Cat</li>
+               </List>
+            </div>
+         );
+      }
+   }
+
+   export class List extends React.Component {
+      render() {
+         let titleText = `Favorite ${this.props.type}`;
+         if (this.props.children instanceof Array) {
+    	    titleText += 's';
+         }
+         return (
+            <div>
+               <h1>{titleText}</h1>
+               <ul>{this.props.children}</ul>
+            </div>
+         );
+      }
+   }
+   ```
