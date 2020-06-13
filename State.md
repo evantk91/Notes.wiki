@@ -68,5 +68,9 @@
   }
   ```
 * the event handler loses its this when called due to the way the event handler is bound in JavaScript
-* we must bind the event handler to this keyword (this.makeSomeFog = this.makeSomeFog.bind(this))
+* we must bind the event handler to this keyword 
+
+  ```
+  this.makeSomeFog = this.makeSomeFog.bind(this)
+  ```
 * you cant call this.setState() inside of a render function
