@@ -122,6 +122,7 @@
    ```
 * Note: onClick has special meaning, only for HTML like elements where it creates an event listener
 * in the instance of a component instance, onClick is just an arbitray attribute name with no special meaning
+## Component Children
 * every component's props object has a children property
 * **this.props.children** will return everything between the components opening and closing JSX tags (the children elements in an array)
 
@@ -157,3 +158,17 @@
       }
    }
    ```
+## Default Props
+* a prop value is expected to be sent to the component
+* if the prop is not passed to the component, a default prop can be given to the component
+* the **defaultProps** object sets any default props necessary
+
+  ```
+  class Example extends React.Component {
+     render() {
+        return <h1>{this.props.text}</h1>;
+     }
+  }
+
+  Example.defaultProps = { text: 'yo' }; 
+  ```
