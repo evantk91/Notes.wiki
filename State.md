@@ -50,5 +50,21 @@
    ```
 * **this.setState()** takes an object and merges the object with the component's current state
 * if there are properties in the current state that are not part of the object, these properties are unaffected
+* this.setState is commonly called in a function that wraps the call
 
+  ```
+  class Example extends React.Component {
+     constructor(props) {
+        super(props);
+        this.state = { weather: 'sunny' };
+        this.makeSomeFog = this.makeSomeFog.bind(this);
+     }
+
+     makeSomeFog() {
+        this.setState({
+           weather: 'foggy'
+        });
+     }
+  }
+  ```
   
