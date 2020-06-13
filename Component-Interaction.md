@@ -28,3 +28,19 @@
    ``` 
 * props is an object that holds information about the component
 * to see a component's props object, use expression **this.props**
+* to display props passed down:
+   * find the component class that is receiving the information
+   * include this.props.information in that component class's render method
+   
+   ```
+   class Greeting extends React.Component {
+      render() {
+         return <h1>Hi there, {this.props.firstName}!</h1>;
+      }
+   }
+
+   ReactDOM.render(
+      <Greeting firstName='Evan' />, 
+      document.getElementById('app')
+   );
+   ```
