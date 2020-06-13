@@ -90,4 +90,33 @@
       }
    }
    ```
+* naming convention:
+  * think about the type of event you are listening for
+  * the name of the event handler should be handleEvent - if you are listening for a "click" => handleClick
+  * the name of the prop should be onEvent - if you are listening for a "click" => onClick
+     
+   ```
+   class Talker extends React.Component {
+      handleClick() {
+         let speech = '';
+         for (let i = 0; i < 10000; i++) {
+            speech += 'blah ';
+         }
+         alert(speech);
+      }
+  
+      render() {
+         return <Button onClick={this.handleClick} />;
+      }
+   }
 
+   export class Button extends React.Component {
+      render() {
+         return (
+            <button onClick={this.props.onClick}>
+               Click me!
+            </button>
+         );
+      }
+   }
+   ```
