@@ -16,3 +16,6 @@
       }
    }
    ```
+* if the components are declared in different files, we must import the component from one file into the other file
+
+  
