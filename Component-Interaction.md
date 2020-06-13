@@ -92,8 +92,8 @@
    ```
 * naming convention:
   * think about the type of event you are listening for
-  * the name of the event handler should be handleEvent - if you are listening for a "click" => handleClick
-  * the name of the prop should be onEvent - if you are listening for a "click" => onClick
+  * the name of the event handler should be **handleEvent** - if you are listening for a "click" => handleClick
+  * the name of the prop should be **onEvent** - if you are listening for a "click" => onClick
      
    ```
    class Talker extends React.Component {
