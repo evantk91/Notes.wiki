@@ -120,3 +120,5 @@
       }
    }
    ```
+* Note: onClick has special meaning, only for HTML like elements where it creates an event listener
+* in the instance of a component instance, onClick is just an arbitray attribute name with no special meaning
