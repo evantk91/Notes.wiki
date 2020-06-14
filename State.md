@@ -100,3 +100,20 @@
       }
    }
    ``` 
+
+* To pass state from parent to child, import child component and pass state as a prop to children
+
+   ```
+   import { Child } from './Child';
+
+   class Parent extends React.Component {
+      constructor(props) {
+         super(props)
+         this.state = { name: 'Frarthur' }
+      }
+
+      render() {
+         return <Child name={this.state.name} />;
+      }
+   }
+   ```
