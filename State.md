@@ -199,3 +199,4 @@ Parent's state.
      }
   }
   ```
+* Remember: **Information down, Actions up**
