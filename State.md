@@ -117,3 +117,13 @@
       }
    }
    ```
+
+* We can pass the entire object using the spread operator 
+   ```
+   state = {
+      key1: 'val1',
+      key2: 'val2'
+   }
+
+   <Child {...this.state} /> is equivalent to <Child key1={this.state.key1} key2={this.state.key2} />
+   ```
