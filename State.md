@@ -118,7 +118,7 @@
    }
    ```
 
-* We can pass the entire object using the spread operator 
+* We can pass the entire object using the **spread operator** 
    ```
    state = {
       key1: 'val1',
