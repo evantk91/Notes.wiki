@@ -135,3 +135,38 @@ in its constructor (this can be avoided using arrow functions for event handler)
 * parent passes event handler down to child
 * child receives passed down function and uses it as an event handler. The event handler updates
 Parent's state.
+
+  ```
+  import { ChildClass } from './ChildClass';
+
+  class ParentClass extends React.Component {
+     constructor(props) {
+        super(props);
+        this.state = { totalClicks: 0 };
+        this.handleClick = this.handleClick.bind(this);
+     }
+
+     handleClick() {
+        const total = this.state.totalClicks;
+        this.setState(
+           { totalClicks: total + 1 }
+        );
+     }
+
+     render() {
+        return (
+           <ChildClass onClick={this.handleClick} />
+        );
+     }
+  }
+
+  export class ChildClass extends React.Component {
+     render() {
+        return (
+           <button onClick={this.props.onClick}>
+              Click Me!
+           </button>
+        );
+     }
+  }
+  ```
