@@ -128,3 +128,10 @@
    <Child {...this.state} /> is equivalent to <Child key1={this.state.key1} key2={this.state.key2} />
    ```
 * a component should only update its state _never_ its props sent from other components
+## Updating State of Parent through Child
+* event handler is defined in Parent that updates state using this.setState()
+* the parent component binds the newly-defined method to the current instance of the component 
+in its constructor (this can be avoided using arrow functions for event handler)
+* parent passes event handler down to child
+* child receives passed down function and uses it as an event handler. The event handler updates
+Parent's state.
