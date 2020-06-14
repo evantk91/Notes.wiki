@@ -76,3 +76,27 @@
 * you cant call **this.setState()** inside of a render function
    * any time this.setState is called, render() is automatically called as soon as the state has changed
    * calling this.setState within render() would result in an infinite loop
+## Stateful Components vs. Stateless Components
+* Stateful components store state
+
+   ```   
+   class Parent extends React.Component {
+      constructor(props) {
+         super(props)
+         this.state = { name: 'Frarthur' }
+      }
+
+      render() {
+         return <div></div>;
+      }
+   }
+   ```
+* Stateless components receive state from the parent
+
+   ```
+   export class Child extends React.Component {
+      render() {
+         return <h1>{`Hey, my name is ${this.props.name}!`}</h1>;  
+      }
+   }
+   ``` 
