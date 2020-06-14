@@ -127,3 +127,4 @@
 
    <Child {...this.state} /> is equivalent to <Child key1={this.state.key1} key2={this.state.key2} />
    ```
+* a component should only update its state _never_ its props sent from other components
