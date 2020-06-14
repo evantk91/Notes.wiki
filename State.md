@@ -170,3 +170,32 @@ Parent's state.
      }
   }
   ```
+* when an event handler needs a value passed in as an argument to change state, a handleEvent function needs to be defined in the child component
+* This function will take in the event object, extract the information, and call the event handler
+
+  ```
+  export class Child extends React.Component {
+     constructor(props) {
+        super(props);
+        this.handleChange = this.handleChange.bind(this)
+     }
+
+     handleChange(e) {
+        const name = e.target.value
+        this.props.onChange(name);
+     }
+
+     render() {
+        return (
+           <div>
+              <h1>Hey my name is {this.props.name}!</h1>
+              <select id="great-names" onChange={this.handleChange}>
+                 <option value="Frarthur">Frarthur</option>
+                 <option value="Gromulus">Gromulus</option>
+                 <option value="Thinkpiece">Thinkpiece</option>
+              </select>
+           </div>
+        );
+     }
+  }
+  ```
