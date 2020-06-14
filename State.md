@@ -101,7 +101,7 @@
    }
    ``` 
 
-* To pass state from parent to child, import child component and pass state as a prop to children
+* To pass state from parent to child, import child component and pass state as a prop to child
 
    ```
    import { Child } from './Child';
