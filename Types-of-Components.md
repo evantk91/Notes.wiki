@@ -86,6 +86,7 @@ component shouldn't also have to render JSX
       }
    }
    ```
+
 ## Functional Components
 * A component class without state can be rewritten as a JavaScript function
 * A stateless component such as follows:
@@ -105,4 +106,27 @@ component shouldn't also have to render JSX
    }
    ```
 * props are accessed as a parameter to the function
-* this emphasizes that components are basically functions 
+* this emphasizes that components are basically functions
+## More on Presentational Components
+* primarily concerned with how things look
+* they do not know how to alter the data that they render
+* rarely have any internally changeable state properties
+* stateless functional components
+* presentational components can have a degree of interactivity through the use of call backs
+* below is an example of a text field component that provides a consistent styling, limits the amount of characters of input, and establishes a straightforward API:
+
+```
+const defaultLimit = 100
+ 
+class TextField extends Component {
+   render() {
+      return (
+         <input
+            className="field field-light"
+            onChange={this.props.onChange}
+            maxLength={this.props.limit || defaultLimit}
+         />
+      );
+   }
+}
+```  
