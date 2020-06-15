@@ -118,15 +118,10 @@ component shouldn't also have to render JSX
 ```
 const defaultLimit = 100
  
-class TextField extends Component {
-   render() {
-      return (
-         <input
-            className="field field-light"
-            onChange={this.props.onChange}
-            maxLength={this.props.limit || defaultLimit}
-         />
-      );
-   }
-}
+const TextField = (props) => 
+   <input
+      className="field field-light"
+      onChange={this.props.onChange}
+      maxLength={this.props.limit || defaultLimit}
+   />;
 ```  
