@@ -68,3 +68,23 @@ component shouldn't also have to render JSX
       }
    }
    ```
+## Functional Components
+* A component class without state can be rewritten as a JavaScript function
+* A stateless component such as followS:
+
+   ```
+   export class MyComponentClass extends React.Component {
+      render() {
+         return <h1>{this.props.title}</h1>;
+      }
+   }
+   ```
+  can be rewritten as a functional component:
+
+   ```
+   export const MyComponentClass = (props) => {
+      return <h1>{props.title}</h1>;
+   }
+   ```
+* props are accessed as a parameter to the function
+* this emphasizes that components are basically functions 
