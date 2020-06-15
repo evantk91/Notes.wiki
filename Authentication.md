@@ -25,7 +25,7 @@ credentials
 * this login confirms the user's identity and typically provides the user with a list of permissions the originating application is attempting to gain on the user's account
 * If the user confirms that they want to allow access, they are redirected back to the original site along with an access token
 * access token will be included on all requests and they will not have to reauthenticate
-# OAuth 2
+## OAuth 2
 * new version of OAuth
 * allows for different authentication flows
    * Client Credentials Grant
