@@ -88,7 +88,7 @@ component shouldn't also have to render JSX
    ```
 ## Functional Components
 * A component class without state can be rewritten as a JavaScript function
-* A stateless component such as followS:
+* A stateless component such as follows:
 
    ```
    export class MyComponentClass extends React.Component {
@@ -97,7 +97,7 @@ component shouldn't also have to render JSX
       }
    }
    ```
-  can be rewritten as a functional component:
+  can be rewritten as a **functional component**:
 
    ```
    export const MyComponentClass = (props) => {
