@@ -1,3 +1,21 @@
+## Class Components
+* fully featured, holds state, accesses lifecycle methods
+* all components can be written as class components
+* If you are not sure how complex a component will be, start with a class component
+* **Pure component** - does not have access to shouldComponentUpdate, performs an automatic, shallow comparison of old and new props and state
+
+```
+import React, { PureComponent } from 'react'
+
+class App extends PureComponent {
+   render() {
+      return <div></div>
+   }
+}
+
+export default App
+```
+
 ## Container Components and Presentational Components
 * Separating container components from presentational components is a popular pattern
 * if a component has to have state, make calculations based on props or manage any other complex logic,
