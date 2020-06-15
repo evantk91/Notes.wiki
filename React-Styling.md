@@ -19,3 +19,9 @@ const style = {
 <h1 style={style}>Hello World</h1>
 ```
 * every files scope is not visible from other files unless exported and imported
+## Style Syntax
+* style names are written in camelCase
+* style values in px can be written as a number where px is assumed
+* for units other than px, values need to be a string
+* styles can be made reuseable by keeping them in a separate JavaScript file
+* styles can be exported and imported across multiple files
