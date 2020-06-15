@@ -14,18 +14,18 @@
 * Public APIs typically provide a developer portal where you can register and generate an API key
 * The API key is sent along with the request
 * API verifies access and provides the appropriate response
-##OAuth
+## OAuth
 * used to grant permission for applications to access user information without forcing users to give away their
 credentials
 * open standard meaning publicly available definition of how some functionality should work
 * each API implements their own version of OAuth
-##Generic OAuth Flow
+## Generic OAuth Flow
 * user selects a service
 * user will be redirected to the service to login
 * this login confirms the user's identity and typically provides the user with a list of permissions the originating application is attempting to gain on the user's account
 * If the user confirms that they want to allow access, they are redirected back to the original site along with an access token
 * access token will be included on all requests and they will not have to reauthenticate
-#OAuth 2
+# OAuth 2
 * new version of OAuth
 * allows for different authentication flows
    * Client Credentials Grant
