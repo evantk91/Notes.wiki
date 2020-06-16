@@ -34,4 +34,12 @@
          );
       }
    }
-   ```  
+   ```
+* notice that a form element and submit were not needed
+* a form element and submit can be used to differentiate between a finished form and an in-progress form
+## Controlled vs Uncontrolled
+* uncontrolled component maintains its own internal state
+* controlled component does not maintain internal state and must be controlled by another component
+* controlled components have no memory
+* most React components are controlled and have to get information through props
+* for example, when you have an input with a value attribute, it is controlled and stops using its default internal storage  
