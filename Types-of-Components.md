@@ -134,4 +134,16 @@ const TextField = (props) =>
    * isolate the UI layer in the presentational component
    * wrap the presentational component in a container component that handles state and logic
 
-* 
+* Example Presentational and Container Component
+```
+import React from 'react';
+ 
+const Book = ({ title, img_url }) => (
+   <div className="book">
+      <img src={ img_url } alt={title}/>
+      <h3>{ title }</h3>
+   </div>
+)
+ 
+export default Book;
+```
