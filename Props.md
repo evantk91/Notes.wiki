@@ -172,3 +172,23 @@
 
   Example.defaultProps = { text: 'yo' }; 
   ```
+## propTypes
+* propTypes are useful for two reasons:
+   * prop validation - ensures props are doing what they are supposed to and prints a warning if props are missing
+   * documentation - easier to glance at a file and quickly understand the component class inside
+* propTypes are declared as an object after the component declaration
+* For each prop, add a property to the object
+
+   ```
+   import React from 'react';
+
+   export class MessageDisplayer extends React.Component {
+      render() {
+         return <h1>{this.props.message}</h1>;
+      }
+   }
+
+   MessageDisplayer.propTypes = {
+      message: React.PropTypes.string
+   };
+   ```
