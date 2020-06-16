@@ -192,3 +192,6 @@
       message: React.PropTypes.string
    };
    ```
+* propType is set to the expected data type
+* **bool** and **func** are used for boolean and functions
+* adding **isRequired** will result in a console warning if that prop is not sent
