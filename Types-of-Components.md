@@ -134,8 +134,7 @@ const TextField = (props) =>
    * isolate the UI layer in the presentational component
    * wrap the presentational component in a container component that handles state and logic
 
-* Example Presentational Components Book and BookList
-* renders information for each book
+* Example Presentational Components **Book** and **BookList** renders information for each book
 ```
 import React from 'react';
  
@@ -160,9 +159,9 @@ const BookList = ({ books }) => (
  
 export default BookList;
 ```
-* Example container component BookListContainer
-* maintains and passes down state
-* handles request for data from a remote API
+* Example container component **BookListContainer**
+   * maintains and passes down state
+   * handles request for data from a remote API
 
 ```
 import React from 'react';
@@ -190,3 +189,5 @@ class BookListContainer extends React.Component {
  
 export default BookListContainer;
 ```
+* container-presentation pattern enhances separation of concerns, decouples presentation and data layers and enables reuse
+* Note: it is entirely possible to write React applications as a single functional component using hooks
