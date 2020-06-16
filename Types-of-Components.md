@@ -125,3 +125,13 @@ const TextField = (props) =>
       maxLength={this.props.limit || defaultLimit}
    />;
 ```  
+## More on Container Components
+* primary concerned with how things work
+* rarely have any HTML markup of their own
+* stateful components
+* responsible for providing data and behavior to their children
+* separation of concerns:
+   * isolate the UI layer in the presentational component
+   * wrap the presentational component in a container component that handles state and logic
+
+* 
