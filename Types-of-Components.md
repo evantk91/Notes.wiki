@@ -191,3 +191,23 @@ export default BookListContainer;
 ```
 * container-presentation pattern enhances separation of concerns, decouples presentation and data layers and enables reuse
 * Note: it is entirely possible to write React applications as a single functional component using hooks
+## Fragments
+* allows for a component to return multiple elements without adding a wrapper to the DOM
+* <React.Fragment></React.Fragment> or <></> shorthand
+* reduces alot of unnecessary DOM elements
+* Fragments can take a key attribute
+
+```
+const Bookshelf = props => {
+   return (
+      <section>
+         {props.books.map(book => (
+            <React.Fragment key={item.id}>
+               <h1>{book.title}</h1>
+               <h2>{book.author}</h2>
+            </React.Fragment>
+         ))}
+      </section>
+   );
+}
+```
