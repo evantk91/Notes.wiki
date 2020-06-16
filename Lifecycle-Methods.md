@@ -27,6 +27,7 @@
    * componentWillUpdate
    * render
    * componentDidUpdate
+* whenever a component updates, it automatically calls these methods in order
 
 
 
