@@ -1,4 +1,4 @@
-![React Component Lifecycle](https://miro.medium.com/max/1718/1*u8hTumGAPQMYZIvfgQMfPA.jpeg)## Introduction
+## Introduction
 * methods that get called at certain moments in a component's life
 * three categories of lifecycle methods:
    * mounting
@@ -168,4 +168,6 @@
          );
       }
    }
-   ```  
+   ```
+
+![React Component Lifecycle](https://miro.medium.com/max/1718/1*u8hTumGAPQMYZIvfgQMfPA.jpeg)  
