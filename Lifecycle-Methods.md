@@ -129,8 +129,43 @@
          );
       }
    }
+   ```
+* **componentWillUpdate**
+   * called between shouldComponentUpdate and render
+   * receives nextProps and nextState
+   * interacts with things outside of the React architecture
+   * non-React setup before a component renders such as checking window size or interacting with an API
+
+   ```
+   export class TopNumber extends React.Component {
+      constructor(props) {
+         super(props);
+         this.state = { 'highest': 0 };
+      }
+
+      componentWillReceiveProps(nextProps) {
+         if (nextProps.number > this.state.highest) {
+            this.setState({
+               highest: nextProps.number
+            });
+         }
+      }
+
+      componentWillUpdate(nextProps, nextState) {
+         if (document.body.style.background != yellow &&
+             this.state.highest >= 950*1000) {
+            document.body.style.background = yellow;
+         } else if(!this.props.game && nextProps.game) {
+            document.body.style.background = 'white';
+         }
+      }
+
+      render() {
+         return (
+            <h1>
+               Top Number: {this.state.highest}
+            </h1>
+         );
+      }
+   }
    ```  
-
-
-
-
