@@ -169,5 +169,10 @@
       }
    }
    ```
+* componentDidUpdate
+   * called after any rendered HTML has finished loading
+   * passed prevProps and prevState - props and state before current updating period
+   * used to interact with non-React environment after rendering
+   * similar to componentWillUpdate
 
 ![React Component Lifecycle](https://miro.medium.com/max/1718/1*u8hTumGAPQMYZIvfgQMfPA.jpeg)  
