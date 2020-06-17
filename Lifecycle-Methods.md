@@ -4,7 +4,7 @@
    * mounting
    * updating
    * unmounting
-# Mounting Lifecycle Methods
+## Mounting Lifecycle Methods
 * three mounting lifecycle methods:
    * componentWillMount
    * render
@@ -18,6 +18,42 @@
    * when a component renders for the first time, gets call right after render
    * good place to connect app to external applications such as fetching data from an API
    * good place to set timers using setTimeout or setInterval
+
+* Example:
+
+   ```
+   export class Flashy extends React.Component {
+      componentWillMount() {
+         alert('AND NOW, FOR THE FIRST TIME EVER...  FLASHY!!!!');
+      }
+
+      componentDidMount() {
+         alert('YOU JUST WITNESSED THE DEBUT OF...  FLASHY!!!!!!!');
+      }
+
+      render() {
+         alert('Flashy is rendering!');
+         return (
+            <h1 style={{ color: this.props.color }}>
+               OOH LA LA LOOK AT ME I AM THE FLASHIEST
+            </h1>
+         );
+      }
+   }
+
+   ReactDOM.render(
+      <Flashy color='red' />,
+      document.getElementById('app')
+   );
+
+   setTimeout(() => {
+      ReactDOM.render(
+         <Flashy color='green' />,
+         document.getElementById('app')
+      );
+   }, 2000);
+   ```
+
 ## Updating Lifecycle Methods
 * component does not update the first time it renders
 * component updates everytime it renders after the first time
@@ -28,6 +64,10 @@
    * render
    * componentDidUpdate
 * whenever a component updates, it automatically calls these methods in order
+* **componentWillReceiveProps**
+   * when a component updates, called before rendering
+   * only called if a component will receive props
+   * automatically passed a preview of the upcoming props object that the component is about to receive
 
 
 
