@@ -69,30 +69,30 @@
    * only called if a component will receive props
    * automatically passed a preview of the upcoming props object that the component is about to receive
 
-```
-export class TopNumber extends React.Component {
-   constructor(props) {
-      super(props);
-      this.state = { 'highest': 0 };
-   }
+   ```
+   export class TopNumber extends React.Component {
+      constructor(props) {
+         super(props);
+         this.state = { 'highest': 0 };
+      }
 
-   componentWillReceiveProps(nextProps) {
-      if(nextProps.number > this.state.highest) {
-         this.setState({
-            highest: nextProps.number
-         });  
+      componentWillReceiveProps(nextProps) {
+         if(nextProps.number > this.state.highest) {
+            this.setState({
+               highest: nextProps.number
+            });  
+         }
+      }
+
+      render() {
+         return (
+            <h1>
+               Top Number: {this.state.highest}
+            </h1>
+         );
       }
    }
-
-   render() {
-      return (
-         <h1>
-            Top Number: {this.state.highest}
-         </h1>
-      );
-   }
-}
-```
+   ```
 
 
 
