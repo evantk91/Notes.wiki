@@ -169,10 +169,16 @@
       }
    }
    ```
-* componentDidUpdate
+* **componentDidUpdate**
    * called after any rendered HTML has finished loading
    * passed prevProps and prevState - props and state before current updating period
    * used to interact with non-React environment after rendering
    * similar to componentWillUpdate
+
+* **componentWillUnmount**
+   * unmounting period occurs when the component is removed from the DOM
+   * occurs when user navigates to a different website or closes their web browser
+   * componentWillUnmount is called right before component is removed from the DOM
+   * any cleanup should be performed in componentWillUnmount
 
 ![React Component Lifecycle](https://miro.medium.com/max/1718/1*u8hTumGAPQMYZIvfgQMfPA.jpeg)  
