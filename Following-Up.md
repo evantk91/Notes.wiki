@@ -47,3 +47,32 @@ to continue this process.
 
    Melina
    ```
+## Guidelines to following up
+   * Its always your job to keep communication lines open
+       * friendly checkin note to express continued enthusiasm and desire for more conversations
+       * Dont sit around waiting for things to happen
+   * keep correspondence to email
+   * Don't assume an employer is not interested
+   * Be positive
+   * Don't call them out
+
+## Possible Scenarios
+   * You sent your resume to a contact/internal referral and havent heard back
+      * follow up with a friendly email 7-10 days later
+      * still super excited about the company and still love the opportunity to connect
+   * you sent a cold email to a person on linkedin and the person never responded
+      * follow up with a brief cheerful email that youd still love the opportunity to meet
+      * only follow up once
+   * you applied to a job but havent heard back
+      * you cant take further action
+      * this is why cold applying isnt worth your time
+   * responded to an employer partnership but employer hasnt responded to schedule your interview
+      * send a friendly followup with availability
+      * talk to your career coach
+      * ping employer partnership contact
+   * You have interviewed for a position on the phone or in person, or completed and submitted a code challenge and are awaiting a response from the employer on next steps
+      * Reminds the person of the role you interviewed for, and thanks the person for taking the time to interview
+      * Expresses your continued interest in the company for X reason(s)
+      * Adds value in the form of a blog post you wrote (if you think the employer would value it)
+      * Indicates you would welcome additional conversations with members of the team/your desire to move forward in the process
+      * Once you’ve sent your 3rd follow up, check in with your Career Coach about what action to take next 
