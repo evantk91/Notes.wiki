@@ -33,9 +33,13 @@ taking the time to speak with me over coffee at the end of the day.
 I really enjoyed learning more about the responsibilities of a Support Engineer, 
 and hearing about the inclusive culture at Company X.
 
-   The challenges that I worked on with Nate were fantastic and eye opening. I learned so much from working with him and exploring new technologies during our debugging session.
+   The challenges that I worked on with Nate were fantastic and eye opening. 
+I learned so much from working with him and exploring new technologies during 
+our debugging session.
 
-   Just to reiterate, I am very excited about the prospect of working at Company X. It is by far my first choice to start my career as a developer, and I can't wait to continue this process.
+   Just to reiterate, I am very excited about the prospect of working at Company X. 
+It is by far my first choice to start my career as a developer, and I can't wait 
+to continue this process.
 
    Look forward to hearing from you soon!
 
