@@ -28,7 +28,10 @@
    ```
    Hi Alyson,
 
-   I wanted to thank you for setting up my interviews today and also for taking the time to speak with me over coffee at the end of the day. I really enjoyed learning more about the responsibilities of a Support Engineer, and hearing about the inclusive culture at Company X.
+   I wanted to thank you for setting up my interviews today and also for 
+taking the time to speak with me over coffee at the end of the day. 
+I really enjoyed learning more about the responsibilities of a Support Engineer, 
+and hearing about the inclusive culture at Company X.
 
    The challenges that I worked on with Nate were fantastic and eye opening. I learned so much from working with him and exploring new technologies during our debugging session.
 
