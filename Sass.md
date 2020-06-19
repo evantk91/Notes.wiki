@@ -58,3 +58,10 @@
    $translucent-white: rgba(255,255,255,0.3);
    background-color: $translucent-white;
    ```
+* variables can be colors, numbers, strings, booleans, or null
+* variables can also be **lists** separated by either spaces or commas
+
+   ```
+   $standard-border: 4px solid black;
+   ```
+* variables can also be **maps** which is a list of key-value pairs
