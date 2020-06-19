@@ -49,3 +49,12 @@
       font-decoration: none;
    }
    ```
+## Variables
+* assign an identifier of your choice to a specific value
+* to tweak a value you only have to update it in one place
+* $ is used to define a variable in SCSS
+
+   ```
+   $translucent-white: rgba(255,255,255,0.3);
+   background-color: $translucent-white;
+   ```
