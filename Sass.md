@@ -30,3 +30,22 @@
       font-size: 12px;
    }
    ```
+
+* you can also nest common CSS properties by appending a colon
+
+   ```
+   .parent {
+      font : {
+         family: Roboto, sans-serif;
+         size: 12px;
+         decoration: none;
+      }
+   }
+   ```
+   ```
+   .parent {
+      font-family: Roboto, sans-serif;
+      font-size: 12px;
+      font-decoration: none;
+   }
+   ```
