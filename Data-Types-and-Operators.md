@@ -11,4 +11,5 @@
 ## Integers and Floats
 * floats are approximations of the number they are supposed to represent
 * there is a difference between the mathematically correct answer and the python representation
+* floats are converted to integers by truncating the decimal value
 
