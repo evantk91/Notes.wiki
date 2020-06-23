@@ -8,4 +8,7 @@
    x, y, z = 1, 5, 16
    ```
 * naming convention is **snake case**
+## Integers and Floats
+* floats are approximations of the number they are supposed to represent
+* there is a difference between the mathematically correct answer and the python representation
 
