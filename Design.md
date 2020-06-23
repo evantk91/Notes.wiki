@@ -5,3 +5,4 @@
 * [Responsive Design](https://github.com/evantk91/Notes/wiki/Responsive-Design)
 * [Flexbox](https://github.com/evantk91/Notes/wiki/Flexbox)
 * [Transitions, Transforms, Animations](https://github.com/evantk91/Notes/wiki/Transitions,-Transforms,-and-Animations)
+* [Sass](https://github.com/evantk91/Notes/wiki/Sass)
