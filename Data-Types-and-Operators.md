@@ -19,3 +19,4 @@
    `He said "Lets Go!"'
    '"I think you\'re an encyclopedia salesman"'
    ```
+* * operator will repeat the string a specified number of times
