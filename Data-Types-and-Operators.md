@@ -12,4 +12,10 @@
 * floats are approximations of the number they are supposed to represent
 * there is a difference between the mathematically correct answer and the python representation
 * floats are converted to integers by truncating the decimal value
+## Strings
+* quotes can be added to a string using single quotes and double quotes or using a backslash
 
+   ```
+   `He said "Lets Go!"'
+   "My Sister\'s Game"
+   ```
