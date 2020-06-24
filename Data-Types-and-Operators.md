@@ -17,5 +17,5 @@
 
    ```
    `He said "Lets Go!"'
-   "My Sister\'s Game"
+   '"I think you\'re an encyclopedia salesman"'
    ```
