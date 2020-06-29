@@ -118,7 +118,7 @@
       -o-backface-visibility: $visibility;
    }
    ```
-* note:
+* mixin facts:
    * mixins can take multiple arguments
    * each argument is explicitly defined in the @include statement
    * when values are explicitly specified you can send them out of order  
@@ -146,5 +146,20 @@
       @include dashed-border(color: purple, width: 5px); 
    }
    ```
+* we can pass in multiple arguments in a list or map format
 
+   ```
+   $college-ruled-style: ( 
+      direction: to bottom,
+      width-percent: 15%,
+      stripe-color: blue,
+      stripe-background: white
+   );
+
+   .definition {
+      width: 100%;
+      height: 100%;
+      @include stripes($college-ruled-style...);
+   }
+   ```
  
