@@ -106,5 +106,17 @@
       }
    }  
    ```
+* an argument can be passed into the mixin
+* a default value can be assigned to the argument
+
+   ```
+   @mixin backface-visibility($visibility: hidden) {
+      backface-visibility: $visibility;
+      -webkit-backface-visibility: $visibility;
+      -moz-backface-visibility: $visibility;
+      -ms-backface-visibility: $visibility;
+      -o-backface-visibility: $visibility;
+   }
+   ```
 
  
