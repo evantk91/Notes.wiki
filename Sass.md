@@ -67,6 +67,7 @@
 * variables can also be **maps** which is a list of key-value pairs
 ## Mixins
 * & character is used to specify exactly where a parent selector should be inserted
+* helps write pseudo classes in a much less repetitive way
 * for example,
 
    ```
@@ -76,3 +77,34 @@
       }
    }
    ```
+  will compile to the following CSS,
+
+   ```
+   .notecard:hover {
+      transform: rotatey(-180deg);
+   }
+   ```
+* **mixins** allow for groups of CSS declarations to be reused
+
+   ```
+   @mixin backface-visibility {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      -moz-backface-visibility: hidden;
+      -ms-backface-visibility: hidden;
+      -o-backface-visibility: hidden;
+   }
+   ```
+   ```
+   .notecard {
+      .front, .back {
+         width: 100%;
+         height: 100%;
+         position: absolute;
+
+         @include backface-visibility;
+      }
+   }  
+   ```
+
+ 
