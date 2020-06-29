@@ -123,5 +123,28 @@
    * each argument is explicitly defined in the @include statement
    * when values are explicitly specified you can send them out of order  
    * if a mixin definition has a combination of arguments with and without a default value, you should define the ones with no default value first
+   * mixins can be nested
+
+   ```
+   @mixin dashed-border($width, $color: #FFF) {
+      border: {
+         color: $color;
+         width: $width;
+         style: dashed;
+      }
+   }
+
+   span {
+      @include dashed-border(3px);
+   }
+
+   p {
+      @include dashed-border(3px, green);
+   }
+
+   div {
+      @include dashed-border(color: purple, width: 5px); 
+   }
+   ```
 
  
