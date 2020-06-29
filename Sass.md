@@ -162,4 +162,12 @@
       @include stripes($college-ruled-style...);
    }
    ```
+* string interpolation is used when variables are used in selector or file names
+
+   ```
+   @mixin photo-content($file) {
+      content: url(#{$file}.jpg);
+      object-fit: cover;
+   }
+   ```
  
