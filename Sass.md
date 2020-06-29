@@ -118,5 +118,10 @@
       -o-backface-visibility: $visibility;
    }
    ```
+* note:
+   * mixins can take multiple arguments
+   * each argument is explicitly defined in the @include statement
+   * when values are explicitly specified you can send them out of order  
+   * if a mixin definition has a combination of arguments with and without a default value, you should define the ones with no default value first
 
  
