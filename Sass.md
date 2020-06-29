@@ -66,24 +66,6 @@
    ```
 * variables can also be **maps** which is a list of key-value pairs
 ## Mixins
-* & character is used to specify exactly where a parent selector should be inserted
-* helps write pseudo classes in a much less repetitive way
-* for example,
-
-   ```
-   .notecard {
-      &:hover {
-          @include transform (rotatey(-180deg));
-      }
-   }
-   ```
-  will compile to the following CSS,
-
-   ```
-   .notecard:hover {
-      transform: rotatey(-180deg);
-   }
-   ```
 * **mixins** allow for groups of CSS declarations to be reused
 
    ```
@@ -168,6 +150,43 @@
    @mixin photo-content($file) {
       content: url(#{$file}.jpg);
       object-fit: cover;
+   }
+   ```
+
+* **& character** is used to specify exactly where a parent selector should be inserted
+* helps write pseudo classes in a much less repetitive way
+* for example,
+
+   ```
+   .notecard {
+      &:hover {
+          @include transform (rotatey(-180deg));
+      }
+   }
+   ```
+  will compile to the following CSS,
+
+   ```
+   .notecard:hover {
+      transform: rotatey(-180deg);
+   }
+   ```
+
+* & selector can be used in mixins and gets assigned to the value of the parent
+
+   ```
+   @mixin text-hover($color){
+      &:hover {
+         color: $color; 
+      }
+   }
+
+   .word { 
+      display: block; 
+      text-align: center;
+      position: relative;
+      top: 40%;
+      @include text-hover(red);
    }
    ```
  
