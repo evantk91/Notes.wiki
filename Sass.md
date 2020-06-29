@@ -65,3 +65,14 @@
    $standard-border: 4px solid black;
    ```
 * variables can also be **maps** which is a list of key-value pairs
+## Mixins
+* & character is used to specify exactly where a parent selector should be inserted
+* for example,
+
+   ```
+   .notecard {
+      &:hover {
+          @include transform (rotatey(-180deg));
+      }
+   }
+   ```
