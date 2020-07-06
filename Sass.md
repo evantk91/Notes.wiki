@@ -7,6 +7,11 @@
    ```
    sass main.scss main.css
    ```
+* to have sass watch for changes
+
+   ```
+   sass --watch .
+   ```
 ## Nesting Selectors
 * process of placing selectors inside the scope of another selector
 * written in scss as
