@@ -196,8 +196,8 @@
    ```
 ## Functions and Operations
 * built in color functions 
-   * fade-out($color, $amount) and fade-in($color, $amount) that adjust opacity
-   * adjust-hue($color, $degrees) changes the hue of a color by a number of degrees
+   * **fade-out**($color, $amount) and f**ade-in**($color, $amount) that adjust opacity
+   * **adjust-hue**($color, $degrees) changes the hue of a color by a number of degrees
 
 * Sass allows addition of two colors by red, green, and blue colors
 
@@ -205,21 +205,21 @@
    color: #010203 + #040506
    ```
 * Sass allows for arithmetic operation on properties
-* each loops - allows sass to iterate on each of the values in a list
+* **each** loops - allows sass to iterate on each of the values in a list
 
    ```
    @each $item in $list {
       //some rules and or conditions
    }
    ```
-* for loops - used to style numerous elements or assign properties all at once
+* **for** loops - used to style numerous elements or assign properties all at once
 
    ```
    @for $i from $begin through $end {
       //some rules and or conditions
    }
    ```
-* if - used inline to assign the value of a property based on a condition
+* **if** - used inline to assign the value of a property based on a condition
 
    ```
    if($condition, $value-if-true, $value-if-false)
