@@ -256,7 +256,8 @@
      //more rules
   }
   ```
- 
+* As a rule of thumb, only create mixins that take in an argument, otherwise extend
+* Always look at CSS output to make sure SCSS behaves as expected 
 
 
 
