@@ -225,6 +225,37 @@
    if($condition, $value-if-true, $value-if-false)
    ```
 * @else-if, @else can be used to allow for more than two outcomes
+## Sustainable SCSS
+* organize SCSS into files based on functionality
+* split logic into separate manageable files and import using @import
+* all scss is imported into a main file and compiled to CSS
+* **partial** - indicated by a prefixed underscore, imported into a file before compiling
+* **@extends** - styles of one class to be applied to another in addition to its own individual styles
+
+   ```
+   .lemonade {
+      border: 1px yellow;
+      background-color: #fdd;
+   }
+   .strawberry {
+      @extend .lemonade;
+      border-color: pink;
+   }
+   ```
+* lemonade acts as extendee and strawberry as extender
+* **placeholders** - prevent rules from being rendered to CSS on their own and only become active once they are extended anywhere an id or class could be extended
+
+  ```
+  a%drink {
+     font-size: 2em;
+     background-color: $lemon-yellow;
+  }
+
+  .lemonade {
+     @extend %drink;
+     //more rules
+  }
+  ```
  
 
 
