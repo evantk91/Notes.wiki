@@ -23,5 +23,9 @@
    * what is the working directory
    * where am I going to expose this application 
    * what command can I use start application
+* create a cluster on Google Cloud Platform => takes a bit of time to spin up
+* containers are put into pods => smallest k8s unit
+   * pods get killed and restarted
+   * service sits infront, stable IP => acts as a load balancer, sending traffic to different pods
 
     
