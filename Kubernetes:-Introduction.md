@@ -27,5 +27,13 @@
 * containers are put into pods => smallest k8s unit
    * pods get killed and restarted
    * service sits infront, stable IP => acts as a load balancer, sending traffic to different pods
-
+* expose app to the internet after putting application in pod
+--------------------------------------------
+* horizontal pod autoscaler
+   * minimum 1 pod running
+   * maximum 30 pods running
+   * creates pods based on traffic
+* Case Studies
+   * Pokemon GO - were not sure how popular the game was going to be
+   * new york times - gradually moving to k8s
     
