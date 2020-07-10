@@ -5,3 +5,4 @@
 * [Git](https://github.com/evantk91/Notes/wiki/Git)
 * [React](https://github.com/evantk91/Notes/wiki/React)
 * [Career Resources](https://github.com/evantk91/Notes/wiki/Career-Resources)
+* [Developer Operations](https://github.com/evantk91/Notes/wiki/Developer-Operations)
