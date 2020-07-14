@@ -13,5 +13,74 @@
    * harder to design
       * plan out all the possibilities
       * might feel like we are repeating designs we have already completed
-* window.history - will pass by the browser history
-   * window.history.back() - will take you to the last page visited
+## Browser History
+* **window.history** - will pass by the browser history
+   * **window.history.back()** - will take you to the last page visited
+   * **window.history.forward()** - will take you to the next page in the history
+* **pushState(state, title, url)** - allows you to push history entries
+   * state - object associated with the new history entry
+   * title - currently ignored by most browsers, it is safe to pass an empty string
+   * url - url for new history entry
+## Components As Routes
+* React router allows component rendering to be dependent on the URL
+* React router is a collection of navigational components that compose declaratively with your application
+* Creating the main route:
+   * install react router dom
+
+      ```
+      npm install react-router-dom
+      ```
+   * import BrowserRouter and Route from react router dom
+
+      ```
+      import { BrowserRouter as Router, Route } from 'react-router-dom'
+      ```
+
+   * Router and Route as used as follows in the component:
+
+      ```
+      import React from 'react';
+      import ReactDOM from 'react-dom';
+      import { BrowserRouter as Router, Router } from 'react-router-dom';
+
+      const Home = () => {
+         return (
+            <div>
+               <h1>Home!</h1>
+            </div>
+         );
+      };
+
+      ReactDOM.render((
+         <Router>
+            <Route path="/" component={Home} />,
+         </Router>)
+         document.getElementById('root')
+      );
+      ```
+   * Router is the base for the routing
+   * Route  component has two props, path and component. When URL matches this path, render this component
+* Creating additional routes:
+   * Routes can be added to the Router as follows:
+
+      ```
+      ReactDOM.render((
+         <Router>
+            <div>
+               <Route exact path="/" component={Home} />
+               <Route path="/about" component={About} />
+               <Route path="/login" component={Login} />
+            </div>
+         </Router>),
+         document.getElementById('root')
+      );
+      ```
+   * Router can only have one child element so the Routes needed to be wrapped
+   * Home component will always be rendered. This is useful for a constant header or footer.
+   * Change route to an exact path if the home component is not always rendered
+* using render - render can be used to write short inline code
+
+   ```
+   <Route path="/" render={() => <h1>Home!</h1>} />
+   ```
+* NavLinks allow for updating the browser URL and rendering a Route component with a rendered component as a link. Style can be added to the rendered elements. 
