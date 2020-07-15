@@ -148,3 +148,20 @@
 * props are destructured to reference movies directly
 * movies is iterated over by key. The key is used directly and to access information for each movie.
 * the key is used to create a dynamic path for each movie using the Link component
+
+* Next step is to display details about a given movie using a component when navigated to '/movies/:movieId'
+* MovieShow component will show information on a movie
+
+   ```
+   import React from 'react';
+
+   const MovieShow = props => {
+      return(
+         <div>
+            <h3>Movies Show Component!</h3>
+         </div>
+      );
+   }
+
+   export default MovieShow;
+   ```
