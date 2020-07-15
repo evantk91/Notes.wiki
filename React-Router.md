@@ -83,4 +83,14 @@
    ```
    <Route path="/" render={() => <h1>Home!</h1>} />
    ```
-* NavLinks allow for updating the browser URL and rendering a Route component with a rendered component as a link. Style can be added to the rendered elements. 
+* NavLinks allow for updating the browser URL and rendering a Route component with a rendered component as a link. Style can be added to the rendered elements.
+## Nested Routes
+* Routes can be written inside components that are themselves children of other Routes
+* Master/Detail pattern:
+   * create two sibling components
+   * one for the master list and one for the details of a specific item in the list
+   * parent component keeps track of all the list data, which item is currently selected, and pass down props to both
+   * changing state will not change the URL
+   * no way of directly linking to a particular item
+* websites like YouTube assigns a unique value to the URL for convenient sharing and bookmarking
+* Using React-Router, we can make the Item component the child of the List component 
