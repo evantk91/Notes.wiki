@@ -122,6 +122,6 @@
      }
    }
    ```
-* routerProps is passed down containing information on the Route component
+* **routerProps** is passed down containing information on the Route component
 * in addition, we also pass information about the movies
 
