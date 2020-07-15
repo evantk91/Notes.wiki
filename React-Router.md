@@ -125,3 +125,26 @@
 * **routerProps** is passed down containing information on the Route component
 * in addition, we also pass information about the movies
 
+* MoviesPage component is purely presentational. The MoviesList component renders each link for each movie as follows:
+
+   ```
+   import React from 'react';
+   import { Link } from 'react-router-dom';
+
+   const MoviesList = ({ movies }) => {
+      const renderMovies = Object.keys(movies).map(movieID => 
+         <Link key={movieID} to={`/movies/${movieID}`}>{movies[movieID].title}</Link>
+      );
+
+      return(
+         <div>
+            {renderMovies}
+         </div>
+      );
+   };
+
+   export default MoviesList;
+   ```
+* props are destructured to reference movies directly
+* movies is iterated over by key. The key is used directly and to access information for each movie.
+* the key is used to create a dynamic path for each movie using the Link component
