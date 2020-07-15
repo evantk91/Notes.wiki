@@ -78,7 +78,8 @@
    * Router can only have one child element so the Routes needed to be wrapped
    * Home component will always be rendered. This is useful for a constant header or footer.
    * Change route to an exact path if the home component is not always rendered
-* using render - render can be used to write short inline code
+* using **render** - render can be used to write short inline code
+* **render** prop works similarly to component where we pass a function that returns JSX 
 
    ```
    <Route path="/" render={() => <h1>Home!</h1>} />
@@ -93,4 +94,34 @@
    * changing state will not change the URL
    * no way of directly linking to a particular item
 * websites like YouTube assigns a unique value to the URL for convenient sharing and bookmarking
-* Using React-Router, we can make the Item component the child of the List component 
+* Using React-Router, we can make the Item component the child of the List component
+   * the List component renders using a Route that matches path /videos
+   * within List, we add a second Route that renders Item when the path matches /videos/:videoId
+
+   ```
+   class App extends Component {
+
+     state = {
+       movies: {
+         1: { id: 1, title: 'A River Runs Through It' },
+         2: { id: 2, title: 'Se7en' },
+         3: { id: 3, title: 'Inception' }
+       }
+     }
+
+     render() {
+       return (
+         <Router>
+           <div>
+             <NavBar />
+             <Route exact path="/" render={() => <div>Home</div>} />
+             <Route path='/movies' render={routerProps => <MoviesPage {...routerProps} movies={this.state.movies}/>} />
+           </div>
+         </Router>
+       );
+     }
+   }
+   ```
+* routerProps is passed down containing information on the Route component
+* in addition, we also pass information about the movies
+
