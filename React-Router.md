@@ -85,6 +85,7 @@
    <Route path="/" render={() => <h1>Home!</h1>} />
    ```
 * NavLinks allow for updating the browser URL and rendering a Route component with a rendered component as a link. Style can be added to the rendered elements.
+* **switch** can be used to render first matching component
 ## Nested Routes
 * Routes can be written inside components that are themselves children of other Routes
 * Master/Detail pattern:
