@@ -165,3 +165,42 @@
 
    export default MovieShow;
    ```
+* add a nested route into the MoviesPage component to display the MovieShow container if route matches
+
+   ```
+   import React from 'react';
+   import { Route } from 'react-router-dom';
+   import MoviesList from '../components/MoviesList';
+   import MovieShow from '../components/MovieShow';
+
+   const MoviesPage = ({ match, movies }) => (
+      <div>
+         <MoviesList movies={movies} />
+         <Route path={`${match.url}/:movieId`} component={MovieShow} />
+      </div>
+   )
+
+   export default MoviesPage
+   ```
+* match is inherited from this.props from the routerProps
+* match is the exact URL that caused MoviesPage to render
+
+* to get MovieShow to show individual movie information, we need to pass down the movies as a prop
+* the information for which movie to display is only available from the URL
+* using a render prop, we can pass a function that has access to information about the route itself
+
+   ```
+   import React from 'react';
+   import { Route } from 'react-router-dom';
+   import MoviesList from '../components/MoviesList';
+   import MovieShow from '../components/MovieShow';
+
+   const MoviesPage = ({ match, movies }) => (
+      <div>
+         <MoviesList movies={movies} />
+         <Route path={`${match.url}/:movieId`} render={routerProps => <MovieShow {...routerProps} movies={movies} />} />
+      </div>
+   )
+
+   export default MoviesPage
+   ```
