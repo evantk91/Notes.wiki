@@ -204,3 +204,41 @@
 
    export default MoviesPage
    ```
+* from the router props, the match contains all the parameters from the URL stored in match.params
+* parameters are defined in a route's page by prepending a colon, so in this case the only parameter is movieId
+* In this case, we only have one paramenter, movieId, which we defined in MoviesPage
+* Combining information from the router props and the movies prop, we can access a specific movies whose key matches the MovieId from the path
+
+   ```
+   import React from 'react';
+
+   const MovieShow = ({match, movies}) => {
+      return(
+         <div>
+            <h3>{movies[match.params.movieId].title}</h3>
+         </div>
+      );
+   }
+
+   export default MovieShow;
+   ```
+* with this setup, users of this site could bookmark or share the URL for a specific movie
+* Default route - a default route can be set up when no movie is specified using the match prop:
+
+   ```
+   import React from 'react';
+   import { Route } from 'react-router-dom';
+   import MoviesList from '../components/MoviesList';
+   import MovieShow from '../components/MovieShow';
+
+   const MoviesPage = ({ match, movies }) => (
+      <div>
+         <MoviesList movies={movies} />
+         <Route exact path={match.url} render={() => <h3>Choose a movie from the list above</h3>} />
+         <Route path={`${match.url}/:movieId`} render={routerProps => <MovieShow {...routerProps} movies={movies} />} />
+      </div>
+   )
+
+   export default MoviesPage
+   ```
+* this is the nested version of the default route since these routes will render inside the /movies route  
