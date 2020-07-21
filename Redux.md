@@ -23,5 +23,19 @@
       * action is just a JavaScript object
       * actions are also available to components
 ## Redux Flow
+* we write a function to update state that takes in the action and previous state
+* we use a switch statement
+   * action.type is used to determine how to change the state
+   * it is important to have a default statement so that null or undefined is never returned
 
+   ```
+   function changeState(state, action) {
+      switch (action.type) {
+         case 'INCREASE_COUNT':
+            return {count: state.count + 1}
+         default:
+            return state;
+      }
+   }
+   ```
 
