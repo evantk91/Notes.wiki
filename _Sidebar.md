@@ -6,3 +6,4 @@
 * [React](https://github.com/evantk91/Notes/wiki/React)
 * [Career Resources](https://github.com/evantk91/Notes/wiki/Career-Resources)
 * [Developer Operations](https://github.com/evantk91/Notes/wiki/Developer-Operations)
+* [Redux](https://github.com/evantk91/Notes/wiki/Redux)
