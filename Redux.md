@@ -40,4 +40,10 @@
    ```
 * This function can be called a reducer
 * Redux flow: **action** => **reducer** => **updated state**
+* Reducers are **pure functions**
+   * only determined by their input values
+   * no side effects outside of the function
+   * only return a value
+* Reducer is constructing a new object each time
+
 
