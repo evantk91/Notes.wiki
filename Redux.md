@@ -20,3 +20,8 @@
             }
          }
          ```
+      * action is just a JavaScript object
+      * actions are also available to components
+## Redux Flow
+
+
