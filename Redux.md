@@ -38,4 +38,6 @@
       }
    }
    ```
+* This function can be called a reducer
+* Redux flow: action => reducer => updated state
 
