@@ -70,4 +70,9 @@
       render()
    }
    ```
+* sending an action to the dispatch function results in the default state being rendered
+
+   ```
+   dispatch({type: '@@INIT'})
+   ```
 
