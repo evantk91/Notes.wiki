@@ -139,3 +139,16 @@
       };
    };
    ```
+* the render method and the event listener can be updated to reference the store
+
+   ```
+   function render() {
+      let container = document.getElementById('container');
+      container.textContent = store.getState().count;
+   };
+
+   let button = document.getElementById('button');
+   button.addEventListener('click', () => {
+      store.dispatch({ type: 'INCREASE_COUNT' });
+   })
+   ```
