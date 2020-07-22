@@ -156,3 +156,31 @@
    ```
 * the reducer is called everytime an action is dispatched. Reducer is an application specific function that should be passed to the createStore function.
 * Every piece of code common to any JavaScript application is wrapped in the createStore function. Any code particular to our application is outside of the function.
+## Redux Library
+* install two packages: redux and react-redux
+* import createStore from redux library 
+   * createStore returns an instance of the Redux store for us
+   * the store could be passed down through the App
+   * pass in imported reducer to create the store
+* import Provider from react-redux library
+   * Provider wraps the top level component, App, and is passed the Redux store
+   * Provider allows access to the store from any component
+
+   ```
+   import React from 'react';
+   import ReactDOM from 'react-dom';
+   import { createStore } from 'redux';
+   import { Provider } from 'react-redux';
+   import shoppingListItemReducer from './reducers/shoppingListItemReducer.js';
+   import App from './App';
+   import './index.css';
+
+   const store = createStore(shoppingListItemReducer);
+
+   ReactDOM.render(
+      <Provider store={store}>
+         <App />
+      </Provider>, 
+      document.getElementById('root')
+   );
+   ``` 
