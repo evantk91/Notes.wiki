@@ -184,3 +184,44 @@
       document.getElementById('root')
    );
    ``` 
+* to gain access to the store, we import connect from react-redux
+   * we are able to take data from the store and map them to a component's props
+   * connect modifies a component's export statement
+
+   ```
+   import React, { Component } from 'react';
+   import { connect } from 'react-redux';
+   import './App.css';
+
+   class App extends Component {
+      handleOnClick = event => {
+         this.props.increaseCount();
+      }
+
+      render() {
+         return (
+            <div>
+               <button onClick={this.handleOnClick}>Click</button>
+               <p>{this.props.items.length}</p>
+            </div>
+         );
+      }
+   }
+
+   const mapStateToProps = state => {
+      return {
+         items: state.items
+      };
+   };
+
+   const mapDispatchToPropms = dispatch => {
+      return {
+         increaseCount: () => dispatch({ type: 'INCREASE_COUNT' })
+      };
+   };
+
+   export default connect(
+      mapStateToProps,
+      mapDispatchToProps
+   )(App);
+   ```
