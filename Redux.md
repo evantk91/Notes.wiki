@@ -95,4 +95,5 @@
       document.body.textContent = state.count
    }
    ```
+* This allows for an initial rendering of state and the ability to set state in our reducer
 
