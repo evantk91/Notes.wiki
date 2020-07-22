@@ -96,4 +96,46 @@
    }
    ```
 * This allows for an initial rendering of state and the ability to set state in our reducer
+## Redux Store
+* we need the code to be turned into a library that can be used across applications
+* state can first be wrapped into a function to remove it from global scope
 
+   ```
+   function() {
+       let state;
+   }
+
+* we ultimately want this function to become available to all of our applications. we can add dispatch to the function.
+
+   ```
+   function createStore() {
+      let state;
+      function dispatch(action) {
+         state = reducer(state, action);
+         render();
+      }
+
+      return { dispatch };
+   }
+   ```
+* we need some way to retrieve data from the store
+
+   ```
+    function createStore() {
+      let state;
+
+      function dispatch(action) {
+         state = reducer(state, action);
+         render();
+      }
+
+      function getState() {
+         return state;
+      }
+
+      return { 
+         dispatch,
+         getState
+      };
+   };
+   ```
