@@ -55,4 +55,19 @@
       return state
    }
    ```
+* we write a render function to display our changes to the page
+
+   ```
+   function render() {
+      document.body.textContent = state.count
+   }
+   ```
+* we can call our render function every time our state changes
+
+   ```
+   function dispatch(action) {
+      state = changeState(state, action)
+      render()
+   }
+   ```
 
