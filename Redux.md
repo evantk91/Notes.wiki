@@ -47,7 +47,7 @@
 * Reducer is constructing a new object each time
 ## Redux Dispatch
 * state is not persisted using the Redux reducer function
-* we need to write a dispatch function that updates the state
+* we need to write a **dispatch** function that updates the state
 
    ```
    function dispatch(action) {
@@ -55,7 +55,7 @@
       return state
    }
    ```
-* we write a render function to display our changes to the page
+* we write a **render** function to display our changes to the page
 
    ```
    function render() {
