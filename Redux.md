@@ -45,5 +45,14 @@
    * no side effects outside of the function
    * only return a value
 * Reducer is constructing a new object each time
+## Redux Dispatch
+* state is not persisted using the Redux reducer function
+* we need to write a dispatch function that updates the state
 
+   ```
+   function dispatch(action) {
+      state = changeState(state, action)
+      return state
+   }
+   ```
 
