@@ -155,3 +155,4 @@
    })
    ```
 * the reducer is called everytime an action is dispatched. Reducer is an application specific function that should be passed to the createStore function.
+* Every piece of code common to any JavaScript application is wrapped in the createStore function. Any code particular to our application is outside of the function.
