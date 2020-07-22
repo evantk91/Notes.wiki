@@ -147,9 +147,11 @@
       container.textContent = store.getState().count;
    };
 
+   let store = createStore();
+   store.dispatch({type: '@@INIT'});
    let button = document.getElementById('button');
    button.addEventListener('click', () => {
       store.dispatch({ type: 'INCREASE_COUNT' });
    })
    ```
-* the r
+* the reducer is called everytime an action is dispatched. Reducer is an application specific function that should be passed to the createStore function.
