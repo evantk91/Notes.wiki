@@ -75,4 +75,24 @@
    ```
    dispatch({type: '@@INIT'})
    ```
+* we can declare our state as initially undefined
+* dispatching the above action will result in an undefined state
+* we can set a default argument for state in changeState
+
+   ```
+   let state;
+
+   function changeState(state = {count: 0}, action) {
+      switch(action.type) {
+         case 'INCREASE_COUNT':
+            return {count: state.count + 1}
+         case default:
+            return state;
+      }
+   }
+
+   function render() {
+      document.body.textContent = state.count
+   }
+   ```
 
