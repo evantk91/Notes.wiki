@@ -273,5 +273,5 @@
 
       export default connect(mapStateToProps)(App);
       ```
-   * for connect, if missing a second argument, **dispatch** is used as the default. The second argument is typically reserved for mapDispatchToProps which allows us to customize how we send actions to our reducer.
+   * for connect, if missing a second argument, **dispatch** is used as the default. The second argument is typically reserved for **mapDispatchToProps** which allows us to customize how we send actions to our reducer.
 
