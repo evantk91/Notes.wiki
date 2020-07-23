@@ -214,7 +214,7 @@
       };
    };
 
-   const mapDispatchToPropms = dispatch => {
+   const mapDispatchToProps = dispatch => {
       return {
          increaseCount: () => dispatch({ type: 'INCREASE_COUNT' })
       };
@@ -225,3 +225,6 @@
       mapDispatchToProps
    )(App);
    ```
+   * increaseCount is being provided by the function mapDispatchToProps
+   * this.props.items.length is a prop created from our Redux store
+* Every button click dispatches an action to the store, causing change to items 
