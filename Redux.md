@@ -227,4 +227,29 @@
    ```
    * increaseCount is being provided by the function mapDispatchToProps
    * this.props.items.length is a prop created from our Redux store
-* Every button click dispatches an action to the store, causing change to items 
+* Every button click dispatches an action to the store, causing change to items
+* Redux DevTools:
+   * after downloading, we need to tell our application to communicate with this extension
+   
+       ```
+       import React from 'react';
+       import ReactDOM from 'react-dom';
+       import { createStore } from 'redux';
+       import { Provider } from 'react-redux';
+       import shoppingListItemReducer from './reducers/shoppingListItemReducer';
+       import App from './App';
+       import './index.css';
+
+       const store = createStore(
+          shoppingListItemReducer,
+          window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__()
+       );
+
+       ReactDOM.render(
+          <Provider store={store}>
+             <App/>
+          </Provider>
+          document.getElementById('root')
+       );
+       ```
+   * createStore is accessing our browser to find a method and executes it 
