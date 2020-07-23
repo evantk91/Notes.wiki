@@ -274,4 +274,12 @@
       export default connect(mapStateToProps)(App);
       ```
    * for connect, if missing a second argument, **dispatch** is used as the default. The second argument is typically reserved for **mapDispatchToProps** which allows us to customize how we send actions to our reducer.
+* mapStateToProps is called each time there is a change in state
+* mapStateToProps receives state as its first argument
+* connect takes the return value of mapStateToProps and passes it to the component in the last set of parentheses
+* redux allows for separation of concerns:
+   * component has no knowledge of our store accept for the dispatch method
+   * the view and the state management are properly separated
+   * only connected by the connect function
+
 
