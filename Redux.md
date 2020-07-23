@@ -158,11 +158,11 @@
 * Every piece of code common to any JavaScript application is wrapped in the createStore function. Any code particular to our application is outside of the function.
 ## Redux Library
 * install two packages: redux and react-redux
-* import createStore from redux library 
+* import **createStore** from redux library 
    * createStore returns an instance of the Redux store for us
    * the store could be passed down through the App
    * pass in imported reducer to create the store
-* import Provider from react-redux library
+* import **Provider** from react-redux library
    * Provider wraps the top level component, App, and is passed the Redux store
    * Provider allows access to the store from any component
 
@@ -184,7 +184,7 @@
       document.getElementById('root')
    );
    ``` 
-* to gain access to the store, we import connect from react-redux
+* to gain access to the store, we import **connect** from react-redux
    * we are able to take data from the store and map them to a component's props
    * connect modifies a component's export statement
 
@@ -228,7 +228,7 @@
    * increaseCount is being provided by the function mapDispatchToProps
    * this.props.items.length is a prop created from our Redux store
 * Every button click dispatches an action to the store, causing change to items
-* Redux DevTools:
+* **Redux DevTools**:
    * after downloading, we need to tell our application to communicate with this extension
    
        ```
@@ -253,5 +253,25 @@
        );
        ```
    * createStore is accessing our browser to find a method and executes it
-   * state change can be tracked in the Redux Dev Tools
- 
+   * state change can be tracked in the **Redux Dev Tools**
+## Mapping State to Props
+* **Provider** component provided by React-Redux gives our components the ability to be connected to the store
+* we need to specify which changes to the store's state should prompt a re-render
+   * we can do that by applying the connect function App and mapStateToProps
+   * so we need
+       (1) a function that listens to every change in the store
+       (2) filters out the changes relevant to a particular component
+       (3) to provide to that component
+   * in **mapStateToProps**, we specify exactly which slice we want to provide to our component
+   * connect(mapStateToProps)(App) specifies to connect this state to the App component
+   * this connect method returns a new component with the correct data
+
+      ```
+      const mapStateToProps = (state) => {
+         return { items: state.items };
+      }
+
+      export default connect(mapStateToProps)(App);
+      ```
+   * for connect, if missing a second argument, **dispatch** is used as the default. The second argument is typically reserved for mapDispatchToProps which allows us to customize how we send actions to our reducer.
+
