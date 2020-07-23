@@ -252,4 +252,6 @@
           document.getElementById('root')
        );
        ```
-   * createStore is accessing our browser to find a method and executes it 
+   * createStore is accessing our browser to find a method and executes it
+   * state change can be tracked in the Redux Dev Tools
+ 
