@@ -27,4 +27,9 @@
   );
   ```
 * Now, on every child of App has access the router methods
-* import Route from react-router-dom  
+* import Route from react-router-dom. Create a route for Home and Login.
+
+  ```
+  <Route exact path='/' component={Home}/>
+  <Route path='/login' component={Login}/>
+  ```  
