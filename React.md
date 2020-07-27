@@ -5,3 +5,4 @@
 * [React Styling](https://github.com/evantk91/Notes/wiki/React-Styling)
 * [Types of Components](https://github.com/evantk91/Notes/wiki/Types-of-Components)
 * [React Router](https://github.com/evantk91/Notes/wiki/React-Router)
+* [React Auth](https://github.com/evantk91/Notes/wiki/React-Auth)
