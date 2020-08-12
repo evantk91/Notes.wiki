@@ -7,3 +7,4 @@
 * [Career Resources](https://github.com/evantk91/Notes/wiki/Career-Resources)
 * [Developer Operations](https://github.com/evantk91/Notes/wiki/Developer-Operations)
 * [Redux](https://github.com/evantk91/Notes/wiki/Redux)
+* [Ruby on Rails](https://github.com/evantk91/Notes/wiki/Ruby-on-Rails)
