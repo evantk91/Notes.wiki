@@ -1,1 +1,1 @@
-* Authorization
+* [Authorization (Ruby on Rails)](https://github.com/evantk91/Notes/wiki/Authorization-(Ruby-on-Rails))
