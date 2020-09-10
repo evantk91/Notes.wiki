@@ -16,7 +16,14 @@
   * Linked Lists store a reference to the next element
 ## Implementing a Linked List
 * Linked list contains a value and the pointer to the next element
+
    ```
+   class LinkedList {
+      constructor(head = null) {
+         this.head = head
+      }
+   }
+   
    class listNode {
       constructor(data) {
          this.data = data
