@@ -31,4 +31,13 @@
       }
    }
    ```
+* Linked list can then be created as follows:
+
+   ```
+   let list = new LinkedList(node1)
+
+   let node1 = new ListNode(2)
+   let node2 = new ListNode(5)
+   node1.next = node2
+   ```
 
