@@ -14,4 +14,14 @@
 * Arrays vs. Linked Lists
   * Arrays store an index
   * Linked Lists store a reference to the next element
+## Implementing a Linked List
+* Linked list contains a value and the pointer to the next element
+   ```
+   class listNode {
+      constructor(data) {
+         this.data = data
+         this.next = null
+      }
+   }
+   ```
 
