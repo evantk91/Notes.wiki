@@ -29,3 +29,18 @@
   * Retirement Savings Matching/401k Plans
   * Perks such as free meals, vendor discounts, gym memberships, etc.
 ## Approaching Salary Negotiations
+* Utilize the Flatiron Outcomes Report
+* Other resources such as Glassdoor, Salary.com, etc.
+* Rehearse saying different ranges aloud - the more confident you can become articulating what feel like high numbers, the more confident you can be during actual negotiation
+* employers will make the initial offer deliberately lower
+* When approaching the negotiation conversation, focus on three main aspects:
+  * Enthusiasm
+  * Conversation not demand - have a specific/realistic number or range
+  * Flexibility - end your pitch expressing flexibility
+* if a salary increase is denied, inquiry when your next salary review will be
+  * you can as for a salary increase in lieu of insurance
+  * bonus after a period of time or extra vacation time
+* If you decline, send them a note and thank them for the opportunity and that you've appreciated their time
+  * check in with career coach to formulate an appropriate response
+* If you accept, make sure to receive an official confirmation from them of acceptance and notify other companies you recently interviewed with
+* After you've accepted, the employer may take the final steps of verification: checking your references, conducting a background check, credit check, verifying work status 
