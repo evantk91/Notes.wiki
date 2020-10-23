@@ -111,34 +111,45 @@
   * Inserting a node at the beginning:
     
     ```
-    let newNode = new Node(data);
+    LinkedList.prototype.insertAtBeginning = function(data) {
+       let newNode = new Node(data);
 
-    //pointer next is assigned to head node
-    newNode.next = this.head;
+       //pointer next is assigned to head node
+       newNode.next = this.head;
 
-    //the head pointer is now pointer to the new node
-    this.head = newNode;
-    return head
+       //the head pointer is now pointer to the new node
+       this.head = newNode;
+       return head;
+    }
     ```
   * Inserting a node at the end:
     
     ```
-    let newNode = new Node(data)
+    LinkedList.prototype.insertAtEnd = function(data) {
+       let newNode = new Node(data)
 
-    //when the list is empty, then the head itself will point to the new node
-    if(!this.head) {
-       this.head = newNode;
+       //when the list is empty, then the head itself will point to the new node
+       if(!this.head) {
+          this.head = newNode;
+          return this.head;
+       }
+
+       //traverse the list to find the tail
+       let tail = this.head
+       while(tail.next !== null) {
+          tail = tail.next;
+       }
+       //update the tail's pointer
+       tail.next = newNode;
+
        return this.head;
     }
+    ```
 
-    //traverse the list to find the tail
-    let tail = this.head
-    while(tail.next !== null) {
-       tail = tail.next;
-    }
-    //update the tail's pointer
-    tail.next = newNode;
+  * Inserting a node at a given random position:
 
-    return this.head;
+    ```
+    
+    
     ```
 
