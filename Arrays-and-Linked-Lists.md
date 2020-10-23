@@ -17,6 +17,7 @@
 ## Implementing a Linked List
 * Python:
   * all nodes are defined with respect to the head node:
+
     ```
     class Node:
        def __init__(self, value):
@@ -29,9 +30,46 @@
     head.next.next.next = Node(3)
     head.next.next.next.next = Node(5)
     ```
+  
+  * we can print out all values of the linked list as follows:
 
+    ```
+    print(head.value)
+    print(head.next.value)
+    print(head.next.next.value)
+    print(head.next.next.next.value)
+    print(head.next.next.next.next.value)
+    ```
 
+  * we can write a function that prints out all the values of the linked list:
 
+    ```
+    def print_linked_list(head):
+       current_node = head
+      
+       while current_node is not None:
+          print(current_node.value)
+          current_node = current_node.next
+
+    print_linked_list(head)
+    ```
+
+  * we can write a function that creates the linked list from a list of values:
+
+    ```
+    def create_linked_list(list):
+       head = None
+       for value in input_list:
+          if head is None:
+             head = Node(value)
+          else:
+              current_node = head
+              while current_node.next:
+                 current_node = current_node.next
+              current_node.next = Node(next)
+        return head
+    ```
+  
 * Linked list contains a value and the pointer to the next element
 
    ```
