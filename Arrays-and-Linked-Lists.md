@@ -120,9 +120,25 @@
     this.head = newNode;
     return head
     ```
+  * Inserting a node at the end:
+    
+    ```
+    let newNode = new Node(data)
 
-    let node1 = new ListNode(2)
-    let node2 = new ListNode(5)
-    node1.next = node2
+    //when the list is empty, then the head itself will point to the new node
+    if(!this.head) {
+       this.head = newNode;
+       return this.head;
+    }
+
+    //traverse the list to find the tail
+    let tail = this.head
+    while(tail.next !== null) {
+       tail = tail.next;
+    }
+    //update the tail's pointer
+    tail.next = newNode;
+
+    return this.head;
     ```
 
