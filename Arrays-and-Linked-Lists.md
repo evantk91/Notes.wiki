@@ -13,8 +13,25 @@
 * A **double linked list** contains pointer to next elements as well as previous elements
 * Arrays vs. Linked Lists
   * Arrays store an index
-  * Linked Lists store a reference to the next element
+  * Linked Lists store a **reference** to the next element
 ## Implementing a Linked List
+* Python:
+  * all nodes are defined with respect to the head node:
+    ```
+    class Node:
+       def __init__(self, value):
+          self.value = value
+          self.next = None
+
+    head = Node(2)
+    head.next = Node(1)
+    head.next.next = Node(4)
+    head.next.next.next = Node(3)
+    head.next.next.next.next = Node(5)
+    ```
+
+
+
 * Linked list contains a value and the pointer to the next element
 
    ```
