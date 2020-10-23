@@ -86,29 +86,43 @@
     ```
   
 * JavaScript:
-  * 
+  * To initialize a linked list:
 
-   ```
-   class LinkedList {
-      constructor(head = null) {
-         this.head = head
+    ```
+    class LinkedList {
+      constructor() {
+        this.head = null;
       }
-   }
+    }
    
-   class listNode {
-      constructor(data) {
-         this.data = data
-         this.next = null
+    class listNode {
+      constructor(data, next = null) {
+        this.data = data
+        this.next = next
       }
-   }
-   ```
-* Linked list can then be created as follows:
+    }
+    ```
 
-   ```
-   let list = new LinkedList(node1)
+  * Linked list can then be created as follows:
 
-   let node1 = new ListNode(2)
-   let node2 = new ListNode(5)
-   node1.next = node2
-   ```
+    ```
+    let list = new LinkedList()
+    ```
+  * Inserting a node at the beginning:
+    
+    ```
+    let newNode = new Node(data);
+
+    //pointer next is assigned to head node
+    newNode.next = this.head;
+
+    //the head pointer is now pointer to the new node
+    this.head = newNode;
+    return head
+    ```
+
+    let node1 = new ListNode(2)
+    let node2 = new ListNode(5)
+    node1.next = node2
+    ```
 
