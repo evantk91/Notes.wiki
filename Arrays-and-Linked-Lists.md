@@ -149,7 +149,83 @@
   * Inserting a node at a given random position:
 
     ```
-    
-    
+    //gets node at the desired position
+    LinkedList.prototype.getAt = function(index) {
+       let counter = 0;
+       let node = this.head;
+       while (node) {
+          if(counter === index) {
+             return node;
+          }
+          counter++;
+          node = node.next;   
+       }
+       return null;
+    }
+
+    // inserts a node at the given index
+    LinkedList.prototype.insertAt = function(data, index) {
+        //if the list is empty
+        if(!this.head) {
+           this.head = new Node(data);
+           return;
+        }
+
+        //if new node needs to be inserted before the head
+        if(index === 0) {
+           this.head = new Node(data, this.head);
+           return;
+        }
+
+        //use getAt() to find the previous node
+        const previous = this.getAt(index - 1);
+        let newNode = new Node(data);
+        newNode.next = previous.next;
+        previous.next = newNode;
+
+        return this.head;
+    }
+    ```
+  * Delete node at the beginning:
+
+    ```
+    LinkedList.prototype.deleteFirstNode = function() {
+       if(!this.head) {
+          return;
+       }
+       this.head = this.head.next;
+       return this.head;
+    }
+    ```
+  * Delete the last node:
+  
+    ```
+    LinkedList.prototype.deleteLastNode = function() {
+       if(!this.head) {
+          return null;
+       }
+
+       ///if only one node in the list
+       if(!this.head.next) {
+          this.head = null;
+          return;
+       }
+
+       let previous = this.head;
+       let tail = this.head.next;
+
+       while(tail.next !== null) {
+          previous = tail;
+          tail = tail.next;
+       }
+
+       previous.next = null;
+       return this.head;
+    }
     ```
 
+  * Delete node from a given random position:
+
+    ```
+    
+    ```
