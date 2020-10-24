@@ -257,3 +257,25 @@
        this.head = null;
     }
     ```
+## Types of Linked Lists
+  * Singly Linked Lists
+    * we can create a LinkedList class as a wrapper for the nodes themselves
+    * common methods that operate on the list can be provided
+
+    ```
+    class LinkedList:
+       def __init__(self):
+          self.head = None
+
+       def append(self, value):
+          if self.head is None:
+             self.head = Node(value)
+             return
+
+          node = self.head
+          while node.next:
+             node = node.next
+
+          node.next = Node(value)
+          return
+    ```
