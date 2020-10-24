@@ -119,7 +119,7 @@
 
        //the head pointer is now pointer to the new node
        this.head = newNode;
-       return head;
+       return this.head;
     }
     ```
   * Inserting a node at the end:
