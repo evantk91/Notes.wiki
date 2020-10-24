@@ -261,6 +261,8 @@
   * Singly Linked Lists
     * we can create a LinkedList class as a wrapper for the nodes themselves
     * common methods that operate on the list can be provided
+      * the append method adds a value to the end of the list
+      * we need to iterate through the list to the tail node   
 
     ```
     class LinkedList:
@@ -278,4 +280,13 @@
 
           node.next = Node(value)
           return
+       
+       def to_list(self):
+          out_list = []
+          node = self.head
+          while node:
+              out_list.append(node.value)
+              node = node.next
+          
+          return out_list
     ```
