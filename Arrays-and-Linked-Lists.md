@@ -227,5 +227,33 @@
   * Delete node from a given random position:
 
     ```
-    
+    LinkedList.prototype.deleteAt = function(index) {
+       //when list is empty
+       if(!this.head) {
+          this.head = new Node(data);
+          return;
+       }
+
+       //node needs to be deleted from the front of list 
+       if(index === 0) {
+          this.head = this.head.next;
+          return;
+       }
+
+       //use getAt() to find the previous node
+       const previous = this.getAt(index - 1)
+
+       if(!previous || !previous.next) {
+          return;
+       }
+       previous.next = previous.next.next;
+       return this.head;
+    }
+    ```
+  * to delete the entire linked list,
+
+    ```
+    LinkedList.prototype.deleteList = function() {
+       this.head = null;
+    }
     ```
