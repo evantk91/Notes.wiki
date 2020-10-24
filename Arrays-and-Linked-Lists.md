@@ -262,7 +262,14 @@
     * we can create a LinkedList class as a wrapper for the nodes themselves
     * common methods that operate on the list can be provided
       * the append method adds a value to the end of the list
-      * we need to iterate through the list to the tail node   
+      * we need to iterate through the list to the tail node
+
+    ```
+    class Node:
+        def __init__(self, value):
+           self.value = value
+           self.next = None
+    ```   
 
     ```
     class LinkedList:
@@ -294,9 +301,18 @@
     * connections backwards and forewards
     
     ```
-    class DoublyLinkedList:
+    class DoublyNode:
         def __init__(self, value):
             self.value = value
             self.next = None
             self.previous = None
+    ```
+
+    ```
+    class DoublyLinkedList:
+       def __init__(self):
+          self.head = None
+          self.tail = None
+
+       def append(self, value):
     ```
