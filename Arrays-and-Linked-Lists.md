@@ -325,3 +325,6 @@
           self.tail = self.tail.next
           return
     ```
+  * Circular Linked List
+     * chain of nodes links back on itself somewhere
+     * usually want to be detected and avoided
