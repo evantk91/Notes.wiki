@@ -48,3 +48,21 @@ Stack.prototype.pop = function() {
    return popped;
 }
 ```
+## Implement a stack using a linked list
+* We can implement a stack as a linked list as follows
+
+```
+class Stack {
+   constructor() {
+      this.head = null;
+      this.num_elements = 0;
+   }
+}
+
+class Node {
+   constructor(value, next = null) {
+      this.value = value
+      this.next = next
+   }
+}
+```
