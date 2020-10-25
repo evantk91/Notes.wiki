@@ -332,5 +332,24 @@
   * we can define two pointers called "runners"
   * the runners move at different rates
   * if a loop exists in the list, the fast runner will eventually catch the slow runner
+
    ```
+   LinkedList.prototype.iscircular = function() {
+      if(!this.head) {
+         return false;
+      }
+
+      let slow = this.head;
+      let fast = this.head;
+
+      while (fast && fast.next) {
+         slow = slow.next;
+         fast = fast.next.next;
+         if(slow === fast) {
+            return true;
+         }
+      }
+
+      return false;
+   }
    ```
