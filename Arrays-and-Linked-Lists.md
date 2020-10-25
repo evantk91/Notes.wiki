@@ -328,3 +328,9 @@
   * Circular Linked List
      * chain of nodes links back on itself somewhere
      * usually want to be detected and avoided
+## Loop Detection
+  * we can define two pointers called "runners"
+  * the runners move at different rates
+  * if a loop exists in the list, the fast runner will eventually catch the slow runner
+   ```
+   ```
