@@ -27,4 +27,24 @@ Stack.prototype.push = function(value) {
    this.next_index += 1;
    this.num_elements += 1;
 }
+
+Stack.prototype.size = function() {
+   return this.num_elements;
+}
+
+Stack.prototype.isEmpty = function() {
+   return this.num_elements === 0;
+}
+
+Stack.prototype.pop = function() {
+   if(this.isEmpty()) {
+      this.next_index = 0;
+      return null;
+   }
+   this.next_index -= 1;
+   this.num_elements -= 1;
+   let popped = this.arr[this.next_index];
+   this.arr[this.next_index] = 0;
+   return popped;
+}
 ```
