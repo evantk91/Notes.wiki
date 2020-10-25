@@ -1,0 +1,14 @@
+## Introduction
+* Stacks are list based data structures
+* useful when you care about the most recent elements
+* order which elements are saved matters
+* stacks are abstract and are implemented with other data types
+* **Last In, First Out** - the last element you **push** onto a stack is the first element you **pop** from a stack
+## Implementing a stack using an array
+* Stack can only be accessed from the top (Last In, First Out)
+* Lets implement a Stack with the following behaviors:
+   * push - adds an item to the top of the stack
+   * pop - removes an item from the top of the stack
+   * size - returns the size of the stack
+   * top - returns the value of the item at the top
+   * is_empty - returns true if stack is empty
