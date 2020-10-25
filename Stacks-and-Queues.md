@@ -12,3 +12,19 @@
    * size - returns the size of the stack
    * top - returns the value of the item at the top
    * is_empty - returns true if stack is empty
+
+```
+class Stack {
+   constructor(initial_size = 10) {
+      this.arr = new Array(initial_size).fill(0);
+      this.next_index = 0;
+      this.num_elements = 0;
+   }
+}
+
+Stack.prototype.push = function(value) {
+   this.arr[this.next_index] = value;
+   this.next_index += 1;
+   this.num_elements += 1;
+}
+```
