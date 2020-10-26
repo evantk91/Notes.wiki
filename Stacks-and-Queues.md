@@ -135,3 +135,84 @@ def equationChecker(equation) {
 * Types of Queues:
   * **Deque** - double-ended queue, you can enqueue and dequeue from both ends
   * **Priority queue** - assign each element a priority, remove element with highest priority 
+## Implementing a Queue with an Array
+* considerations:
+   * when we dequeue, the index of the head changes
+   * we need to consider space since we are dealing with an array
+   * slots where elements were dequeued can be used by new enqueued elements
+
+   ```
+   class Queue {
+      constructor(initialSize = 10) {
+         this.arr = new Array(initialSize).fill(0);
+         this.nextIndex = 0;
+         this.frontIndex = -1;
+         this.queueSize = 0;
+      }
+   }
+
+   Queue.prototype.enqueue = function(value) {
+      if(this.queueSize === this.arr.length) {
+         this.handleQueueCapacity();
+      }
+
+      this.arr[this.nextIndex] = value;
+      this.queueSize += 1;
+      this.nextIndex = (this.nextIndex + 1) % this.arr.length;
+      if(this.frontIndex === -1) {
+         this.frontIndex = 0;
+      }
+   }
+
+   Queue.prototype.size = function() {
+      return this.queueSize;
+   }
+
+   Queue.prototype.isEmpty = function() {
+      return this.queueSize === 0;
+   }
+
+   Queue.prototype.front = function() {
+      if(this.isEmpty()) {
+         return null;
+      }
+      return this.arr[this.frontIndex];
+   }
+
+   Queue.prototype.dequeue = function() {
+      if(this.isEmpty()) {
+         this.frontIndex = -1;
+         this.nextIndex = 0;
+         return null; 
+      }
+
+      let value = this.arr[this.frontIndex];
+      this.frontIndex = (this.frontIndex + 1) % this.arr.length;
+      this.queueSize -= 1;
+      return value;
+   }
+
+   Queue.prototype.handleQueueCapacity = function() {
+      let oldArr = this.arr;
+      this.arr = new Array(oldArr.length * 2).fill(0);
+
+      let idx = 0;
+
+      // copy all elements from front of queue until end
+      for(let i = this.frontIndex; i < oldArr.length; i++) {
+         this.arr[idx] = oldArr[i];
+         idx += 1;
+      } 
+
+      // copy all elements when front index is ahead of next index
+      for(let j = 0; j < this.frontIndex; j++) {
+         this.arr[idx] = oldArr[j];
+         idx += 1;
+      }
+
+      // reset pointers
+      this.frontIndex = 0;
+      this.nextIndex = idx;
+   }
+   ```
+
