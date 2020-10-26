@@ -66,3 +66,35 @@ class Node {
    }
 }
 ```
+* the push method is implemented by adding the new node as the head of the list (the top of stack)
+* adding the new node as a tail by contrast would require iterating through the list every time
+
+```
+Stack.prototype.push = function(value) {
+   let newNode = new Node(value)
+
+   if(!this.head) {
+      this.head = newNode;
+   } else {
+      newNode.next = this.head;
+      this.head = newNode;
+   }
+
+   this.num_elements += 1
+}
+```
+* the pop method is implemented as follows:
+
+```
+Stack.prototype.pop = function() {
+   if(this.isEmpty()) {
+      return null;
+   }
+   let value = this.head.value;
+   this.head = this.head.next;
+   this.num_elements -= 1;
+   return value;
+}
+```
+* the time complexity of the pop and push methods is O(1)
+* using the linked list, avoids the space allocation issues arising from an array
