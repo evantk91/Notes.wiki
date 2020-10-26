@@ -29,3 +29,16 @@
       return n * factorial(n - 1);
    }      
    ```
+## Reverse String Function
+   ```
+   function reverseStr(input) {
+      if(input.length === 0) {
+         return "";
+      } else {
+         let firstChar = input[0];
+         let subStr = input.slice(1);
+         
+         return reverseStr(subStr) + firstChar;
+      } 
+   }
+   ```
