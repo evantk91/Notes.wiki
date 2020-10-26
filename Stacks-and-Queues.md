@@ -216,4 +216,56 @@ def equationChecker(equation) {
       this.nextIndex = idx;
    }
    ```
+## Implementing a Queue using a Linked List
+* implementing data structures in multiple ways helps develop the habit of comparing pros and cons of different implementations
+* implementing a queue using a linked list addresses the time complexity issue of using an array
+
+   ```
+   class Queue {
+      constructor() {
+         this.head = null;
+         this.tail = null;
+         this.numElements = 0;
+      }
+   }
+
+   Class Node {
+      constructor(value) {
+         this.value = value;
+         this.next = null; 
+      }
+   }
+
+   Queue.prototype.enqueue = function(value) {
+      let newNode = new Node(value);
+
+      if(!this.head) {
+         this.head = newNode;
+         this.tail = this.head;
+      } else {
+         this.tail.next = newNode;
+         this.tail = this.tail.next;   
+      }
+
+      this.numElements += 1;
+   }
+
+   Queue.prototype.size = function() {
+      return this.numElements;
+   }
+
+   Queue.prototype.isEmpty = function() {
+      return this.numElements === 0;
+   }
+
+   Queue.prototype.dequeue = function() {
+      if(!this.head) {
+         return null;
+      }
+      let value = this.head.value;
+      this.head = this.head.next;
+      this.numElements -= 1;
+      return value;
+   }
+   ```
 
