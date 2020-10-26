@@ -122,3 +122,15 @@ def equationChecker(equation) {
    }
 }
 ```
+## Queues
+* Similar to a stack
+* First In, First Out structure - oldest element comes out first
+* Queue terminology:
+  * **Head** - First element in the queue
+  * **Tail** - Last element in the queue
+  * **enqueue** - adding an element to the tail
+  * **dequeue** - removing an element from the head
+  * **peek** - look at the head element without removing
+* Types of Queues:
+  * **Deque** - double-ended queue, you can enqueue and dequeue from both ends
+  * **Priority queue** - assign each element a priority, remove element with highest priority 
