@@ -1,4 +1,4 @@
-## Introduction
+# Stacks
 * Stacks are list based data structures
 * useful when you care about the most recent elements
 * order which elements are saved matters
@@ -122,9 +122,10 @@ def equationChecker(equation) {
    }
 }
 ```
-## Queues
+# Queues
 * Similar to a stack
-* First In, First Out structure - oldest element comes out first
+* key characteristic - we can only add data from the back and take data from the front
+* **First In, First Out** structure - oldest element comes out first
 * Queue terminology:
   * **Head** - First element in the queue
   * **Tail** - Last element in the queue
