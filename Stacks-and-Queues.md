@@ -268,4 +268,62 @@ def equationChecker(equation) {
       return value;
    }
    ```
+* enqueue and dequeue occur at constant time, O(1)
+
+## Building Queues from Stacks
+* Here is an interesting problem: how do we build queues from stacks?
+* Lets say we define our stack class as follows:
+  
+   ```
+   class Stack {
+      constructor() {
+          this.items = [];
+      }
+   }
+
+   Stack.prototype.size = function() {
+      return this.items.length;
+   }
+
+   Stack.prototype.push = function() {
+      this.items.append(item);
+   }
+
+   Stack.prototype.pop = function() {
+      if(!this.size()) {
+         return null;
+      } else {
+         return this.items.pop();
+      }
+   }
+   ```
+
+* the Queue class can be defined by the Stack class as follows:
+
+   ```
+   class Queue {
+      constructor() {
+         //we make a separate stack for input and output of the queue
+         this.in = Stack();
+         this.out = Stack();
+      }
+   }
+
+   Queue.prototype.size = function() {
+      return this.in.size() + this.out.size();
+   }
+
+   Queue.prototype.enqueue = function(item) {
+      this.in.push(item);
+   }
+
+   Queue.prototype.dequeue = function() {
+      if(!this.out.items) {
+         while(this.in.items) {
+            this.out.push(this.in.pop())
+         }
+      }
+      return this.out.pop()
+   }
+   ```
 
