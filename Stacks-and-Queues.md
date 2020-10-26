@@ -98,3 +98,27 @@ Stack.prototype.pop = function() {
 ```
 * the time complexity of the pop and push methods is O(1)
 * using the linked list, avoids the space allocation issues arising from an array
+## Application of Stack: Equation Checker
+* We can apply stacks to make a function that checks if parentheses in a math equation is balanced
+```
+def equationChecker(equation) {
+   let stack = new Stack();
+
+   for(var i = 0; i < equation.length; i++) {
+      let char = equation[i]
+      if (char === '(') {
+         stack.push(char);
+      } else if (char === ')') {
+         if(!stack.pop()) {
+            return false;
+         }
+      }
+   }
+
+   if(stack.size === 0) {
+      return false;
+   } else {
+      return true;
+   }
+}
+```
