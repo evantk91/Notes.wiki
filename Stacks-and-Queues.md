@@ -141,6 +141,7 @@ def equationChecker(equation) {
    * we need to consider space since we are dealing with an array
    * slots where elements were dequeued can be used by new enqueued elements
 
+
    ```
    class Queue {
       constructor(initialSize = 10) {
