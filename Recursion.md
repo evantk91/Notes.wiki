@@ -19,16 +19,15 @@
    * there may be limits on call stack
    * there may be situations where recursion may be less readable or more time intensive
 ## Factorial Function
-* the factorial function can be written recursively
 
-   ```
-   def factorial(n) {
-      if(n === 0) {
-         return 1;
-      }
-      return n * factorial(n - 1);
-   }      
-   ```
+ ```
+ def factorial(n) {
+   if(n === 0) {
+      return 1;
+   }
+   return n * factorial(n - 1);
+ }      
+ ```
 ## Reverse String Function
    ```
    function reverseStr(input) {
