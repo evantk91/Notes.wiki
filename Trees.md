@@ -195,3 +195,61 @@
       }
    }
    ```
+* We can rewrite the algorithm to use state as follows:
+
+   ```
+   function preOrderDFS(tree) {
+      let visitOrder = [];
+      let stack = new Stack();
+      let node = tree.getRoot();
+
+      visitOrder.push(node.getValue());
+      let state = new State(node);
+      stack.push(state);
+
+      let count = 0;
+      while(node) {
+         count += 1;
+         if(node.hasLeftChild() && !state.getVisitedLeft()) {
+            state.setVisitedLeft();
+            node = node.getLeftChild();
+            state = new State(node);
+            stack.push(state);
+         } else if(node.hasRightChild() && !state.getVisitedRight()) {
+            state.setVisitedRight();
+            node = node.getRightChild();
+            state = new State(node);
+            stack.push(state);
+         } else {
+            stack.pop();
+            if(!stack.isEmpty()) {
+               state = stack.pop();
+               node = state.getNode();
+            } else {
+               node = null;
+            }
+         }
+      }
+
+      return visitOrder;
+   }
+   ```
+* we can use recursion to perform pre-order traversal
+
+   ```
+   function preOrder(tree) {
+      let visitOrder = [];
+      let root = tree.getRoot();
+
+      function traverse(node) {
+         if(node) {
+            visitOrder.push(node.getValue());
+            traverse(node.getLeftChild());
+            traverse(node.getRightChild());
+         }
+      }
+
+      traverse(root);
+      return visitOrder;
+   }
+   ```
