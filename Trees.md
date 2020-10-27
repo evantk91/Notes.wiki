@@ -253,3 +253,35 @@
       return visitOrder;
    }
    ```
+* similarly, we can perform in-order and post-order traversals recursively
+
+   ```
+   function inOrder(tree) {
+      let visitOrder = [];
+      let root = tree.getRoot();
+
+      function traverse(node) {
+         if(node) {
+            traverse(node.getLeftChild());
+            visitOrder.push(node.getValue());
+            traverse(node.getRightChild());
+         }
+      }
+
+      traverse(root);
+      return visitOrder;
+   }
+
+   function postOrder(tree) {
+      let visitOrder = [];
+      let root = tree.getRoot();
+
+      function traverse(node) {
+         if(node) {
+            traverse(node.getLeftChild());
+            traverse(node.getRightChild());
+            visitOrder.push(node.getValue());
+         }
+      }
+   }
+   ```
