@@ -101,5 +101,70 @@
    }
    ```
 
-   
- 
+## Implementing Depth First Search
+* We will use a stack to store nodes that are visited
+
+   ```
+   class Stack {
+      constructor() {
+         this.list = [];
+      }
+
+      push = function(value) {
+         this.list.push(value);
+      }
+
+      pop = function() {
+         return this.list.pop();
+      }
+
+      top = function() {
+         if(this.list.length > 0) {
+            return this.list[-1];
+         } else {
+            return null;
+         }
+      }
+
+      isEmpty = function() {
+         return this.list.length === 0;
+      }
+   }
+   ```
+
+* We can implement a pre-order Depth First Search as follows:
+
+   ```
+   function preOrderDFS(tree) {
+      let visitOrder = [];
+      let stack = new Stack();
+      let node = tree.getRoot();
+
+      stack.push(node);
+      node = stack.top();
+      visitOrder.push(node.getValue());
+
+      let count = 0;
+      while(node) {
+         count += 1;
+         if(node.hasLeftChild()) {
+            node = node.hasLeftChild();
+            stack.push(node);
+            node = stack.top();
+            visitOrder.push(node.getValue());
+         } else if(node.hasRightChild()) {
+            node = node.hasRightChild();
+            stack.push(node);
+            node = stack.top();
+            visitOrder.push(node.getValue());  
+         } else {
+            stack.pop();
+            if(!stack.isEmpty()) {
+               node = stack.top();
+            } else {
+               node = null;
+            }
+         }
+      }
+   }
+   ``` 
