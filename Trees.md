@@ -17,4 +17,36 @@
 * two broad approaches: 
    * **Depth-First Search (DFS)** - if there are children to explore, exploring them is the priority
    * **Breadth-First Search (BFS)** - priority is visiting every node on the same level
+* Depth-First Search:
+   * **pre-order traversals** - check off a node as soon as it is seen before traversing further
+      * starting at root, go to each child to the left
+      * once we reach the left, go to back to the parent then down to the child on the right
+      * return to the root and repeat for the child on the right
+   * **in-order traversal** - check off node only when we have visited  its left child
+      * nodes are accounted for from left to right
+   * **post-order traversal** - check off node only when all of its descendents are checked
+## Binary Trees
+* Tree where every parent node has at most two child nodes
+* Search and Delete
+   * **Search** - every element is gone through if the value im looking for doesn't exist - O(N)
+   * **Delete** - starts with a search to find the node to delete
+      * if the node is a leaf, simply delete it
+      * if the node is an internal node, child needs to be promoted up to replace the node
+      * runtime of a delete is linear, O(N)
+* Insert
+   * keep moving down the tree until an open spot is found
+   * at each level, we are inserting double the amount of nodes from the previous level
+   * the number of levels is log(N)
+## Binary Search Trees (BST)
+* we can add rules about the ordering of elements to our trees to accomplish certain tasks fast
+* BST are sorted 
+   * every value on the left is smaller than the parent node
+   * every value on the right is larger than the parent node
+* operations such as search, insert and delete become much faster
+* runtime of a BST is the **height of the tree **, log(N)
+* complications:
+   * unbalanced search tree - worst case for a binary tree, linear time
+## Implementing a binary tree
+
+   
  
