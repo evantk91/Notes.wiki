@@ -167,4 +167,31 @@
          }
       }
    }
-   ``` 
+   ```
+*  The current algorithm is stuck in an infinite loop since the node is not marked as visited. We need to make a class to hold the state of the node, so that we can keep track of if the node is visited.
+
+   ```
+   class State {
+      constructor() {
+         this.node = node;
+         this.visitedLeft = False;
+         this.visitedRight = False;
+      }
+
+      getNode = function() {
+          return this.visitedLeft;
+      }
+
+      getVisitedRight = function() {
+          return this.visitedRight;
+      }
+
+      setVisitedRight = function() {
+          this.visitedLeft === true;
+      }
+
+      setVisitedLeft = function() {
+          this.visitedRight === true;
+      }
+   }
+   ```
