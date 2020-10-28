@@ -285,3 +285,7 @@
       }
    }
    ```
+## Implementing Breadth First Search
+* visiting the tree one level at a time
+* useful in traversing graph data structures
+* BFS uses queues for saving nodes vs. DFS using stacks for saving nodes
