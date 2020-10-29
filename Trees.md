@@ -365,3 +365,76 @@
    * if there are duplicates:
       * we can override duplicates
       * keep counter or keep list of duplicates
+* we can make a comparison function to compare nodes
+
+   ```
+   function compare(node, newNode) {
+      if(newNode.getValue() === node.getValue()) {
+         return 0;   
+      } else if(newNode.getValue() < node.getValue()) {
+         return -1;
+      } else {
+         return 1;
+      }
+   }
+   ```
+* we can use this comparison function to set up the binary search tree as follows:
+
+   ```
+   class Tree {
+      constructor(value) {
+         this.root = new Node(value);
+      }
+
+      getRoot = function() {
+         return this.root;
+      }
+   
+      setRoot = function(value) {
+         this.root = new Node(value);
+      }
+
+      compare = function(node, newNode) {
+         if(newNode.getValue() === node.getValue()) {
+            return 0;
+         } else if() {
+            return -1;
+         } else {
+            return 1;
+         }
+      }
+
+      insertBSTree = function(value) {
+         let node = new Node(value);
+
+         if(this.getRoot() === null) {
+            this.setRoot(value);
+            return;
+         }
+
+         this.recursiveInsert(this.getRoot(), node);
+      }
+
+      recursiveInsert = function(node, newNode) {
+         let comparison = this.compare(node, newNode);
+         
+         if(comparison === 0) {
+            node.setValue(newNode.getValue());
+         } else if(comparison === -1) {
+            if(node.hasLeftChild()) {
+               this.recursiveInsert(node.getLeftChild(), newNode);
+            } else {
+               node.setLeftChild(newNode);
+            }
+         } else {
+            if(node.hasRightChild()) {
+               this.recursiveInsert(node.getRightChild(), newNode);
+            } else {
+               node.setRightChild(newNode);
+            }
+         }
+      }
+ 
+      ...
+   }
+   ```
