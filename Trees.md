@@ -355,3 +355,6 @@
       return visitOrder;
    }
    ```
+## Implementing the Binary Search Tree
+* nodes have an order - child nodes are less to the right and more to the right
+* inserting a node or searching for a node is time complexity log(N)
