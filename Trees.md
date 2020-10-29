@@ -322,3 +322,31 @@
       }
    }
    ```
+* The Breath First Search can then be implemented as follows:
+
+   ```
+   def BFS(tree) {
+      //initialize visit order and queue
+      let visitOrder = [];
+      let queue = new Deque();
+      //start at the root of the tree
+      let node = tree.getRoot();
+      //add note to queue
+      queue.addRear(node);
+      //while queue is not empty
+      while(queue.size()) {
+         //remove node from front of queue and add to visit order
+         node = queue.removeFront();
+         visitOrder.push(node.value);
+         //add left child to queue
+         if(node.hasLeftChild()) {
+            queue.addRear(node.getLeftChild())
+         }
+         //add right child to queue
+         if(node.hasRightChild()) {
+            queue.addRear(node.getRightChild())
+         }
+      }
+      return visitOrder;
+   }
+   ```
