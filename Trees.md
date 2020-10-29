@@ -289,3 +289,36 @@
 * visiting the tree one level at a time
 * useful in traversing graph data structures
 * BFS uses queues for saving nodes vs. DFS using stacks for saving nodes
+* we need to set up a Deque class as follows:
+
+   ```
+   class Deque {
+      constructor() {
+         this.items = [];
+      }
+
+      isEmpty() {
+         return !Boolean(this.items.length);
+      }
+
+      addFront(item) {
+         this.items.unshift(item);
+      } 
+
+      addRear(item) {
+         this.items.push(item);
+      }
+
+      removeFront() {
+         return this.items.shift();
+      }
+
+      removeRear() {
+         return this.items.pop();
+      }
+
+      size() {
+         return this.items.length;
+      }
+   }
+   ```
