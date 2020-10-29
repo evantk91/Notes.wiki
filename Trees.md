@@ -357,4 +357,11 @@
    ```
 ## Implementing the Binary Search Tree
 * nodes have an order - child nodes are less to the right and more to the right
-* inserting a node or searching for a node is time complexity log(N)
+* inserting a node or searching for a node is time complexity **log(N)**
+* algorithm:
+   * first node in queue is set to the node
+   * compare node to root - insert based on comparison
+   * compare next node to root and child to find insertion point
+   * if there are duplicates:
+      * we can override duplicates
+      * keep counter or keep list of duplicates
