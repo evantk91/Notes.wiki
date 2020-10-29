@@ -3,3 +3,4 @@
 * [Binary Search](https://github.com/evantk91/Notes/wiki/Binary-Search)
 * [Arrays and Linked Lists](https://github.com/evantk91/Notes/wiki/Arrays-and-Linked-Lists)
 * [Recursion](https://github.com/evantk91/Notes/wiki/Recursion)
+* [Trees](https://github.com/evantk91/Notes/wiki/Trees)
