@@ -33,6 +33,12 @@
    1. create a hash table to show understanding hashing
    2. upsides and downsides of designing a has function
    3. integration into algorithms
-
+## Implementing a hash map
+* A commonly used hash function got strings treats a string a number of prime base, p (where p is usually 31 or 37). We can get a corresponding integer value for each string key to use as an index of an array.
+* The outputs to the hash function is very large. We use a compression function to reduce the indices based on the number of buckets using the modulo operator.
+* Collision Handling:
+   * compression causes collisions to occur
+   * **Separate Chaining** - same bucket is used to store multiple objects in a linked list of key-value pairs
+   * **Open Addressing** - finding an alternate bucket index using another function to give a new code
 
 
