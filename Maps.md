@@ -1,0 +1,38 @@
+## Introduction
+* look up something by its name, then go to its location
+* key - value data structure
+* set
+   * comparable to a list
+   * collection of elements without an order
+   * does not allow for repeated elements (unique)
+   * **maps** are set based, keys of a map are a **set**
+## Hashing
+* using a hash function allows for look ups in **constant time**
+   * stacks and queues allows for oldest and newest elements immediately
+   * list or set look up in linear time
+   * this makes algorithms instantly faster
+* purpose of a hash function is transform some value into one that is stored and retrieved easily (index of an array)
+* we input our information into a hash function that spits out a location to store the information
+## Collisions
+* there are times when the hash function will output the same value for two different inputs
+* two main ways to fix:
+   * change the value in hash function or change hash function
+      * limitations: using a bigger number in has function requires larger space, updates reactively requires increased complexity
+         
+   * change structure of array to store lists of hashed values (buckets)
+      * limitations: storing data in buckets requires iterating through a list
+* Designing a hash function requires tradeoffs and is adapted for each data set
+* An additional hash function could be used to spread out data in a larger bucket 
+* you can be expected to discuss the upsides and downsides
+## Hash Maps
+* maps have keys and values
+* keys can be used as inputs to a hashing function
+* the key value pair can be stored in the bucket of the hash value produced
+* hash functions can be designed to allow collisions
+* it is important to be ready to discuss
+   1. create a hash table to show understanding hashing
+   2. upsides and downsides of designing a has function
+   3. integration into algorithms
+
+
+
