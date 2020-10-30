@@ -438,3 +438,33 @@
       ...
    }
    ```
+* we can implement a search function of the binary search tree as follows:
+
+   ```
+   class Tree {
+      ...
+      searchBST = function(value) {
+          let node = this.getRoot();
+          let searchNode = new Node(value);
+
+          while(true) {
+             let comparison = this.compare(node, searchNode);
+             if(comparison === 0) {
+                return true;
+             } else if(comparison === -1) {
+                if(node.hasLeftChild()) {
+                   node = node.getLeftChild();
+                } else {
+                   return false;
+                }
+             } else {
+                if(node.hasRightChild()) {
+                   node = node.hasRightChild();
+                } else {
+                   return false;
+                }
+             }
+          }
+      }
+   }
+   ```
