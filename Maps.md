@@ -185,7 +185,7 @@
 ## Caching
 * process of storing data into temporary data storage to avoid recomputation
 * serves as a fast "look-up" storage
-* Lets look at the following problem: a child is running up a staircase and can hop either 1, 2 or 3 steps. Given a total of n steps, write a function to count the nimber of possible ways the child can run up the stairs.
+* Lets look at the following problem: a child is running up a staircase and can hop either 1, 2 or 3 steps. Given a total of n steps, write a function to count the number of possible ways the child can run up the stairs.
 
    ```
    staircase = function(n) {
@@ -199,4 +199,37 @@
       return staircase(n - 1) + staircase(n - 2) + staircase(n - 3);
    }
    ```
+* instead of calculating particular values again and again
+* we can calculate it once and store the result
 
+   ```
+   function staircase(n) {
+      let numDict = {};
+      return staircaseRecursive(n, numDict);
+   }
+
+   function staircaseRecursive(n, numDict) {
+      let output;
+      if(n === 1) {
+         output = 1;
+      } else if(n === 2) {
+         output = 2;
+      } else if(n === 3) {
+         output = 4;
+      } else {
+         let firstOutput;
+         let secondOutput;
+         let thirdOutput;
+
+         //look up value in dictionary or set value in dictionary
+         numDict[n - 1] ? firstOutput = numDict[n - 1] : firstOutput = staircaseRecursive(n - 1, numDict); 
+         numDict[n - 2] ? firstOutput = numDict[n - 2] : firstOutput = staircaseRecursive(n - 2, numDict); 
+         numDict[n - 3] ? firstOutput = numDict[n - 3] : firstOutput = staircaseRecursive(n - 3, numDict); 
+         
+         output = firstOutput + secondOutput + thirdOutput;
+      }
+
+      numDict[n] = output;
+      return output;
+   }
+   ```
