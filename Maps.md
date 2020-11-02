@@ -44,11 +44,11 @@
 
 
    ```
-   class LinkedListNode {
-      constructor(key, value) {
-         this.key = key;
-         this.value = value;
-         this.next = null;
+   class Hash {
+      constructor(initialSize = 10) {
+         this.bucketArray = new Array(initialSize).fill(null);
+         this.p = 31;
+         this.numEntries = 0;
       }
 
       ...
@@ -64,14 +64,64 @@
             hashCode += char.charCodeAt(0) * currentCoefficient;
             currentCoefficient *= this.p
          }
+
+         return hashCode;
       }
    }
    ```
 
-* The outputs to the hash function is very large. We use a compression function to reduce the indices based on the number of buckets using the modulo operator.
+* The hash function above will return unique values for unique objects
+   * the output from the hash function are huge
+   * we need a compression function to reduce the indices
+   * the modulo operator can be used to reduce the number to a number less than the number of buckets 
+
+   ```
+   class Hash {
+      constructor(initialSize = 10) {
+         this.bucketArray = new Array(initialSize).fill(null);
+         this.p = 31;
+         this.numEntries = 0;
+      }
+
+      ...
+
+      getBucketIndex(key) {
+         let bucketIndex = this.getHashCode(key);
+         return bucketIndex;
+      }
+
+      getHashCode(key) {
+         let key = key.toString();
+         let numBuckets = this.bucketArray.length;
+
+         let currentCoefficient = 1;
+         let hashCode = 0;
+
+         for(let i = 0; i < key.length; i++) {
+            let char = key[i];
+            hashCode += char.charCodeAt(0) * currentCoefficient;
+            //compress hash code
+            hashCode = hashCode % numBuckets;
+            currentCoefficient *= this.p;
+            //compress coefficient as well
+            currentCoefficient = currentCoefficient % numBuckets;
+         }
+         //compress before returning
+         return hashCode % numBuckets;
+      }
+   }
+   ```
+
 * Collision Handling:
    * compression causes collisions to occur
-   * **Separate Chaining** - same bucket is used to store multiple objects in a linked list of key-value pairs
-   * **Open Addressing** - finding an alternate bucket index using another function to give a new code
+   * keys will always be unique, but the bucket index generated does not have to be
+   * two ways to handle collisions:
+      * **Separate Chaining**
+         * same bucket to store multiple objects
+         * linked list of key-value pairs
+         * every bucket stores a separate linked list
+      * **Open Addressing**
+         * if the bucket is empty, we store the object in the particular bucket
+         * if the bucket is not empty, find an alternate bucket index using another function to modify the current hash code to give a new code
 
 
