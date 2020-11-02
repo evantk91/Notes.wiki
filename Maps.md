@@ -42,6 +42,31 @@
    * prime numbers give a good distribution
    * We can get a corresponding integer value for each string key and use it as an index of an array
 
+   ```
+   class LinkedListNode {
+      constructor(key, value) {
+         this.key = key;
+         this.value = value;
+         this.next = null;
+      }
+
+      ...
+
+      getHashCode(key) {
+         let key = key.toString();
+
+         let currentCoefficient = 1;
+         let hashCode = 0;
+
+         for(let i = 0; i < key.length; i++) {
+            let char = key[i];
+            hashCode += char.charCodeAt(0) * currentCoefficient;
+            currentCoefficient *= this.p
+         }
+      }
+   }
+   ```
+
 * The outputs to the hash function is very large. We use a compression function to reduce the indices based on the number of buckets using the modulo operator.
 * Collision Handling:
    * compression causes collisions to occur
