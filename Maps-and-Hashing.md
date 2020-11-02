@@ -233,3 +233,19 @@
       return output;
    }
    ```
+## Pair to Sum Problem
+* Given an input list and target, return the pair of indices that holds the values which sum to the target
+* The best solution takes linear time. What data structure can you use to accomplish this?
+
+   ```
+   pairSumToTarget(inputList, target) {
+      let indexDict = {}
+      for(const [index, element] of inputList.entries()) {
+         if((target - element) in indexDict) {
+            return [indexDict[target - element], index];
+         } 
+         indexDict[element] = index;
+      }
+      return [-1, -1]
+   }
+   ```
