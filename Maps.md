@@ -174,11 +174,29 @@
          }
       }
       ```
- * time complexity is always determined in terms of input size and not the actual amount of work being done independent of input size
+ * Time Complexity
+    * always determined in terms of input size and not the actual amount of work being done independent of input size
     * put operation
        * dependent on the linked list traversal
        * On average, the each bucket does not have more than n/b entries where n is the total entries and b is the number of buckets
        * we generally try to keep the **load factor** (n/b) less than 0.7
        * we would increase the size of the bucket array and **rehash** - recalculate the bucket index for each entry
      * for practical purposes, the time complexity of put and get is **O(1)**
+## Caching
+* process of storing data into temporary data storage to avoid recomputation
+* serves as a fast "look-up" storage
+* Lets look at the following problem: a child is running up a staircase and can hop either 1, 2 or 3 steps. Given a total of n steps, write a function to count the nimber of possible ways the child can run up the stairs.
+
+   ```
+   staircase = function(n) {
+      if(n === 1) {
+         return 1;
+      } else if(n === 2) {
+         return 2;
+      } else if(n === 3) {
+         return 3;
+      } 
+      return staircase(n - 1) + staircase(n - 2) + staircase(n - 3);
+   }
+   ```
 
