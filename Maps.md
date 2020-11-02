@@ -42,6 +42,7 @@
    * prime numbers give a good distribution
    * We can get a corresponding integer value for each string key and use it as an index of an array
 
+
    ```
    class LinkedListNode {
       constructor(key, value) {
