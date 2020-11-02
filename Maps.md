@@ -35,7 +35,13 @@
    3. integration into algorithms
 ## Implementing a hash map
 * different hash functions for different types of keys
-* A commonly used hash function got strings treats a string a number of prime base, p (where p is usually 31 or 37). We can get a corresponding integer value for each string key to use as an index of an array.
+* Common hash function for strings:
+   * replace each character with corresponding ASCII value
+   * we treat the string as a number of base p (where p is 31 or 37)
+   * for example, 'abcde' is a * p ^ 4 + b * p ^ 3 + c * p ^ 2 + d * p + e
+   * prime numbers give a good distribution
+   * We can get a corresponding integer value for each string key and use it as an index of an array
+
 * The outputs to the hash function is very large. We use a compression function to reduce the indices based on the number of buckets using the modulo operator.
 * Collision Handling:
    * compression causes collisions to occur
