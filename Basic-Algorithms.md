@@ -11,7 +11,9 @@
    
    ```
    n * (1/2) ^ s = 1, where n is the input size and s is the number of algorithm steps
+
    n = 2 ^ s
+
    s = log(n)
    ```
    
