@@ -7,8 +7,16 @@
 * Efficiency of Binary Search
    * the efficiency of binary search is O(log(n))
    * this is based on looking at a results table
-   * efficiency for algorithms
-      * memorize the efficiencies for common algorithms
-      * if an algorithm is not familiar
-         * writing a mathematical proof
-         * making a results table allows you to see patterns
+   * we can solve for the efficiency algebraically
+   
+   ```
+   n * (1/2) ^ s = 1, where n is the input size and s is the number of algorithm steps
+   n = 2 ^ s
+   s = log(n)
+   ```
+   
+* Efficiency for algorithms
+   * memorize the efficiencies for common algorithms
+   * if an algorithm is not familiar
+      * writing a mathematical proof
+      * making a results table allows you to see patterns
