@@ -239,13 +239,20 @@
 
    ```
    pairSumToTarget(inputList, target) {
+      //create an object to store each element of the list for look up
       let indexDict = {}
+
+      //traverse the input list
       for(const [index, element] of inputList.entries()) {
+         //if the "key" is in the object
          if((target - element) in indexDict) {
+            //return the corresponding indices
             return [indexDict[target - element], index];
-         } 
+         }
+         //store the index as a value 
          indexDict[element] = index;
       }
+      //return [-1, -1] if target is not found
       return [-1, -1]
    }
    ```
