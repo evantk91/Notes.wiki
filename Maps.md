@@ -174,6 +174,11 @@
          }
       }
       ```
-    
-
+ * time complexity is always determined in terms of input size and not the actual amount of work being done independent of input size
+    * put operation
+       * dependent on the linked list traversal
+       * On average, the each bucket does not have more than n/b entries where n is the total entries and b is the number of buckets
+       * we generally try to keep the **load factor** (n/b) less than 0.7
+       * we would increase the size of the bucket array and **rehash** - recalculate the bucket index for each entry
+     * for practical purposes, the time complexity of put and get is **O(1)**
 
