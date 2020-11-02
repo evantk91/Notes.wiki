@@ -122,6 +122,58 @@
          * every bucket stores a separate linked list
       * **Open Addressing**
          * if the bucket is empty, we store the object in the particular bucket
-         * if the bucket is not empty, find an alternate bucket index using another function to modify the current hash code to give a new code
+         * if the bucket is not empty, find an alternate bucket index using another function to modify the current hash code to give a new code (probing)
+   * the following implements the put and get functions with **separate chaining**
+
+      ```
+      class HashMap {
+         constructor(initialSize = 10) {
+            this.bucketArray = new Array(initialSize).fill(null);
+            this.p = 31;
+            this.numEntries = 0;
+         }
+
+         //the put() function uses the same bucket to store a linked list of pairs
+         //every bucket will have its own separate chain of linked list nodes
+         put = function(key, value) {
+            let bucketIndex = this.getBucketIndex(key);
+            let newNode = new LinkedListNode(key, node);
+            let head = this.bucketArray[bucketIndex];
+
+            //check if key is already present, update its value
+            //key should always be unique
+            while(head) {
+               if(head.key === key) {
+                  head.value = value;
+                  return
+               }
+               head = head.next;
+            } 
+
+            //prepend the new node at the beginning of the chain
+            //this occurs for both cases: key generates a new bucket index, key generates an existing bucket index
+            head = this.bucketArray[bucketIndex];
+            newNode.next = head;
+            //store head in the bucket
+            this.bucketArray[bucketIndex] = newNode;
+            this.numEntries += 1;
+         }
+
+         get(key) {
+            let bucketIndex = this.getBucketIndex(key);
+            let head = this.bucketArray[bucketIndex];
+
+            while(head) {
+               if(head.key === key) {
+                  return head.value;
+               }
+               head = head.next;
+            }
+
+            return null;
+         }
+      }
+      ```
+    
 
 
