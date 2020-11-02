@@ -4,3 +4,4 @@
 * [Arrays and Linked Lists](https://github.com/evantk91/Notes/wiki/Arrays-and-Linked-Lists)
 * [Recursion](https://github.com/evantk91/Notes/wiki/Recursion)
 * [Trees](https://github.com/evantk91/Notes/wiki/Trees)
+* [Maps and Hashing](https://github.com/evantk91/Notes/wiki/Maps)
