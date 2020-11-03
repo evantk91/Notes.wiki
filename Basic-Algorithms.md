@@ -28,7 +28,7 @@
 ## Heaps
 * root is either the maximum or minimum value
 * elements are arranged in increasing or decreasing order
-* two types: max heaps and min heaps
+* two types: **max** heaps and min heaps
    * in max heaps, parents have a higher value than children
    * in min heaps, parents have a lower value than children
 * heaps do not have to be binary and can have more than two children
