@@ -26,13 +26,20 @@
 * 
 
 ## Heaps
-* root is either the maximum or minimum value
-* elements are arranged in increasing or decreasing order
-* two types: **max** heaps and min heaps
+* root is either the **maximum** or **minimum** value
+* elements are arranged in **increasing** or **decreasing** order
+* two types: **max** heaps and **min** heaps
    * in max heaps, parents have a higher value than children
    * in min heaps, parents have a lower value than children
 * heaps do not have to be binary and can have more than two children
-* Max binary heap:
+* **Max binary heap**:
    * complete tree - all levels except last level are completely full
    * function to get max value happens in constant time, O(1)
    * searching the tree is done in linear time, O(N)
+* **Heapify**
+   * insert the new node in the next open spot in the tree
+   * reorder the tree based on the heap property (parent is bigger than child or child is bigger than parent)
+   * runtime of heapify is O(log(N)) or the height of the tree
+* Implementation
+   * often stored as arrays
+   * storing a heap in an array saves space by avoiding the implementation of pointers
