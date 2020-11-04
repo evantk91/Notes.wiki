@@ -1,3 +1,5 @@
+Top ten leadership lessons from Jeff Bezos to Forbes magazine
+
 1. "Base your strategy on things that won't change"
    * three big constants: offer wider selection, lower prices and fast, reliable delivery
 2. "Obsess over customers"
@@ -25,5 +27,5 @@
    * attend two days of call center training each year
    * humility and empathy for the customer
 10. "This is Day 1 for the Internet. We still have so much to learn"
-   * Internet is an uncharted world, imperfectly understood and yielding new surprises all the time
+    * Internet is an uncharted world, imperfectly understood and yielding new surprises all the time
     
