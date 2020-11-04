@@ -2,3 +2,4 @@
 * [Top 10 Leadership Lessons - Jeff Bezos](https://github.com/evantk91/Notes/wiki/Top-10-Leadership-Lessons---Jeff-Bezos)
 * [Amazon Onsite Interview Prep](https://github.com/evantk91/Notes/wiki/Amazon-Onsite-Interview-Prep)
 * [Amazon SDE Interview Tips](https://github.com/evantk91/Notes/wiki/Amazon-SDE-Interview-Tips)
+* [Amazon - How to Prepare for Your Virtual Interview](https://github.com/evantk91/Notes/wiki/Amazon---How-to-Prepare-for-your-Virtual-Interview)
