@@ -65,4 +65,28 @@
        * focus on key inputs for their business and deliver them with the right quality and in timely fashion
        * they rise to the occasion and never settle
 ## Additional Tips 
+* Customer Obsession is at the heart of everything we do
+   * start with this LP
+   * we need to hear you talk about customers, advocate for them and champion for them
+   * we are truly obsessed with our customers and want to know you are too
+   * please remember to talk about customers in every interview
+* try to think out loud and talk things out with your interviewers
+   * talk through different ways to solve problems
+   * vocalize assumptions you are making
+   * try to give us a glimpse of how your mind works through problems
+   * please try to give as much detail about your specific contributions and what you owned
+   * we love team players but also need a solid understanding of what you delivered
+* Ask clarifying questions
+   * we may ask vague or ambiguous questions
+   * this is critical to success
+   * try to focus on how you would attempt to solve the problem given the limited information you have
+* Flexibility is key at Amazon
+   * there are usually a number of ways to approach a problem
+   * if an interviewer hints at a different direction, tackle it from that new angle
+* Try to be concise and detailed in your responses
+   * use the STAR format for behavioral interviewing
+   * an effective litmus test is pausing and asking your interviewer if you've provided sufficient detail
+* Please have a few questions ready to ask the interviewers
+   * Review the job description, team information, related product information and articles
+   * please look up information on your interviewers
 
