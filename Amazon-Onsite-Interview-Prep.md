@@ -89,4 +89,44 @@
 * Please have a few questions ready to ask the interviewers
    * Review the job description, team information, related product information and articles
    * please look up information on your interviewers
-
+## SDE Principles
+* Drive Quality
+   * relentlessly high standards and write good code in order for the product/service to work right the first time
+   * own problems found in their own code
+   * get design and code reviewed
+   * clearly document code and rigorously review other developers code
+   * test code thoroughly
+* Have Excellent Functional Skills
+   * excellent problem solvers, analytical thinkers and possess excellent job-relevant technical skills
+   * understand performance and operational issues
+   * flexible, adaptable and able to multi-task
+   * have knowledge of and continue to develop an extensive software development toolbox
+* Deliver Results
+   * own and drive tasks to completion
+   * work efficiently to meet deadlines - including setting and meeting milestones
+   * prioritize completing tech projects to deliver the right results
+   * despite setbacks, rise to the occasion, maintain focus and never settle
+* Innovate & Simplify
+   * resourceful and discover ways to innovate and invent while also finding the simplest solution
+   * do not needlessly complicate
+   * continually think outside of the box to address problems creatively
+* Have Operational & Customer Focus
+   * focus on making things better for customers by quickly and thoroughly resolving defects
+   * always research and seek the root cause to solve problems
+   * understand business context and impact of their work and consider scaling issues
+   * provide excellent on-call customer support
+   * advocates for customer - both internal and external
+* Communicate Clearly
+   * keep teammates informed of issues that affect the team by clearly and directly communicating
+   * escalate issues and concerns promptly and appropriately
+* Exercise Judgement
+   * strong judgement, clarity of thought and good instincts that inform their software development decisions
+   * garner respect and are able to drive consensus and influence others by being right a lot
+   * smart about working on the right stuff and working through applicable tradeoffs
+* Demonstrate Engagement & Teamwork
+   * high level of ownership for their work and professional development
+   * proactive and demonstrate a positive can-do attitude
+   * respected members of the team
+   * work across organizations effectively
+   * mentor other engineers
+   * learn from others and from their own mistakes 
