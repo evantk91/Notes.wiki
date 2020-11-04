@@ -43,3 +43,4 @@
 * Implementation
    * often stored as arrays
    * storing a heap in an array saves space by avoiding the implementation of pointers
+   * not every array can be represented as a heap
