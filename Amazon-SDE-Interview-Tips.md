@@ -29,3 +29,21 @@
        * Disagree & Commit
        * Ownership
        * Earns Trust
+   * recommend to apply the STAR method - Situation, Task, Action, Result
+   * talk about your accomplishments and impact on projects, as well as mistakes (how you learned from them)
+## Interview Reminders
+   * Know the Amazon LPs
+       * understand and be able to speak to how your experience aligns
+       * be ready to apply them to questions/hypotheticals
+   * Brush up on problem solving and coding capabilities
+   * Rest well the night before the on-site interview
+   * Speak up. Be a loud thinker. Discuss your thought process.
+   * Ask questions about the job. Show interest in our efforts and ideas on how to improve them.
+   * Be obsessed with the customer
+   * Wear business casual
+   * DO NOT be value
+   * DO NOT be stubborn. Show an ability to think flexibly and open-mindedly.
+   * We are looking for a candidate that can prove they can come in and "raise the bar"
+   * We are looking for potential to have a long term effect as well
+
+
