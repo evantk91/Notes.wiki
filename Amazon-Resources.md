@@ -1,1 +1,1 @@
-* h
+* [Amazon Final Technical Interviews Prep - Minh Pham](https://github.com/evantk91/Notes/wiki/Amazon-Final-Interview-Prep---Minh-Pham)
