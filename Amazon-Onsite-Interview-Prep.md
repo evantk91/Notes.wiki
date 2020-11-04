@@ -48,20 +48,21 @@
       * constraints breed resourcefulness, self-sufficiency and invention
       * no extra points for growing headcount, budget size or fixed expense
    10. Learn and Be Curious
-      * never done learning and always seek to improve themselves
-      * curious about new possibilities and act to explore them
+       * never done learning and always seek to improve themselves
+       * curious about new possibilities and act to explore them
    11. Earn Trust
-      * listen attentively, speak candidly and treat others respectfully
-      * vocally self-critical
-      * benchmark themselves and their teams against the best
+       * listen attentively, speak candidly and treat others respectfully
+       * vocally self-critical
+       * benchmark themselves and their teams against the best
    12. Dive Deep
-      * operate at all levels, stay connected to the details, audit frequently and are skeptical when metrics and anecdote differ
+       * operate at all levels, stay connected to the details, audit frequently and are skeptical when metrics and anecdote differ
    13. Have Backbone; Disagree and Commit
-      * obligated to respectfully challenge decisions when they disagree
-      * leaders have conviction and are tenacious
-      * don not compromise for the sake of social cohesion
-      * once a decision is determined, they commit wholly
+       * obligated to respectfully challenge decisions when they disagree
+       * leaders have conviction and are tenacious
+       * don not compromise for the sake of social cohesion
+       * once a decision is determined, they commit wholly
    14. Deliver Results
-      * focus on key inputs for their business and deliver them with the right quality and in timely fashion
-      * they rise to the occasion and never settle 
+       * focus on key inputs for their business and deliver them with the right quality and in timely fashion
+       * they rise to the occasion and never settle
+## Additional Tips 
 
