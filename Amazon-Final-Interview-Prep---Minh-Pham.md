@@ -17,5 +17,7 @@
 | Data Structure      | Operations  | 
 |---------------------|-------------|
 | Array               |             | 
+|---------------------|-------------|
 | Map/Dictionary/Hash |             |
 | Queue               |             |
+| 
