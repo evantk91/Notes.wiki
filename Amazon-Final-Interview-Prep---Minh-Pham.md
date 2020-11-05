@@ -14,10 +14,8 @@
 
 ## Data Structures Primer
 
-| Data Structure  | Operations  | 
-|-----------------|-------------|---|---|---|
-|                 |             |   |   |   |
-|                 |             |   |   |   |
-|                 |             |   |   |   |
-
-* Data Structure
+| Data Structure      | Operations  | 
+|---------------------|-------------|
+| Array               |             | 
+| Map/Dictionary/Hash |             |
+| Queue               |             |
