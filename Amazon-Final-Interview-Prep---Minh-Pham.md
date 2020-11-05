@@ -11,3 +11,13 @@
   * dynamic programming
 * strongly suggest using their platform
 * know all the common APIs of the language you will use off the top of your head
+
+## Data Structures Primer
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+* Data Structure
