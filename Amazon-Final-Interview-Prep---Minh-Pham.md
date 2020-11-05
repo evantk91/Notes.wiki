@@ -14,10 +14,20 @@
 
 ## Data Structures Primer
 
-| Data Structure      | Operations  | 
-|---------------------|-------------|
-| Array               |             | 
-|---------------------|-------------|
-| Map/Dictionary/Hash |             |
-| Queue               |             |
-| 
+| Data Structure      | Operations                                                        | 
+|---------------------|-------------------------------------------------------------------|
+| Array               | push(1), pop(1), index(1), length(1)                              | 
+| Map/Dictionary/Hash | lookup(1), insert key-value pair(1), entries(1)                   |
+| Queue               | dequeue(1), enqueue(1), (FIFO like waiting in a line)             |
+| Stack               | push(1), pop(1), (LIFO like taking a chip off the top of a stack) |
+| Linked List         | head(1), node.next(1), node.prev(1) (doubly-linked)               |
+| Tree                | node.left(1), node.right(1), node.children(1), node.parent(1)     |
+
+Binary Search: 
+   * target is greater than or less than middle of the sorted array, remove half of the elements
+   * elements must be sorted (sorting algorithms)
+   * order O(n log n)
+
+Linear Search: O(n)
+
+Sorting Algorithms (merge sort): O(n log n)
