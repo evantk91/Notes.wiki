@@ -14,10 +14,10 @@
 
 ## Data Structures Primer
 
-| Data Structure  |   |   |   |   |
-|-----------------|---|---|---|---|
-|                 |   |   |   |   |
-|                 |   |   |   |   |
-|                 |   |   |   |   |
+| Data Structure  | Operations  | 
+|-----------------|-------------|---|---|---|
+|                 |             |   |   |   |
+|                 |             |   |   |   |
+|                 |             |   |   |   |
 
 * Data Structure
