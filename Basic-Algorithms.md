@@ -38,6 +38,7 @@
    * **complete** tree (CBT)
       * all levels must be filled except for the last level
       * elements must be filled from left to right on the last level
+      * this is an important consideration for selecting heaps for algorithms (priority queues)
    * **max peek** - function to get max value happens in constant time, O(1)
    * operations: 
       * searching the tree is done in linear time, O(N)
