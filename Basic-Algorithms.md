@@ -35,7 +35,7 @@
    * heaps do not have to be binary and can have more than two children
    * it does not matter the order of the children as long as each child is smaller or larger than the parent
 * **Max binary heap**:
-   * **complete** tree
+   * **complete** tree (CBT)
       * all levels must be filled except for the last level
       * elements must be filled from left to right on the last level
    * **max peek** - function to get max value happens in constant time, O(1)
