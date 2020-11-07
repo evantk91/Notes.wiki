@@ -12,7 +12,7 @@
    * overall runtime for bubble sort is **O(N^2)**
    * the best case runtime is O(N)
    * the **space complexity is O(1)** since the sorting is done **in place**
-##Merge Sort
+## Merge Sort
 * split array down and sort each part (divide and conquer)
 * implementation:
    * combine elements into pairs - we compare each pair 
