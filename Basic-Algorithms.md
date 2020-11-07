@@ -52,3 +52,11 @@
    * since we know how many children are at level, we can traverse the tree from an array programmatically
    * storing a heap in an array **saves space** by avoiding the implementation of pointers
    * array needs to be a **sorted** array
+## Self-Balancing Tree
+* **self balancing** tree minimizes the number of levels during insertion and deletion
+* **Red-Black Tree** - extension of binary search tree
+   * Rule 1 - nodes are assigned a color property
+   * Rule 2 - null leaf nodes that are colored black
+   * Rule 3 - if a node is red, both children must be black
+   * Rule 4 - root node must be black
+   * Rule 5 - every path from root to leaf must have the same number of black nodes
