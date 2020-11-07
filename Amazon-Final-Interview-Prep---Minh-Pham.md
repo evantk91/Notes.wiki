@@ -22,12 +22,25 @@
 | Stack               | push(1), pop(1), (LIFO like taking a chip off the top of a stack) |
 | Linked List         | head(1), node.next(1), node.prev(1) (doubly-linked)               |
 | Tree                | node.left(1), node.right(1), node.children(1), node.parent(1)     |
+| Heap                | insert(log N), remove(log N), heapify                             |
+
+* self balanced tree is implemented with a red-black tree
+
+## Algorithms Primer
+
+| Basic Algorithm               | Time Complexity  | Space Complexity |
+|-------------------------------|------------------|------------------|
+| Binary Search                 | O(log N)         | O(1)             |
+| Priority Queue (with Heapify) | O(log N)         | O(N)             |
+
+Linear Search: O(n)
+
+| Searching Algorithm | Time Complexity  | Space Complexity |
+|---------------------|------------------|------------------|
+| Bubble Sort         | O(N)             | O(1)             |
+| Merge Sort          | O(N log N)       | O(N)             |
 
 Binary Search: 
    * target is greater than or less than middle of the sorted array, remove half of the elements
    * elements must be sorted (sorting algorithms)
    * order O(n log n)
-
-Linear Search: O(n)
-
-Sorting Algorithms (merge sort): O(n log n)
