@@ -6,3 +6,4 @@
 * [Trees](https://github.com/evantk91/Notes/wiki/Trees)
 * [Maps and Hashing](https://github.com/evantk91/Notes/wiki/Maps)
 * [Basic Algorithms](https://github.com/evantk91/Notes/wiki/Basic-Algorithms)
+* [Sorting Algorithms](https://github.com/evantk91/Notes/wiki/Sorting-Algorithms)
