@@ -10,6 +10,7 @@
 * **directed graph** - edges have a direction property
 * **connectivity** - minimum number of edges that need to be removed for a graph to be disconnected
 ## Graph Representation
+* representation chosen based on situation
 * you could create vertex and edge objects
    * give the vertex the list of edges it is connected to
    * operations that traverse graphs can be more inconvenient using objects
@@ -27,7 +28,7 @@
       ```      
       [[1], [0, 2, 3], [1, 3], [1, 2]]
       ```
-* adjacency matrix
+* **adjacency matrix**
    * similar to adjacency list
    * indices represent nodes on graph
    * inner lists have one slot for each node in the graph, 
@@ -39,7 +40,6 @@
       [[0, 1, 0, 0], [1, 0, 1, 1], [0, 1, 0, 1], [0, 1, 1, 0]]
       ```
 
-* representation chosen based on situation
 ## Graph Traversal
 * graphs are easily traversed based on connections
 * DFS (Depth-First Search)
