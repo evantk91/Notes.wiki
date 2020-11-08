@@ -30,4 +30,16 @@
    * we needed to copy values into new arrays
    * when we were done with each iteration, we got rid of the old arrays
    * the auxillary space required was **O(N)**
+## Quick Sort
+* implementation:
+   * pick one of the values as a pivot (pivot is selected at the end by convention)
+   * move all values larger than it above it and all values smaller than it behind it
+   * the pivot is selected recursively in the upper and lower sections
+* efficiency:
+   * worst case: O(N^2) - arrays that are near sorted 
+   * two main reasons quick sort is useful:
+      * the average and best case is O(N log N) - pivot final location divides the array evenly on each iteration
+      * optimizations can be performed to improve the efficiency
+   * space complexity is O(1) 
+
   
