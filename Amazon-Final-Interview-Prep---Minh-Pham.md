@@ -35,12 +35,17 @@
 
 Linear Search: O(n)
 
-| Searching Algorithm | Time Complexity  | Space Complexity |
+| Sorting Algorithm   | Time Complexity  | Space Complexity |
 |---------------------|------------------|------------------|
 | Bubble Sort         | O(N)             | O(1)             |
 | Merge Sort          | O(N log N)       | O(N)             |
+| Quick Sort          | O(N log N)       | O(1)             |
 
-Binary Search: 
-   * target is greater than or less than middle of the sorted array, remove half of the elements
-   * elements must be sorted (sorting algorithms)
-   * order O(n log n)
+* the efficiency of quick sort is dependent on the selection of the pivot point
+
+* Greedy Algorithms
+   * picks the best possible solution to a sub-problem available at the moment
+   * tend to have the worse efficiency compared to other steps
+
+* **Dijkstra's algorithm** is used to find the shortest path to all the nodes starting from a given source node
+   * the time complexity of Dijkstra's algorithm is O(N^2)
