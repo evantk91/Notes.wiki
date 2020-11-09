@@ -71,7 +71,7 @@
    * efficiency: runtime for BFS is O(E + V), the number of edges and vertices
 ## Shortest Path Problem and Dijkstra's Algorithm
 * Shortest Path Problem without weighted edges are solved using **Breath-First Search**
-* 
+* Shortest Path Problem with weighted edges is solved using **Dijkstra's Algorithm**
 
  
  
