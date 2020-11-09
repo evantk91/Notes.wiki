@@ -69,7 +69,9 @@
    * when we dequeue, we are getting a node adjacent to the one we started with
    * we can envision a BFS as creating a tree out of a graph
    * efficiency: runtime for BFS is O(E + V), the number of edges and vertices
-
+## Shortest Path Problem and Dijkstra's Algorithm
+* Shortest Path Problem without weighted edges are solved using **Breath-First Search**
+* 
 
  
  
