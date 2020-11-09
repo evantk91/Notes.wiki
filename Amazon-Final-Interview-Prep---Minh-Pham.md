@@ -57,4 +57,6 @@ Linear Search: O(n)
 | Breath-First Search   | O(N + E)           |
 
 * N is the number of nodes in the graph and E is the number of edges in the graph
+
+* Shortest Path Problems are solved best using Breadth-First Search
  
