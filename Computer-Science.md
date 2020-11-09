@@ -9,3 +9,4 @@
 * [Sorting Algorithms](https://github.com/evantk91/Notes/wiki/Sorting-Algorithms)
 * [Greedy Algorithms](https://github.com/evantk91/Notes/wiki/Greedy-Algorithms)
 * [Graph Algorithms](https://github.com/evantk91/Notes/wiki/Graph-Algorithms)
+* [Dynamic Programming](https://github.com/evantk91/Notes/wiki/Dynamic-Programming)
