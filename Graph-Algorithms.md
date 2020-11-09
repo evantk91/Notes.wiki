@@ -42,12 +42,12 @@
 
 ## Graph Traversal
 * graphs are easily traversed based on connections
-* DFS (Depth-First Search)
+* **DFS (Depth-First Search)**
    * operates under the same principle as trees
    * graph search vs. traversal
       * search ends when element is found
       * traversal goes through all elements
-   * there is no obvious place to start
+   * algorithm:
       * pick a node and mark as seen
       * store node on a stack
       * pick an edge, traverse it, mark next node as seen and add to stack
@@ -58,4 +58,18 @@
       * repeat process of picking an edge and marking node as seen until there is nothing to explore (base case)
       * move back to last level of recursion or the previous node in the search
    * runtime for DFS is **O(E + V)**, the number of edges and vertices
+* **BFS (Breadth-First Search)**
+   * we visit every edge and mark each node as visited
+   * algorithm:
+      * start with a random node and mark it as visited
+      * visit every neighboring node before continuing on
+         * we add the visited neighbor element to a **queue**
+         * **remember:** a queue is First In, First Out vs. a stack that is Last In, First Out
+      * when we run out of neighbors, dequeue the first element and visit its unvisited neighbors
+   * when we dequeue, we are getting a node adjacent to the one we started with
+   * we can envision a BFS as creating a tree out of a graph
+   * efficiency: runtime for BFS is O(E + V), the number of edges and vertices
+
+
+ 
  
