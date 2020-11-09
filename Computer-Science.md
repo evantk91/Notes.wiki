@@ -7,3 +7,4 @@
 * [Maps and Hashing](https://github.com/evantk91/Notes/wiki/Maps)
 * [Basic Algorithms](https://github.com/evantk91/Notes/wiki/Basic-Algorithms)
 * [Sorting Algorithms](https://github.com/evantk91/Notes/wiki/Sorting-Algorithms)
+* [Greedy Algorithms](https://github.com/evantk91/Notes/wiki/Greedy-Algorithms)
