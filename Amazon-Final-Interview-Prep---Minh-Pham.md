@@ -49,3 +49,12 @@ Linear Search: O(n)
 
 * **Dijkstra's algorithm** is used to find the shortest path to all the nodes starting from a given source node
    * the time complexity of Dijkstra's algorithm is O(N^2)
+
+| Graph Algorithms      | Time Complexity    |
+|-----------------------|--------------------|
+| Dijkstra's Algorithm  | O(N^2)             |
+| Depth-First Search    | O(N + E)           |
+| Breath-First Search   | O(N + E)           |
+
+* N is the number of nodes in the graph and E is the number of edges in the graph
+ 
