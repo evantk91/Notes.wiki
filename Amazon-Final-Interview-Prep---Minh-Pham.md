@@ -58,5 +58,6 @@ Linear Search: O(n)
 
 * N is the number of nodes in the graph and E is the number of edges in the graph
 
-* Shortest Path Problems are solved best using Breadth-First Search
+* Shortest Path Problems w/o weights are solved best using **Breadth-First Search**
+* Shortest Path Problems w weighted edges are solved using **Dijkstra's Algorithm**
  
