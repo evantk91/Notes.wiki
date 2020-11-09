@@ -65,7 +65,7 @@
       * visit every neighboring node before continuing on
          * we add the visited neighbor element to a **queue**
          * **remember:** a queue is First In, First Out vs. a stack that is Last In, First Out
-      * when we run out of neighbors, dequeue the first element and visit its unvisited neighbors
+      * when we run out of neighbors, dequeue the first element, mark it as visited, and visit its unvisited neighbors
    * when we dequeue, we are getting a node adjacent to the one we started with
    * we can envision a BFS as creating a tree out of a graph
    * efficiency: runtime for BFS is O(E + V), the number of edges and vertices
