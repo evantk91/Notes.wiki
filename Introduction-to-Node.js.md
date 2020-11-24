@@ -25,3 +25,17 @@
    * web applications can also use external resources
 * **Authorization** - controls which users have access to which resources and actions
 * we need to incorporate both into server-side logic 
+## Introduction to Node
+* **Node.js** - JavaScript runtime environment that allows us to execute JavaScript outside of the browser
+* When Node is installed, it comes with a **REPL (Read-Evaluate-Print Loop)**
+* the Node environment contains a number of node-specific global elements in a **global** object
+* we can access and edit the **global** object in the Node.js environment
+* we can run a JavaScript program by excuting **node <filename>**
+## The Process Object
+* **process** object - contains useful methods and information about the current process
+   * **process.env** - stores and controls information about the environment in which the process is currently running
+      * process.env.PWD - holds the string of the directory in which the current process is located
+   * **process.memoryUsage()** - returns information on the CPU demand of the current process
+      * process.memoryUsage().heapUsed - returns a number representing how many bytes of memory the current process is using
+   * process.argv - array of command line values provided when the current process was initiated
+* there are many useful properties of the process object found in the documentation
