@@ -19,4 +19,9 @@
 * **Application Program Interface (API)** - collection of predefined ways of, or rules for, interacting with web application data
 * request to the API indicates how to interact with a web application's data
 * APIs can be public or private to be used internally
-
+## Authorization and Authentication
+* **Authentication** - the process of validating the identity of a user
+   * credentials are securely stored in the back-end on a database and checked upon each visit
+   * web applications can also use external resources
+* **Authorization** - controls which users have access to which resources and actions
+* we need to incorporate both into server-side logic 
