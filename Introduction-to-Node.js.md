@@ -68,3 +68,23 @@
    myEmitter.on('new user', newUserListener);
    myEmitter.emit('new user', 'Lily Pad');
    ```
+## Asynchronous JavaScript
+* Node uses an **event loop** to enable asynchronous actions to be handled without blocking execution
+* Node provides a number of APIs expecting **callbacks** to be passed in as arguments
+* APIs trigger the subscription to and emitting of events to signal the completion of the operation
+* when the operation completes, the callback is added to a **queue**. When the current task or list of synchronous tasks finish executing, the operations on the queue will be performed.
+* if synchronous tasks never end, operations in the queue will never be performed
+
+   ```
+   let keepGoing = true;
+
+   let callback = () => {
+      keepGoing = false;
+   }
+
+   setTimeout(callback, 1000);
+
+   while(keepGoing === true) {
+      console.log('This is the song that never ends.')
+   };
+   ```
