@@ -30,7 +30,7 @@
 * When Node is installed, it comes with a **REPL (Read-Evaluate-Print Loop)**
 * the Node environment contains a number of node-specific global elements in a **global** object
 * we can access and edit the **global** object in the Node.js environment
-* we can run a JavaScript program by excuting **node <filename>**
+* we can run a JavaScript program by executing **node <filename>**
 ## The Process Object
 * **process** object - contains useful methods and information about the current process
    * **process.env** - stores and controls information about the environment in which the process is currently running
@@ -88,3 +88,18 @@
       console.log('This is the song that never ends.')
    };
    ```
+* the while loop executed synchronously never exits. The callback is added to the queue but never executes.
+* the modern way of handling asynchronous tasks is **promises** or **async...await**
+## User Input/Output
+* We can receive input from a user through the terminal using the following:
+
+   ```
+   process.stdin.on('data', (userInput) => {
+      let input = userInput.toString();
+      console.log(input);
+   });
+   ```
+   * **process.stdin** is an instance of EventEmitter
+   * When a user enters text into the terminal and hits enter, 'data' event is fired and callback is evoked
+   * we convert **userInput** into a string
+* console.log() is a **process.stdout.write()** in a "thin wrapper"
