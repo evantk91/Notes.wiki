@@ -39,3 +39,32 @@
       * process.memoryUsage().heapUsed - returns a number representing how many bytes of memory the current process is using
    * process.argv - array of command line values provided when the current process was initiated
 * there are many useful properties of the process object found in the documentation
+## Core Modules
+* Instead of having an entire program located in a single file, code is separated into files and combined by requiring them
+* **core modules** - included within environment to efficiently perform common tasks
+   * defined within node's sources and are located in lib/ folder
+   * core modules are included using require() by passing a **string with name of the module**
+* **module.exports** - holds everything in that file thats available to be required in a different file
+* for local modules, we pass in the **path** to the module
+## Node Package Manager
+* online registry of software developed by other developers
+* npm command allows us to interact with the registry
+## Event Driven Arcitecture
+* often need to write logic to handle situations without knowing exactly when they will occur
+* EventEmitter class
+
+   ```
+   let events = require('events');
+   let myEmitter = new events.EventEmitter();
+   ```
+* **.on()** method - takes the name or the event and a listener callback
+* **.emit** mehtod - takes the name of the event and the data that should be passed to the listener callback 
+
+   ```
+   let newUserListener = (data) => {
+      console.log(`We have a new user: ${data}.`);
+   };
+
+   myEmitter.on('new user', newUserListener);
+   myEmitter.emit('new user', 'Lily Pad');
+   ```
