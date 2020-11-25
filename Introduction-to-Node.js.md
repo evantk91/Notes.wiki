@@ -105,7 +105,7 @@
 * console.log() is a **process.stdout.write()** in a "thin wrapper"
 ## Errors
 * we can handle errors in synchronous code using techniques like **try...catch**
-* asynchronous APIs use error first callbacks. If the task results in an error, it will be passed in as an argument.
+* asynchronous APIs use **error first callbacks**. If the task results in an error, it will be passed in as an argument.
 
    ```
    const errorFirstCallback = (err, data) => {
@@ -116,3 +116,4 @@
       }
    }
    ```
+
