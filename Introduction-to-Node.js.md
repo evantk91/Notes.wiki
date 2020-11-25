@@ -103,3 +103,16 @@
    * When a user enters text into the terminal and hits enter, 'data' event is fired and callback is evoked
    * we convert **userInput** into a string
 * console.log() is a **process.stdout.write()** in a "thin wrapper"
+## Errors
+* we can handle errors in synchronous code using techniques like **try...catch**
+* asynchronous APIs use error first callbacks. If the task results in an error, it will be passed in as an argument.
+
+   ```
+   const errorFirstCallback = (err, data) => {
+      if(err) {
+         console.log(`There WAS an error: ${err}`);
+      } else {
+         console.log(`There was NO error. Event data: ${data}`);
+      }
+   }
+   ```
