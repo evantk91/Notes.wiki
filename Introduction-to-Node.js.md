@@ -116,4 +116,27 @@
       }
    }
    ```
+## Filesystem
+* **sandboxing** - limiting access to a user's filesystem to protect from malicious programs and invasions of privacy
+* **fs** is an API provided for interactions with the file system
+* each fs method has a synchronous and asynchronous version
+* the following reads data from a provided file:
+
+   ```
+   const fs = require('fs');
+
+   let readDataCallback = (err, data) => {
+      if(err) {
+         console.log(`Something went wrong: ${err}`);
+      } else {
+         console.log(`Provided file contained: ${data}`);
+      }
+   };
+
+   fs.readFile('./file.txt', 'utf-8', readDataCallback);
+   ```
+* we invoke **fs.readFile()** using three arguments:
+   * path to the file
+   * string specifying the file's character encoding
+   * callback function to be invoked when asynchronous task of reading from the file system is complete
 
