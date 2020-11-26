@@ -139,4 +139,25 @@
    * path to the file
    * string specifying the file's character encoding
    * callback function to be invoked when asynchronous task of reading from the file system is complete
+## Readable Streams
+* data is often processed sequentially, by **stream**
+* reading and writing streams to files line-by-line
+   
+   ```
+   const readline = require('readline');
+   const fs = require('fs');
+
+   const myInterface = readline.createInterface({
+      input: fs.createReadStream('text.txt')
+   });
+
+   myInterface.on('line', (fileLine) => {
+      console.log(`The line read: ${fileLine}`);
+   });
+   ```
+   * we require the **readline** module
+   * we assign myInterface to the returned value from invoking readline.createInterface()
+   * we set our **input** to fs.createReadStream('text.txt')
+   * we assign a listener callback to execute when **line** events are emitted
+   * the listener callback will log to the console the line read
 
