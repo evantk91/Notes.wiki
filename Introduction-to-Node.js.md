@@ -193,4 +193,20 @@
    }
 
    myInterface.on('line', transformData);
-   ``` 
+   ```
+## HTTP Server
+* **http** module - core module designed to create web servers to listen for requests from clients and return responses
+   * **http.createServer()** - returns an instance of an http server
+   * **http.server.listen()** - causes server to listen for incoming connections
+   * when we run **http.createServer()** we pass in a custom callback triggered once the server is listening and receives a request
+
+   ```
+   let requestListener = (request, response) => {
+      response.writeHead(200, {'Content-Type': 'text/plain'});
+      response.write('Hello World!\n');
+      response.end();
+   };
+   ```
+   * Each time a request is made, the above function will be invoked
+   * the request and response objects of the incoming request will be passed in
+   * responsible for setting the response header and body, we must signal that the interaction is complete by calling the response.end() method
