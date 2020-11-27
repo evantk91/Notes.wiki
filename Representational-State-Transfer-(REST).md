@@ -23,3 +23,8 @@
    * **POST** - create a new resource
    * **PUT** - update a specific resource (by id)
    * **DELETE** - remove a specific resource (by id)
+* Headers and Accept parameters:
+   * header of the request sends the type of content a client is able to receive from the server
+   * the **Accept** field ensures the server does not send data that cannot be understood or processed by the client
+   * options are known as **MIME types** (Multipurpose Internet Mail Extensions)
+   * MIME types have a **type** and a **subtype**, text/html for example
