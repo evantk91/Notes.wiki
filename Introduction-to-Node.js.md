@@ -209,4 +209,21 @@
    ```
    * Each time a request is made, the above function will be invoked
    * the request and response objects of the incoming request will be passed in
-   * responsible for setting the response header and body, we must signal that the interaction is complete by calling the response.end() method
+   * responsible for setting the response header and body, we must signal that the interaction is complete by calling the **response.end()** method
+
+   ```
+   const http = require('http');
+
+   let requestListener = (request, response) => {
+      response.writeHead(200, {'Content-Type': 'text/plain'});
+      response.write('Hello World!\n');
+      response.end();
+   };
+
+   const server = http.createServer(requestListener);
+   server.listen(3000);
+   ```
+   * create server variable set to **http.createServer()** invoked with **callback**
+   * **callback** will be executed whenever an HTTP request is sent to the server on the correct port
+   * we make changes to **response** object so that it can send the appropriate information to the client
+   * last line starts the server on port 3000
