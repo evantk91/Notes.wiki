@@ -160,4 +160,19 @@
    * we set our **input** to fs.createReadStream('text.txt')
    * we assign a listener callback to execute when **line** events are emitted
    * the listener callback will log to the console the line read
+## Writable Streams
+* we can also write data to streams
 
+   ```
+   const fs = require('fs')
+
+   const fileStream = fs.createWriteStream('output.txt');
+
+   fileStream.write('This is the first line!');
+   fileStream.write('This is the second line!');
+   fileStream.end();
+   ```
+   * we set the output file as **output.txt**
+   * we write lines to the file using **.write()**
+   * a writable stream could remain open indefinitely
+   * we indicate the end of a writable stream with **.end()** 
