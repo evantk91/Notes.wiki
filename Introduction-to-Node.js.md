@@ -175,4 +175,22 @@
    * we set the output file as **output.txt**
    * we write lines to the file using **.write()**
    * a writable stream could remain open indefinitely
-   * we indicate the end of a writable stream with **.end()** 
+   * we indicate the end of a writable stream with **.end()**
+* we can combine reading from one file and writing to another
+
+   ```
+   const readline = require('readline');
+   const fs = require('fs');
+
+   const myInterface = readline.createInterface({
+      input: fs.createReadStream('shoppingList.txt')
+   });
+
+   const fileStream = fs.createWriteStream('shoppingResults.txt');
+
+   const transformData = (line) => {
+      fileStream.write(`They were out of: ${line}\n`);
+   }
+
+   myInterface.on('line', transformData);
+   ``` 
