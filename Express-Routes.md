@@ -54,7 +54,8 @@
 * the first match is used and its callback will be executed
 * if there are no matching routes or the server does not send a response from any matched routes, a 404 response is sent back
 ## Route Parameters
-* route parameters act as wildcards matching any text at that path segment
+* **route parameters** allow routes to be dynamic
+* **route parameters** act as wildcards matching any text at that path segment
 * Express parses any parameters, extracts their actual values, and attaches them as an object to the request object, **req.params**
    
    ```
