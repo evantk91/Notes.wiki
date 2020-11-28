@@ -49,5 +49,9 @@
    ```
 * Express will call the callback and send back an array of monsters
 * **.json()** can be used to explicitly send JSON-formatted responses
+## Matching Route Paths
+* Express will search through any registered routes in order and try to match the API endpoint
+* the first match is used and its callback will be executed
+* if there are no matching routes or the server does not send a response from any matched routes, a 404 response is sent back
 
 
