@@ -32,4 +32,22 @@
       //Here we would send back the moods array in response
    });
    ```
+## Sending a Response
+* Express servers send responses using **.send()** on the response object
+* **.send()** takes any input and includes it in the response body
+
+   ```
+   const monsters = [
+      {type: 'werewolf'},
+      {type: 'hydra'},
+      {type: 'chupacabra'}
+   ];
+
+   app.get('/monsters', (req, res, next) => {
+      res.send(monsters);
+   });
+   ```
+* Express will call the callback and send back an array of monsters
+* **.json()** can be used to explicitly send JSON-formatted responses
+
 
