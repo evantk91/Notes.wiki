@@ -16,3 +16,20 @@
       console.log(`Server is listening on port ${PORT}`);
    });
    ```
+## Registering Routes
+* routes define the control flow for requests based on the request path and HTTP verb
+* HTTP verb is always included in the request
+* Express uses **app.get()** to register routes to match GET requests
+* Express routes usually take in a path and a callback to handle the request and send a response
+
+   ```
+   const moods = [
+      { mood: 'excited about express!'},
+      { mood: 'route-tastic!' }
+   ];
+
+   app.get('/moods', (req, res, next) => {
+      //Here we would send back the moods array in response
+   });
+   ```
+
