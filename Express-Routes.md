@@ -53,5 +53,24 @@
 * Express will search through any registered routes in order and try to match the API endpoint
 * the first match is used and its callback will be executed
 * if there are no matching routes or the server does not send a response from any matched routes, a 404 response is sent back
+## Route Parameters
+* route parameters act as wildcards matching any text at that path segment
+* Express parses any parameters, extracts their actual values, and attaches them as an object to the request object, **req.params**
+   
+   ```
+   const monsters = {
+      hydra: { height: 3, age: 4 },
+      dragon: { height: 200, age: 350 },
+   }
+
+   app.get('/monsters/:name', (req, res, next) => {
+      console.log(req.params); 
+      res.send(monsters[req.params.name]);
+   });
+   ```
+* route is defined with a **route parameter**, :name 
+* when a GET request arrives, the callback is executed and the value is saved in **req.params**
+* the appropriate monster is retrieved and sent back to the client using **req.params.name**
+
 
 
