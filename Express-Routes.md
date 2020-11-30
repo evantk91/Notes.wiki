@@ -93,6 +93,30 @@
    });
    ```
 * if the **req.params.name** does not match anything in the inventory, the status code is set and the response is sent
+## Using Queries
+* more information can be passed in the request path
+* **Query strings** appear at the end of the path
+* **Query strings** are parsed into a JavaScript object and attached to the request body as the value of **req.query**
+* key-value pairs are separated by &
 
+   ```
+   /monsters/1?name=chimera&age=1
+   ```
+* The following PUT requests updates the monster when the above request arrives
+
+   ```
+   const monsters = {
+      '1': {
+         name: 'cerberus',
+         age: '4'
+      }
+   };
+
+   app.put('/monsters/:id', (req, res, next) => {
+      const monsterUpdates = req.query;
+      monsters[req.params.id] = monsterUpdates;
+      res.send(monsters[req.params.id];
+   });
+   ```
 
 
