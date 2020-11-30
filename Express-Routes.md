@@ -118,5 +118,34 @@
       res.send(monsters[req.params.id];
    });
    ```
+## Creating and Deleting
+* for creating, paths do not end in a route parameter, but rather the type of resource
+* HTTP status code for newly created resource is typically 201
+
+   ```
+   app.post('/expressions', (req, res, next) => {
+      const receivedExpression = createElement('expression', req.query);
+      if(receivedExpression) {
+         expressions.push(receivedExpression);
+         res.status(201).send(receivedExpression);
+      } else {
+         res.status(400).send();
+      }
+   });
+   ```
+* for deleting, the path usually ends with the route parameter
+* HTTP status code is typically 204 to indicate deletion occurs without error
+
+   ```
+    app.delete('/expressions/:id', (req, res, next) => {
+      const expressionIdx = getIndexById(req.params.id, expressions);
+      if(expressionIdx) {
+         expressions.splice(expressionIdx, 1);
+         res.status(204).send();
+      } else {
+         res.status(404).send();
+      }
+   });
+   ```
 
 
