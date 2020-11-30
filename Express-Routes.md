@@ -72,6 +72,27 @@
 * route is defined with a **route parameter**, :name 
 * when a GET request arrives, the callback is executed and the value is saved in **req.params**
 * the appropriate monster is retrieved and sent back to the client using **req.params.name**
+## Setting Status Codes
+* **.status()** allows us to set the status code and other methods like **.send()** can be chained
+
+   ```
+   const monsterStoreInventory = {
+      fenrir: 4,
+      banshees: 1,
+      jerseyDevils: 4,
+      krakens: 3
+   };
+
+   app.get('/monsters-inventory/:name', (req, res, next) => {
+      const monsterInventory = monsterStoreInventory[req.params.name];
+      if(monsterInventory) {
+         res.send(monsterInventory);
+      } else {
+         res.status(404).send('Monster not found');
+      }
+   });
+   ```
+* if the **req.params.name** does not match anything in the inventory, the status code is set and the response is sent
 
 
 
