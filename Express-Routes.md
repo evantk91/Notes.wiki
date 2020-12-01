@@ -147,5 +147,42 @@
       }
    });
    ```
+## Express Router
+* Files become long and cumbersome
+* Express **Routers** are mini versions of Express applications - providing functionality for handling route matching, requests, and sending responses
+* To create an instance, we invoke .Router() on the top level import
+
+   ```
+   const monstersRouter = express.Router();
+   ```
+* To use, we mount it at a certain path and pass in the router as the second argument
+
+   ```
+   app.use('/monsters', monstersRouter);
+
+   monstersRouter.get('/:id', (req, res, next) => {
+      ...
+   });
+   ```
+* generally, we keep each router in its own file and import them into the main application
+
+   ```
+   const express = const require('express');
+   const monstersRouter = express.Router();
+
+   monstersRouter.get('/:id', (req, res, next) => {
+      ...
+   });
+
+   module.exports = monstersRouter;
+   ```
+   ```
+   const express = require('express');
+   const app = express();
+   const monstersRouter = require('./monsters.js');
+
+   app.use('/monsters', monstersRouter);
+   ```
+
 
 
