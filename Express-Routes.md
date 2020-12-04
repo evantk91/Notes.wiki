@@ -167,7 +167,7 @@
 * generally, we keep each router in its own file and import them into the main application
 
    ```
-   const express = const require('express');
+   const express = require('express');
    const monstersRouter = express.Router();
 
    monstersRouter.get('/:id', (req, res, next) => {
