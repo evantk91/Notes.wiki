@@ -45,6 +45,7 @@
       res.status(200).send();
    });
    ```
+* Note: next() is useful as a way to control flow. This is why it needs to be selectively included. We dont always necessarily want to pass control to the next middleware.
 ## Express Routes as Middleware
 * Express routes are middleware
 * routes are middleware functions that handle requests and response objects
