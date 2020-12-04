@@ -14,6 +14,34 @@
    app.use((req, res, next) => {
       console.log('Request received');
    });
-   ``` 
+   ```
+* we can use app.use() to log the HTTP request is received. req.method is always equal to the HTTP verb.
+
+   ```
+   app.use(() => {
+      console.log(`${req.method} Request Received`);
+   })
+   ```
 * Express is composed primarily of these middleware functions
 * middleware performs routing for each separate endpoint and application logic
+## Next
+* express middleware is given three parameter: req, res, next
+* calling next() passes control to the next middleware
+* without calling next(), the first route matching the path is called and execution stops
+
+   ```
+   app.use((req, res, next) => {
+      console.log("A sorcerer approaches!");
+      next();
+   });
+
+   app.get('/magic/:spellname', (req, res, next) => {
+      console.log('The sorcerer is casting a spell!');
+      next();
+   });
+
+   app.get('/magic/:spellname', () => {
+      console.log(`The sorcerer has cast ${req.params.spellname}`);
+      res.status(200).send();
+   });
+   ```
