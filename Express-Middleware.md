@@ -65,6 +65,7 @@
      next();
   });
   ```
+* Note: app.use() can be given an _array_ of paths
 
 
 
