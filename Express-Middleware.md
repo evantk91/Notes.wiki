@@ -49,3 +49,21 @@
 * Express routes are middleware
 * routes are middleware functions that handle requests and response objects
 * routes also have the option of sending a response and status code and closing the connection
+## Usage of app.use()
+* The app.use() function signature is
+
+   ```
+   app.use([path,] callback [, callback...])
+   ```
+* It can be given an optional path parameter as its first argument
+* Middleware can now be written for a _specific path_
+
+  ```
+  app.use('/sorcerer', (req, res, next) => {
+     console.log('User has hit endpoint /sorcerer');
+     next();
+  });
+  ```
+
+
+
