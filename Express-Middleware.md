@@ -45,3 +45,7 @@
       res.status(200).send();
    });
    ```
+## Express Routes as Middleware
+* Express routes are middleware
+* routes are middleware functions that handle requests and response objects
+* routes also have the option of sending a response and status code and closing the connection
