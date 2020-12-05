@@ -66,6 +66,26 @@
   });
   ```
 * Note: app.use() can be given an _array_ of paths
+## Middleware Stacks
+* middleware is just a function with a specific signature, (req, res, next)
+* functions can be defined and used as middleware such as follows:
 
+   ```
+   const logging = (req, res, next) => {
+      console.log(req);
+      next();
+   };
+
+   app.use(logging);
+   ```
+* we can introduce logging to all paths or specific routes
+* middleware can also take multiple callbacks as parameters
+
+   ```
+   app.get('/spells/:id', authenticate, validateData, updateSpell)
+   ```
+   
+
+  
 
 
