@@ -134,3 +134,6 @@
       }
    });
    ```
+* The code above intercepts any request to a route handler with the :spellId parameter
+* id is passed in as an argument to the callback
+* if the spell exists, it is attached to the request object. If it is not found, we pass the error to the following middleware.
