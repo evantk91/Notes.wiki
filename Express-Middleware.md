@@ -84,8 +84,32 @@
    ```
    app.get('/spells/:id', authenticate, validateData, updateSpell)
    ```
-   
+## Open-Source Middleware
+* If we find a solution we don't need to write, it allows us to work faster and more intelligently
+* Express, for example, allows us to build a server quickly using carefully documented code
+* importing packages allows us to perform tasks that would take a lot of research to implement
+## Error Handling
+* When an error is thrown, we want to be able to communicate that there was a problem to the user
+* Error handling needs to be the last in the file
 
+   ```
+   app.use((err, req, res, next) => {
+      console.error(err.stack);
+      res.send(500).send('Something broke!');
+   })
+   ```
+* We can invoke the error handler by passing an error object as an argument to **next()**
+* When called with an error as the first argument, it will call any applicable error handler
   
-
+   ```
+   app.use('/beans/:beanName', (req, res, next) => {
+      const beanName = req.params.beanName;
+      if (!jellybeanBag[beanName]) {
+         const error = new Error('Bean with that name does not exist')
+         error.status = 404;
+         return next(error);
+      }
+      ...
+   });
+   ```
 
