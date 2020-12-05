@@ -112,4 +112,25 @@
       ...
    });
    ```
+## Route Parameters
+* In route parameters, we end up duplicating code that appears in multiple routes
+* route.param() can be used to perform the necessary lookup and attach it to the req object for subsequent middleware
 
+   ```
+   app.param('spellId', () => {
+      let spellId = Number(id);
+      try {
+         const found = spellBook.find((spell) => {
+            return spellId === spell.id;
+         })
+         if (found) {
+            req.spell = found;
+            next();
+         } else {
+            next(new Error('Your magic spell was not found in any of our tomes'))
+         };
+      } catch (err) {
+         next(err);
+      }
+   });
+   ```
