@@ -114,7 +114,7 @@
    ```
 ## Route Parameters
 * In route parameters, we end up duplicating code that appears in multiple routes
-* route.param() can be used to perform the necessary lookup and attach it to the req object for subsequent middleware
+* **route.param()** can be used to perform the necessary lookup and attach it to the req object for subsequent middleware
 
    ```
    app.param('spellId', () => {
