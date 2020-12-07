@@ -140,7 +140,7 @@
 ## Merge Parameters
 * when we are building web endpoints, we might access some property of a complex object
 * we can invoke a router within another router
-* we pass a special configuration object when defining the router
+* we pass a _special configuration object_ when defining the router
 
    ```
    const sorcererRouter = express.Router();
@@ -165,3 +165,7 @@
 
    app.use('/sorcerer', sorcererRouter);
    ```
+* two endpoints: /sorcerer and /sorcerer/:sorcererId/familiars
+* familiars are nested into the sorcerer endpoint - indicating sorcerer has many familiars
+* the object passed when creating the familiarRouter tells Express that the familiarRouter should have access to parents passed into parent router
+* we then tell express that the path for familiarRouter is the same as sorcererRouter with the additional path
