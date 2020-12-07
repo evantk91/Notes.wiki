@@ -137,3 +137,31 @@
 * The code above intercepts any request to a route handler with the :spellId parameter
 * id is passed in as an argument to the callback
 * if the spell exists, it is attached to the request object. If it is not found, we pass the error to the following middleware.
+## Merge Parameters
+* when we are building web endpoints, we might access some property of a complex object
+* we can invoke a router within another router
+* we pass a special configuration object when defining the router
+
+   ```
+   const sorcererRouter = express.Router();
+   const familiarRouter = express.Router({mergeParams: true});
+
+   sorcererRouter.use('/:sorcererId/familiars', familiarRouter);
+
+   sorcererRouter.get('/', (req, res, next) => {
+      res.status(200).send(Sorcerers);
+      next();
+   });
+
+   sorcererRouter.param('sorcererId', (req, res, next, id) => {
+      const sorcerer = getSorcererById(id);
+      req.sorcerer = sorcerer;
+      next(); 
+   });
+
+   familiarRouter.get('/', (req, res, next) => {
+      res.status(200).send(`Sorcerer ${req.sorcerer} has familiars ${getFamiliars(sorcerer)}`);
+   })
+
+   app.use('/sorcerer', sorcererRouter);
+   ```
