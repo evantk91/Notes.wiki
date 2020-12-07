@@ -165,7 +165,7 @@
 
    app.use('/sorcerer', sorcererRouter);
    ```
-* two endpoints: /sorcerer and /sorcerer/:sorcererId/familiars
+* two endpoints: **/sorcerer** and **/sorcerer/:sorcererId/familiars**
 * familiars are nested into the sorcerer endpoint - indicating sorcerer has many familiars
 * the object passed when creating the familiarRouter tells Express that the familiarRouter should have access to parents passed into parent router
 * we then tell express that the path for familiarRouter is the same as sorcererRouter with the additional path
