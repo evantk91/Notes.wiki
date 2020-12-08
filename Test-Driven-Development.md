@@ -6,6 +6,7 @@
   * If it does not behave as intended, at least one test should fail. fix code and return to running tests.
 * tests can provide both human-readable text and machine-executable code to serve as documentation
 * tests indicate quickly if old features **regressed** after every change
+
 ## Introduction to Mocha
 * developers use test frameworks to organize and automate tests that provide useful feedback when errors occur
 * install mocha:
