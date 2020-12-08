@@ -6,7 +6,17 @@
   * If it does not behave as intended, at least one test should fail. fix code and return to running tests.
 * tests can provide both human-readable text and machine-executable code to serve as documentation
 * tests indicate quickly if old features **regressed** after every change
-
+## Introduction to Unit Testing
+* tests document the core functionality of the code and makes sure new features do not introduce breaking changes
+* comprehensive tests enable engineers to confidently change or add to existing code while knowing that their changes have not broken other features
+* **unit testing** - testing small, independent units of code
+* **test suite** - collection of tests all relating to a single functionality or behavior
+* **unit test** - a single description about a desired behavior of code that either passes or fails
+* independence of test cases is a key principle in unit testing as it allows errors to be pinpointed more specifically
+* Assertion:
+   * every assertion must be met in order for a test case to pass
+   * Chai is an assertion library often used with Mocha
+      * provides functions and methods that help you compare the output of a certain test with its expected value
 ## Introduction to Mocha
 * developers use test frameworks to organize and automate tests that provide useful feedback when errors occur
 * install mocha:
