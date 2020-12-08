@@ -26,16 +26,16 @@
    * a **preflight** request is made before the origin request (PUT, DELETE, CONNECT, OPTIONS, TRACE, PATCH)
       * uses the options headerdetermine whether or not the original request is safe
       * if the servers specifies the request is safe, the original request is allowed
-* implementing CORS in JavaScript
-   * in Node, you can use setHeader()
+## Implementing CORS in JavaScript
+* in Node, you can use setHeader()
       
-      ```
-      response.setHeader('Content-Type', 'text/html');
-      ```
-   * in Express we can use the CORS middleware
+   ```
+   response.setHeader('Content-Type', 'text/html');
+   ```
+* in Express we can use the CORS middleware
 
-      ```
-      const cors = require('cors');
+   ```
+   const cors = require('cors');
 
-      app.use(cors());
-      ```
+   app.use(cors());
+   ```
