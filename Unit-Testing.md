@@ -13,10 +13,19 @@
 * **test suite** - collection of tests all relating to a single functionality or behavior
 * **unit test** - a single description about a desired behavior of code that either passes or fails
 * independence of test cases is a key principle in unit testing as it allows errors to be pinpointed more specifically
-* Assertion:
+* **Assertion**
    * every assertion must be met in order for a test case to pass
-   * Chai is an assertion library often used with Mocha
+   * **Chai** is an assertion library often used with Mocha
       * provides functions and methods that help you compare the output of a certain test with its expected value
+## Reading Tests
+* Test suites are grouped together under **describe** blocks
+   * describe takes a string and a callback
+   * string describes the main functionality being tested
+   * callback contains all the tests
+* **afterEach** function is called right after all tests are run to reset between tests
+   * it is important for tests to generally start from a clean slate
+* Each **it** block describes a more particular behavior to test
+* Each it block includes multiple assertions to test
 ## Introduction to Mocha
 * developers use test frameworks to organize and automate tests that provide useful feedback when errors occur
 * install mocha:
