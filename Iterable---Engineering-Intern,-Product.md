@@ -10,6 +10,16 @@
 * growth systems that powered Twitter's early success
 * momentum grows daily
 * recognized as one of the best places to work in SF and Denver
+## Company Culture
+* key moments defining Iterable:
+   * enriching relationships between consumers and brands
+   * empowering marketers who create experiences
+   * unite a team of people capable of bringing such a vision to life
+* Our Mission:
+   * **"Iterable connects people with products that bring them joy."**
+   * Authenticity, connection and joy - key components of a _memorable experience_
+   * enabling marketers to put forth their _authentic selves_ and build meaningful customer relationships
+   * joy of knowing that the brands they trust understand them
 ## Core Values
 * Trust
 * Growth
@@ -17,15 +27,16 @@
 * Humility
 * Balance
 ## The Team
-* opportunity to have full deploy access and push code into production
+* opportunity to have **full deploy access** and **push code into production**
 * small intern class - dedicated mentor
-* deeply value autonomy
+* deeply value **autonomy**
 * freedom to find a project that interests you
 ## How you will contribute
 * solve technical problems
-* work collaboratively with cross-functional teams to plan and execute on your project
+* work **collaboratively with cross-functional teams** to plan and execute on your project
 * perform code optimization, cleanup, and reorganization
 * make services robust and scalable
+* gain experience in at least one programming language and switch between multiple languages
 * you may work on:
    * high performance large-scale data processing
    * query compilation and optimization
