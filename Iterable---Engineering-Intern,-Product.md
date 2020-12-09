@@ -30,12 +30,13 @@
    * we act with integrity
    * operate as reliable sources of expertise for our clients, partners and those who rely on us to meet 
    their goals 
-* **Growth**
+* **Growth Mindset**
    * proactively look for areas to improve ourselves and our work even as challenges or plateaus inevitably 
    arise
-* Mindset
-* Humility
-* Balance
+* **Balance**
+   * we are human and encourage health, happiness and the presence of energized focus and flow in both our professional and personal lives
+* **Humility**
+   * we practice self-improvement, empathy toward others and own up to mistakes to build accountability and strengthen relationships
 ## The Team
 * opportunity to have **full deploy access** and **push code into production**
 * small intern class - dedicated mentor
