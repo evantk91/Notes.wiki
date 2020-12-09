@@ -31,8 +31,8 @@
    * operate as reliable sources of expertise for our clients, partners and those who rely on us to meet 
    their goals 
 * **Growth Mindset**
-   * proactively look for areas to improve ourselves and our work even as challenges or plateaus inevitably 
-   arise
+   * proactively look for areas to improve ourselves and our work _even as challenges or plateaus inevitably _
+   _arise_
 * **Balance**
    * we are human and encourage health, happiness and the presence of energized focus and flow in both our professional and personal lives
 * **Humility**
