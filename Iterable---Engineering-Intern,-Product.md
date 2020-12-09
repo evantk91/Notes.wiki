@@ -20,9 +20,19 @@
    * Authenticity, connection and joy - key components of a _memorable experience_
    * enabling marketers to put forth their _authentic selves_ and build meaningful customer relationships
    * joy of knowing that the brands they trust understand them
+* Leadership
+   * Justin Zhu - Co-Founder & CEO
+   * Andrew Boni - Co-Founder
+   * Bella Stepanova - VP of Product
+   * Bill Press - SVP of Engineering
 ## Core Values
-* Trust
-* Growth
+* **Trust**
+   * we act with integrity
+   * operate as reliable sources of expertise for our clients, partners and those who rely on us to meet 
+   their goals 
+* **Growth**
+   * proactively look for areas to improve ourselves and our work even as challenges or plateaus inevitably 
+   arise
 * Mindset
 * Humility
 * Balance
