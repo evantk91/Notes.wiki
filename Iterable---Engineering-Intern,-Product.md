@@ -10,7 +10,7 @@
 * growth systems that powered Twitter's early success
 * momentum grows daily
 * recognized as one of the best places to work in SF and Denver
-## Company Culture
+## Company Values
 * key moments defining Iterable:
    * enriching relationships between consumers and brands
    * empowering marketers who create experiences
@@ -37,6 +37,18 @@
    * we are human and encourage health, happiness and the presence of energized focus and flow in both our professional and personal lives
 * **Humility**
    * we practice self-improvement, empathy toward others and own up to mistakes to build accountability and strengthen relationships
+## Company Culture
+* Affinity groups - employee created and managed groups of people sharing a common purpose, community or interest (Women's Network, Black at It, Remote Employees, Mixed Identities, Zenit, Pride)
+* Chariterable Volunteer Program - embodies core values and supports employee growth by prioritizing community involvement 
+* Recruiting process:
+   * we pledge responsiveness, transparency and empathy
+   * discovering who you are - eager to learn more about you, your experience and the skills you bring to a new opportunity
+   * welcoming a diversity of backgrounds, beliefs and perspectives and staying true to our company values
+* How we interview:
+   * every candidate's competencies are objectively evaluated
+   * we want you to meet with a variety of people from different teams, and get a sense of what its like to work together
+      * we love conversation and at the end of ours we want to ensure no stone is left unturned
+   * **values based interviewing** - please let us know if we can provide any considerations during your interview that will enable you to be your most confident self 
 ## The Team
 * opportunity to have **full deploy access** and **push code into production**
 * small intern class - dedicated mentor
