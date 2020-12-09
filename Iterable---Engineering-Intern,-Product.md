@@ -1,12 +1,15 @@
 ## Overview
 * growth marketing platform
-   * maximizes lifetime value
-   * enables brands to create, execute, and optimize campaigns to power world-class customer engagement
-   * integrated cross channel solution
+   * _maximizes lifetime value_
+   * enables brands to create, execute, and optimize campaigns to power world-class **customer engagement**
+   * unparalleled **data flexibility**
+   * integrated **cross-channel** solution
        * built for marketers
        * trusted by engineers
        * designed with intelligence
 * growth systems that powered Twitter's early success
+* momentum grows daily
+* recognized as one of the best places to work in SF and Denver
 ## Core Values
 * Trust
 * Growth
