@@ -66,4 +66,13 @@
    * Software-as-a-Service platform
    * User Interface (JS/HTML/CSS)
    * Software frameworks for stability and performance testing
-
+## Takeaways from Tech Crunch article
+* trend in marketing tech revolves around building "marketing clouds"
+* focus is on remaining independent and turning profitable
+* iterable is founded from a technical background
+* Zhu identified the gap between the amount of user data and how it is not used well to grow business
+   * most companies do not execute growth marketing effectively
+   * the challenge today is marketing is publicly seen as the "bad guy"
+   * the idea is to give a platform to iterate and try out lots of different approaches across different platforms
+      * leveraging existing data or data obtained to build out relationships and engagement  
+* Upwards of 7,000 companies in the wider space of marketing technology
