@@ -23,3 +23,23 @@
    * end to end support for the entire customer experience suite
 * Bring Your Own Device (BYOD) with Managed WiFi and Fiber Internet
    * cloud platforms can significantly improve your business, we provide the pathway to keep them moving at light speed
+## Aspen Enhanced Care
+* collaborative support for contact center cloud services
+* ongoing contact center-centric support and guidance
+* end-to-end customer contact center environment
+* single point of support across an entire cloud contact center solution
+* What is included:
+   * Ticket Management:
+      * open tickers over email so the best available resource can respond over the right channel (
+   * Quarterly Business Reviews:
+      * Determine performance to desired outcomes including evaluating status of any open issues
+   * Best Practice Reviews:
+      * Collaborative guidance on how the applications are being used with recommendations
+   * Collaborative Guidance:
+      * developing resources is a challenge, our team will work with customers to guide and train over the shoulder
+   * Moves / Adds / Changes
+      * change requests as needed to supplement a customers existing team for users, scripts, and prompt management
+   * Real-time Voice Quality Monitoring:
+      * Monitoring, notifications, and visualization of browser based voice communications
+
+   
