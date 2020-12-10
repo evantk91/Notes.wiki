@@ -41,5 +41,11 @@
       * change requests as needed to supplement a customers existing team for users, scripts, and prompt management
    * Real-time Voice Quality Monitoring:
       * Monitoring, notifications, and visualization of browser based voice communications
-
+## AWS Lambda
+* serverless compute service
+   * lets you run code without provisioning or managing servers, creating workload-aware cluster scaling logic, maintaining event integrations or managing runtimes
+   * run code for virtually any type of application or backend service with zero administration
+   * automatically and precisely allocates compute execution power and runs your code based on the incoming request or event for any scale of traffic
+   * set up your code to automatically trigger from 140 AWS services
+   * you can write Lambda functions in your favorite language and use both serverless and container tools
    
