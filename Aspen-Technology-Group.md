@@ -15,3 +15,11 @@
    * ongoing operational plan
    * provide a single point of contact for support and guidance
    * support staff will provide support, guidance, and regular health checks
+
+* Expert Guidance for CRM and Contact Center Platforms
+   * consulting services to improve both customer and user experience to better serve your customers
+* Cloud Migration and Deployment Services including Ongoing Support Care for Contact Center
+   * keep your business connected and moving wherever the team is located
+   * end to end support for the entire customer experience suite
+* Bring Your Own Device (BYOD) with Managed WiFi and Fiber Internet
+   * cloud platforms can significantly improve your business, we provide the pathway to keep them moving at light speed
