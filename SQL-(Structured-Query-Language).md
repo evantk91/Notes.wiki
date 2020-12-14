@@ -11,3 +11,17 @@
    * does not offer the same functionality as other database systems
    * does not validate data types
 * SQLite is used worldwide for testing, development and any other scenario where it makes sense for the database to be on the same disk as the application code
+## Node-SQLite
+* managing a SQlite database from within JavaScript
+* we are going to access a SQLite database
+* a package will allow us to open the channels of communication with our SQLite database
+
+   ```
+   const sqlite3 = require('sqlite3');
+   ```
+* this gives us a JavaScript object that we can interact with via methods
+* we can open up a new database
+  
+   ```
+   const db = new sqlite3.Database('./db.sqlite');
+   ```
