@@ -25,3 +25,11 @@
    ```
    const db = new sqlite3.Database('./db.sqlite');
    ```
+* Lets run a query - request for information from the database
+* The db.all() is used to perform the query
+
+   ```
+   db.all("SELECT * FROM Dog WHERE breed='Corgi'", (error, rows) => {
+      printQueryResults(rows);
+   });
+   ```
