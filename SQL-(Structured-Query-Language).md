@@ -41,8 +41,8 @@
    })
    ```
 * **Placeholders** - part of a SQL query that we want to be interpolated with a variable's contents
-* We want the value of the variable to be placed within the SQL query
-* we do not need to know precisely the data we are searching for at the time of writing the query
+   * We want the value of the variable to be placed within the SQL query
+   * we do not need to know precisely the data we are searching for at the time of writing the query
 
    ```
    const furlength1 = "short";
@@ -61,5 +61,64 @@
             printQueryResults(rows);
          }   
       );
+   });
+   ```
+* **db.run()** is used to run SQL commands that do not return rows
+   * db.run() may attach properties to the this keyword within the scope of the callback
+   * for example, when INSERTing a row, a callback to db.run() will be able to access **this.lastID **
+
+   ```
+   db.run('INSERT INTO TemperatureData (location, year) VALUES ($location, $year)', {
+      $location: newRow.location,
+      $year: newRow.year
+   }, function(error) {
+      console.log(this.lastID);   
+   });
+   ```
+* Error handling
+   * we always pass the Error object as the first argument to the callback
+   * if the error occurs, we can handle it
+
+   ```
+   db.run('INSERT INTO TemperatureData (location, year, temp_avg) VALUES ($location, $year, $tempAvg)', {
+      $location: newRow.location,
+      $year: newRow.year,
+      $tempAvg: newRow.tempAvg
+   }, function(error) {
+      if(error) {
+         return console.log(error);
+      }
+      console.log(this.lastID);
+   });
+   ```
+* **db.each()** takes a query and a callback that it performs on each row returned from the query
+   * useful technique for transforming or updating rows
+   * useful for memory management
+   * optionally takes a second callback which is _called after all queries are completed_
+
+   ```
+   db.each('SELECT * FROM Dog WHERE breed = 'Labrador'', 
+      (error, row) => {
+         console.log(`${row.name} is a good dog`);
+      },
+      (error, numberOfRows) => {
+         console.log(`There were ${numberOfRows} good dogs`);   
+      }
+   });
+   ```
+* We can create a table using db.run()
+   * we can include DROP TABLE IF EXISTS so that we wont run into an error telling us the table already exists
+
+   ```
+   db.run('CREATE TABLE Average (id INTEGER PRIMARY KEY, year INTEGER NOT NULL, temperature REAL NOT NULL)', logNodeError);
+   averageTemperatureByYear.forEach(row => {
+      db.run('INSERT INTO Average (year, temperature) VALUES ($year, $temp)', {
+         $year: row.year,
+         $temp: row.temperature
+      }, err => {
+         if(err)  {
+            console.log(err);
+         }
+      })
    });
    ```
