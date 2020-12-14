@@ -40,3 +40,25 @@
       printQueryResults(row);
    })
    ```
+* **Placeholders** - part of a SQL query that we want to be interpolated with a variable's contents
+* We want the value of the variable to be placed within the SQL query
+
+   ```
+   const furlength1 = "short";
+   const furlength2 = "long";
+   const furColor1 = "brown";
+   const furColor2 = "grey";
+
+   const findDogByFlur = (length, color) => {
+      db.all(
+         "SELECT * FROM Dog WHERE fur_length = $furLength AND fur_color = $furColor", 
+         {
+            $furLength: length,
+            $furColor: color
+         },
+         (error, rows) => {
+            printQueryResults(rows);
+         }   
+      );
+   });
+   ```
