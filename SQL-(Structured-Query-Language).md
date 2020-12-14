@@ -26,10 +26,17 @@
    const db = new sqlite3.Database('./db.sqlite');
    ```
 * Lets run a query - request for information from the database
-* The db.all() is used to perform the query
+* **db.all()** is used to perform the query where all rows are selected
 
    ```
    db.all("SELECT * FROM Dog WHERE breed='Corgi'", (error, rows) => {
       printQueryResults(rows);
    });
+   ```
+* **db.get()** is used for retrieval of a single row. If multiple rows match the query, we only return a single result.
+
+   ```
+   db.get("SELECT * FROM Dog WHERE owner_name = 'Charlie'", (error, row) => {
+      printQueryResults(row);
+   })
    ```
