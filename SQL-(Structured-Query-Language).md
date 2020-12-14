@@ -42,6 +42,7 @@
    ```
 * **Placeholders** - part of a SQL query that we want to be interpolated with a variable's contents
 * We want the value of the variable to be placed within the SQL query
+* we do not need to know precisely the data we are searching for at the time of writing the query
 
    ```
    const furlength1 = "short";
