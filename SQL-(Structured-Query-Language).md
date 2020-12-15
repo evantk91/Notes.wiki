@@ -106,7 +106,7 @@
       }
    });
    ```
-* We can create a table using db.run()
+* We can create a table using **db.run()**
    * we can include DROP TABLE IF EXISTS so that we wont run into an error telling us the table already exists
 
    ```
@@ -120,5 +120,15 @@
             console.log(err);
          }
       })
+   });
+   ```
+* the above code triggers errors since the data is being inserted into a table that doesn't exist yet
+* if we want items to happen chronologically, we can use a db.serialize():
+
+   ```
+   db.serialize(() => {
+      db.run('DROP TABLE Dog');
+      db.run('CREATE TABLE Dog');
+      db.run('INSERT INTO Dog (breed, name, owner) VALUES ('Dachshund', 'Spike', 'Elizabeth')');
    });
    ```
