@@ -123,7 +123,7 @@
    });
    ```
 * the above code triggers errors since the data is being inserted into a table that doesn't exist yet
-* if we want items to happen chronologically, we can use a db.serialize():
+* if we want items to happen chronologically, we can use a **db.serialize()**:
 
    ```
    db.serialize(() => {
