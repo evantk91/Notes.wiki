@@ -3,7 +3,7 @@
 * avoids decision paralysis that can slow development, lead to extended deadlines, and incomplete implementation
 ## Red, Green, Refactor
 * Test Driven Development - process of writing test before implementation
-* red, green, refactor
+* Red, Green, Refactor
    * write test before implementation exists you start in "red"
    * write the minimum implementation code to get your test to pass
    * once in green, consider whether implementation is best or most efficient, refactor code with confidence that code works
