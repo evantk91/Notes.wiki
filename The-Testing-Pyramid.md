@@ -23,3 +23,4 @@
       * exercise a smaller portion of the stack
       * most specific feedback
       * lowest level of confidence
+* it is important to think critically about the tests you write at each layer
