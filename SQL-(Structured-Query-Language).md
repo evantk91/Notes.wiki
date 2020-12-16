@@ -65,7 +65,7 @@
    ```
 * **db.run()** is used to run SQL commands that do not return rows
    * db.run() may attach properties to the this keyword within the scope of the callback
-   * for example, when INSERTing a row, a callback to db.run() will be able to access **this.lastID **
+   * for example, when INSERTing a row, a callback to db.run() will be able to access **this.lastID**
 
    ```
    db.run('INSERT INTO TemperatureData (location, year) VALUES ($location, $year)', {
