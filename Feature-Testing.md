@@ -16,31 +16,78 @@
    * **browser** is provided by Webdriver I/O - we can simulate a user interacting with our website
    * **browser.url** navigates to the URL passed in as an argument 
 
-   ```
-   describe('Poetry web app', () => {
-      describe('user visits root', () => {
-         it('page starts blank', () => {
-            browser.url('/');
-         })
+      ```
+      describe('Poetry web app', () => {
+         describe('user visits root', () => {
+            it('page starts blank', () => {
+               browser.url('/');
+            })
+         });
       });
-   });
-   ```
+      ```
+
    * we need to verify behavior which in this case is that our app is in an empty state
    * we assert that the element containing poems is empty
 
-   ```
-   assert.equal(browser.getText('#poems'), '')
-   ```
+      ```
+      assert.equal(browser.getText('#poems'), '')
+      ```
+
    * **getText** from Webdriver I/O gets the text content from the DOM element
    * the feature test becomes:
 
+      ```
+      describe('Poetry web app', () => {
+         describe('user visits root', () => {
+            it('page starts blank', () => {
+               browser.url('/');
+               assert.equal(browser.getText('#poems'), '');
+            })
+         });
+      });
+      ```
+   * the implementation of the feature is then driven by the failing test
+   * we write just enough code to make the test pass
+## Feature Test II - Title and Text of Poem
+* We want to write a test to check if the application saves the title and text of a user's poem on submit
+* Functionality we want to test:
+   1. User enters text into a text input, the poem
+   2. User enters text into a second input, the title
+   3. User presses the submit button
+* We start off with the **describe** and **it** blocks as follows:
+
    ```
-   describe('Poetry web app', () => {
-      describe('user visits root', () => {
-         it('page starts blank', () => {
-            browser.url('/');
-            assert.equal(browser.getText('#poems'), '');
-         })
+   describe('demo poetry web app', () => {
+      it('saves the user poem and title', () => {
+         const title = 'Words Birth Worlds';
+         const poem = 'Our words are marvelous weapons with which we could behead the sun';
+      });
+   });
+   ```
+* we use **.setValue** method to send a sequence of keystrokes to an element based on an argument
+   * the first argument is the CSS selector that references an HTML element
+   * the second argument is the value you want to assign
+
+   ```
+   browser.setValue('input[id=title]', title);
+   browser.setValue('textarea[id=poem]', poem);
+   ```
+* we use .click method to mimic a user clicking on a submit button
+
+   ```
+   browser.click('input[type=submit]');
+   ```
+* the feature test becomes:
+
+   ```
+   describe('demo poetry web app', () => {
+      it('saves the user poem and title', () => {
+         const title = 'Words Birth Worlds';
+         const poem = 'Our words are marvelous weapons with which we could behead the sun';
+         browser.url('/');
+         browser.setValue('input[id=title]', title);
+         browser.setValue('textarea[id=poem]', poem);
+         browser.click('input[type=submit]');
       });
    });
    ```
