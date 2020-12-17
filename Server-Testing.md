@@ -32,3 +32,27 @@
       });
    });
    ```
+* We need a way to receive asynchronous responses from the server and then act on them
+* we can use the async/await construct
+* we can import the library **supertest**
+   * this library is specifically designed for testing server responses
+   * integrates with mocha and chai
+
+   ```
+   await request(app)
+      .get('/')
+      .send()
+   ```
+   * we chain any desired properties or inputs to the HTTP call
+   * use .send() to make the request
+* the following is an example server side test:
+
+   ```
+   describe('the homepage', () => {
+      it('returns the correct content', async () => {
+         const response = await request(app)
+            .get('/')
+            .send();
+      })
+   })
+   ```
