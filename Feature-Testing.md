@@ -91,3 +91,29 @@
       });
    });
    ```
+* we add assert statements to verify that the string includes substrings of the title and poem
+
+   ```
+   describe('demo poetry web app', () => {
+      it('saves the user poem and title', () => {
+         const title = 'Words Birth Worlds';
+         const poem = 'Our words are marvelous weapons with which we could behead the sun';
+         browser.url('/');
+         browser.setValue('input[id=title]', title);
+         browser.setValue('textarea[id=poem]', poem);
+         browser.click('input[type=submit]');
+
+         assert.include(browser.getText('#poems'), title);
+         assert.include(browser.getText('#poems'), author);
+      });
+   });
+   ```
+## Stepping down the TDD Pyramid
+* we implement changes to the HTML to include elements indicated
+* But, once the failure comes from the _verification_ phase, it usually means we are dealing with behavior not just the existence of elements
+## Conclusion
+* when developing a new feature, feature tests are where to start
+* often incorporate every layer of the application
+* using **webdriver I/O** and **mocha** we can exercise features the same way a user would
+* feedback is often in the terms of HTML
+* feature tests are slower and errors are difficult to interpret. The value is confidence that the software functions as expected.
