@@ -20,3 +20,15 @@
       }
       ```
    * takes in HTML response as a string and the desired selector and returns the text content of the element
+* An example of using the parseTextFromHTML is below:
+
+   ```
+   describe('HTML Tests', () => {
+      describe('#bar', () => {
+         it('should include the string "Hello"', () => {
+            const foo = '<html><div id="bar">Hello</div><div id="buzz">Hello</div></html>';
+            assert.include(parseTextFromHTML(foo, '#bar'), 'Hello');
+         })
+      });
+   });
+   ```
