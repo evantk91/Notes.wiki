@@ -1,1 +1,22 @@
 ## Introduction
+* used to test the server response only
+* "disconnect" the browser and interact directly with the server using requests
+* commonly used to test API responses including checking status codes and error messages
+## Testing HTML Responses
+* it is possible to use .include() to verify that the HTML response contains certain strings
+* this gets cumbersome to verify hierarchical relationships between elements
+* We can use the jsdom library to improve this type of assertion
+   * it allows us to select elements of the DOM and check relationships and content
+   * we can abstract the jsdom functionality as follows:
+
+      ```
+      const parseTextFromHTML = (htmlAsString, selector) => {
+         const selectedElement = jsdom(htmlAsString).querySelector(selector);
+         if(selectedElement !== null) {
+            return selectedElement.textContent;
+         } else {
+            throw new Error(`No element with selector ${selector} found in HTML string`);
+         }
+      }
+      ```
+   * takes in HTML response as a string and the desired selector and returns the text content of the element
