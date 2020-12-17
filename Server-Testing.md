@@ -61,3 +61,29 @@
 * As you develop an application, you may realize that you can replace feature tests or reduce them with equal coverage at a lower level
 * you should aim to pick a set of tests that give you the best combination of reliable, complete and fast tests
 * Server tests often provide feedback in terms of HTTP domain concepts
+* Status codes:
+   * ensure that the HTTP status codes are returned as expected
+   * we verify status codes using an assertion like follows:
+   
+      ```
+      assert.equal(response.status, 200);
+      ```
+   * using TDD, we expect the assertion to fail, we implement the behavior to pass, then refactor
+* Response Content:
+   * we are looking at HTML responses that are rendered by the front-end
+   * it is important to consider both the intended and unintended user behavior
+   * two categories:
+      * expected use cases of our application
+      * unexpected or invalid use of our application
+   * for example, you may receive the following response:
+
+      ```
+      response.text = '<div><div id="my-name">My Name</div></div>'
+      ```
+
+   * we can retrieve the content of #my-name and check it:
+
+      ```
+      assert.include(parseTextFromHTML(response.text, '#my-name'), "My Name");
+      ```
+   
