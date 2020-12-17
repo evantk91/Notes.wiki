@@ -104,7 +104,7 @@
          browser.click('input[type=submit]');
 
          assert.include(browser.getText('#poems'), title);
-         assert.include(browser.getText('#poems'), author);
+         assert.include(browser.getText('#poems'), poem);
       });
    });
    ```
