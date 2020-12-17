@@ -56,3 +56,8 @@
       })
    })
    ```
+## Server Testing Patterns
+* every test adds time to the testing cycle and can require maintenance if changes are made to the server behavior
+* As you develop an application, you may realize that you can replace feature tests or reduce them with equal coverage at a lower level
+* you should aim to pick a set of tests that give you the best combination of reliable, complete and fast tests
+* Server tests often provide feedback in terms of HTTP domain concepts
