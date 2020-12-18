@@ -149,4 +149,9 @@
          res.render('profile', {username});
       });
       ```
+## API Errors
+* users interact with the server in unexpected or disallowed ways
+* ensuring the app is designed to withstand these issues and that the error interactions are well bounded is important
+* often many "sad paths" to consider
+* testing these at the server level saves us from testing at a more intensive level
 
