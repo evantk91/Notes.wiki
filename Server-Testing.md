@@ -133,3 +133,20 @@
          res.send('<h1 id="welcome-message">Welcome ' + req.params.username + '!</h1>')
       });
       ```
+   * for larger projects, responding with inline HTML strings could be difficult to organize and maintain
+   * refactoring with a templating library like Handlebars separates the HTML from the JavaScript
+   * .render is used to create the view using the .handlebars file
+   * in profile.handlebars, we have
+   
+      ```
+      <h1 id="welcome-message">Welcome {{ username }}!</h1>
+      ```
+   * we can refactor the route as,
+
+      ```
+      router.get('/:username', (req, res) => {
+         const username = req.params.username;
+         res.render('profile', {username});
+      });
+      ```
+
