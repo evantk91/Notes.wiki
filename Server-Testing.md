@@ -112,3 +112,24 @@
       });
    });
    ```   
+## Refactoring
+* Once we have a set of passing assertions, we look for opportunities to refactor
+* What if we want to create a profile page
+   * We can hard code routes for each profile as follows:
+      
+      ```
+      router.get('/alice', (req, res) => {
+         res.send('<h1 id="welcome-message">Welcome alice!</h1>')
+      });
+
+      router.get('/bob', (req, res) => {
+         res.send('<h1 id="welcome-message">Welcome bob!</h1>')
+      });
+      ```
+   * we can rewrite these routes as
+
+      ```
+      router.get('/:username', (req, res) => {
+         res.send('<h1 id="welcome-message">Welcome ' + req.params.username + '!</h1>')
+      });
+      ```
