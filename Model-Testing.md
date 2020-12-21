@@ -56,3 +56,32 @@
          }
       })
       ```
+## Models
+   * a model maps to a collection in the MongoDB database
+   * Schema provide the definition for a model
+   * models are defined by passing a Schema instance into mongoose.model
+   
+      ```
+      mongoose.model(modelName, schema);
+      ```
+   * models represent documents which can be saved and retrieved from our database
+   * document creation and retrieval are handled by these models
+## Creating Documents
+   * models are classes with properties that we define in our schema
+   * we can create instances of the model and save them to the database using .create()
+
+      ```
+      const Poem = mongoose.model('Poem', poemSchema);
+
+      const poemProperties = {
+         title: "Rewrite Reality",
+         body: ["Re-imagine the consumption of the stagnant status quo",
+                "No matter how nice you dress",
+                "The emperor is still wearing no clothes"],
+         published: false
+      }
+      
+      runWithDatabase(async () => {
+         await Poem.create(poemProperties);
+      });
+      ```
