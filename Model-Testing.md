@@ -36,3 +36,23 @@
          published: Boolean
       })
       ```
+* Validators
+   * data validation is intended to provide guarantees about user input
+   * Mongoose has several built-in validators
+
+      ```
+      const poemSchema = new mongoose.Schema({
+         title: {
+            type: String,
+            required: true
+         },
+         body: {
+            type: [String],
+            required: true
+         },
+         published: {
+            type: Boolean,
+            required: true
+         }
+      })
+      ```
