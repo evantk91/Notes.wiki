@@ -24,3 +24,15 @@
       title: String
    });
    ```
+* path
+   * key-value pair in a schema
+   * defines the name and the type of field in a MongoDB document
+   * [] around a data type indicates an array
+
+      ```
+      const poemSchema = new mongoose.Schema({
+         title: String,
+         body: [String],
+         published: Boolean
+      })
+      ```
