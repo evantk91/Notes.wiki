@@ -187,3 +187,11 @@
       });
    });
    ```
+
+* the method can then be implemented as follows as a static method
+
+   ```
+   DinosaurSchema.statics.findByName = function(name, callback) {
+      return this.findOne({ name: name }, callback);
+   }
+   ```   
