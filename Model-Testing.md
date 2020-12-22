@@ -93,7 +93,9 @@
 * in the model file, we define the validator function and call it in the schema,
 
    ```
-   
+   const validator = function(args) {
+      return false;
+   }
 
    const DinosaurSchema = new Schema(
       {
