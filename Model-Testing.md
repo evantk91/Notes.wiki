@@ -156,3 +156,10 @@
       assert.isUndefined(dino.errors, 'model should be valid');
    });
    ```
+* we can rewrite the validator function as
+
+   ```
+   const validator = function(args) {
+      return value <= 10;
+   }
+   ```
