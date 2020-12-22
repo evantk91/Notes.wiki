@@ -35,5 +35,10 @@
       });
    });   
    ```
+* we get an error that directs us to define a name path in dinosaur.js
+
+   ```
+   const DinosaurSchema = new Schema({ name: String });
+   ```
 
    
