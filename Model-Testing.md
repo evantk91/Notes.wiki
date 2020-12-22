@@ -105,5 +105,25 @@
    runWithDatabase(async () => {
       Poem.create(manyPoems);
       let publishedPoems = await Poem.find({ published: true });
+   });
+   ```
+## Methods
+* Mongoose supports the creation of methods both on instances of documents and the model
+* .statics() adds static "class" methods to the model
+
+   ```
+   poemSchema.statics.firstAlphabetically = function(callback) {
+      return this.findOne({}).sort('title').exec(callback);
    }
    ```
+* the example above returns the document of the model that is alphabetically first
+* .methods() adds an instance method to documents
+
+   ```
+   poemSchema.methods.publish = function(callback) {
+      this.published = true;
+      return this.save()
+   }
+   ```
+* the example above acts on one documents and sets the published flag to true
+* .save() writes the JS object as a mongoDB document
