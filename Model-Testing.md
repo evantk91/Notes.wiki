@@ -108,3 +108,21 @@
       }
    );
    ```
+* The current code passes, but
+   * the validation error message is not useful
+   * the validation function will invalidate any count
+* Error messages can be defined in schema
+
+   ```
+   describe('#count', () => {
+      it('is invalid with 11', () => {
+         const dino = new Dinosaur({
+            name: 'T-rex',
+            count: 11,
+            risk: 'High'
+         })
+         dino.validateSync();
+         assert.strictEqual(dino.errors.count.message, 'Cannot hold more than 10 dinosaurs');
+      });
+   });
+   ```
