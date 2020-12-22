@@ -194,4 +194,29 @@
    DinosaurSchema.statics.findByName = function(name, callback) {
       return this.findOne({ name: name }, callback);
    }
-   ```   
+   ```
+* instance methods act on one instance of the model
+* For example, a method that increases the count of a dinosaur. We write a test for breed as follows
+
+   ```
+   describe('#breed', () => {
+      it('increases count by 1', () => {
+         const start = 3;
+         const end = 4;
+         const dino = new Dinosaur({
+            name: 'Stegosaurus',
+            count: start,
+            risk: 'Low'
+         })
+         dino.breed();
+         assert.strictEqual(dino.count, end);
+      });
+   });
+   ```    
+* the breed method is then implemented as an instance method as follows
+
+   ```
+   DinosaurSchema.methods.breed = function() {
+      this.count = this.count + 1;
+   };
+   ```
