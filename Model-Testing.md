@@ -40,5 +40,27 @@
    ```
    const DinosaurSchema = new Schema({ name: String });
    ```
+## Hooks
+* Recall some good TDD practices:
+   * make your tests expressive by writing them in four phases (setup, exercise, verify, cleanup)
+   * make your tests isolated with setup and teardown phases
+   * follow red, green, refactor
+* the setup can be written in a **beforeEach** hook provided by Mocha
+* before each test, we connect the database and drop any old data:
 
-   
+   ```
+   beforeEach(async () => {
+      await mongoose.connect(databaseUrl, options);
+      await mongoose.connection.db.dropDatabase();
+   })
+   ```
+
+* dropping the database before each test ensures that the test is isolated
+* the teardown can be written in a **afterEach** hook provided by Mocha
+* after each test, we disconnect from the database:
+
+   ```
+   afterEach(async () => {
+      await mongoose.disconnect();
+   })
+   ```
