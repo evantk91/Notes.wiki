@@ -64,3 +64,9 @@
       await mongoose.disconnect();
    })
    ```
+* we can refactor these functions as follows:
+
+   ```
+   beforeEach(connectAndDrop);
+   afterEach(disconnect);
+   ```
