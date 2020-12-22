@@ -163,3 +163,27 @@
       return value <= 10;
    }
    ```
+## Methods
+* Two types of methods
+   * static methods - operate on the collection of documents
+   * instance methods - called by an instance of a model
+* a server level error may direct you to drop down to the model level and write more tests
+* For example, find dinosaur by name can be tested at the model level as follows
+   
+   ```
+   describe('.findByName', () => {
+      it('returns the first match on name', async () => {
+         const fields = {
+            name: 'Pterodactyl',
+            count: 5,
+            risk: 'Low'
+         };
+         const dino = new Dinosaur(fields);
+         await dino.save();
+
+         const stored = await Dinosaur.findByName('Pterodactyl');
+
+         assert.include(stored, fields);
+      });
+   });
+   ```
