@@ -7,7 +7,33 @@
 * model tests should check if
    * model is defined
    * model has an associated path
+* The first test will cover this by creating an instance of the model with a name, then asserting that the name path can also be retrieved
+ 
+   ```
+   describe('Dinosaur', () => {
+      describe('#name', () => {
+         it('is a String', () => {
+            const dino = new Dinosaur();
+         });
+      });
+   });   
+   ```
+* Error code directs you to define a schema. In dinosaur.js, we define
 
    ```
-   
+   const DinosaurSchema = new Schema();
+   ``` 
+* let's modify the test to check the path.
+
    ```
+   describe('Dinosaur', () => {
+      describe('#name', () => {
+         it('is a String', () => {
+            const dino = new Dinosaur({ name: 'T-rex' });
+            assert.strictEqual(dino.name, 'T-rex');
+         });
+      });
+   });   
+   ```
+
+   
