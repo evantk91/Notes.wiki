@@ -85,3 +85,25 @@
          await Poem.create(poemProperties);
       });
       ```
+## Queries
+* We can query the database for documents that were saved
+* **.findOne()** returns a document matching the information passed
+
+   ```
+   runWithDatabase(async () => {
+      Poem.create(poemProperties)
+      
+      const poemMatch = await Poem.findOne({ title: 'Rewrite Reality' });
+
+      console.log(`Found poem: ${poemMatch.body}`);
+   });
+   ```
+
+* .find() returns all documents that match a specified criteria
+
+   ```
+   runWithDatabase(async () => {
+      Poem.create(manyPoems);
+      let publishedPoems = await Poem.find({ published: true });
+   }
+   ```
