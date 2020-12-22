@@ -126,3 +126,33 @@
       });
    });
    ```
+
+   ```
+   const validator = function(args) {
+      return false;
+   }
+
+   const DinosaurSchema = new Schema(
+      {
+         name: {type: String, required: true},
+         count: {
+            type: Number,
+            validate: [validator, 'Cannot hold more than 10 dinosaurs.']
+         },
+         risk: {type: String}
+      }
+   );
+   ```
+* We write an additional test to drive the implementation of the proper validation function
+
+   ```
+   it('is valid with 10', () => {
+      const dino = new Dinosaur({
+         name: 'Triceratops',
+         count: 10,
+         risk: 'Low'
+      });
+      dino.validateSync();
+      assert.isUndefined(dino.errors, 'model should be valid');
+   });
+   ```
