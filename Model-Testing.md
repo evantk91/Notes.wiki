@@ -70,3 +70,39 @@
    beforeEach(connectAndDrop);
    afterEach(disconnect);
    ```
+## Validation
+* models values can be validated
+* Mongoose has a custom validator function that receives the value to validate
+* we can test validation by
+   * creating an instance of the model with validators and executing the validations with validateSync
+   * any validation errors will be stored in [instance].errors.[path]
+
+   ```
+   describe('#count', () => {
+      it('is invalid with 11', () => {
+         const dino = new Dinosaur({
+            name: 'T-rex',
+            count: 11,
+            risk: 'High'
+         })
+         dino.validateSync();
+         assert.ok(dino.errors, 'model should have validation errors');
+      });
+   });
+   ```
+* in the model file, we define the validator function and call it in the schema,
+
+   ```
+   
+
+   const DinosaurSchema = new Schema(
+      {
+         name: {type: String, required: true},
+         count: {
+            type: Number,
+            validate: validator
+         },
+         risk: {type: String}
+      }
+   );
+   ```
