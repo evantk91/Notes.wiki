@@ -7,9 +7,9 @@
    * developer can write methods to create, read, update and delete information in the database
 ## Mongoose Collections and Documents
 * stores data in 'binary' JSON documents
-* similar in structure to JavaScript objects
+   * similar in structure to JavaScript objects
 * **MongoDB** stores documents in a collection
-* Mongo **collection** is like a table in a relational database
+   * Mongo **collection** is like a table in a relational database
    * each document is like a row in a spreadsheet
 ## Schemas
 * **Mongoose** is a JavaScript library that provides methods to interact with a MongoDB database
