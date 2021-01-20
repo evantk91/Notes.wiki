@@ -9,7 +9,8 @@
 * stores data in 'binary' JSON documents
 * similar in structure to JavaScript objects
 * **MongoDB** stores documents in a collection
-* Mongo **collection** is like a table in a relational database - each document is like a row in a spreadsheet
+* Mongo **collection** is like a table in a relational database
+   * each document is like a row in a spreadsheet
 ## Schemas
 * **Mongoose** is a JavaScript library that provides methods to interact with a MongoDB database
 * Mongoose translates JSON into BSON data in a MongoDB database
