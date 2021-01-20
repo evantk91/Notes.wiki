@@ -18,7 +18,7 @@
    * **schema** defines the shape of the documents
    * **model** maps to a mongoDB collection and its documents
 * Mongoose's schema sets the structure of the document dynamically
-* each key in the schema will define a property in our documents which will be cast to an associated SchemaType
+   * each key in the schema will define a property in our documents which will be cast to an associated SchemaType
 
    ```
    const poemSchema = new mongoose.Schema({
