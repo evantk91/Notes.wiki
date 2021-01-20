@@ -20,11 +20,12 @@
 * Mongoose's schema sets the structure of the document dynamically
    * each key in the schema will define a property in our documents which will be cast to an associated SchemaType
 
-   ```
-   const poemSchema = new mongoose.Schema({
-      title: String
-   });
-   ```
+      ```
+      const poemSchema = new mongoose.Schema({
+         title: String
+      });
+      ```
+
 * **path**
    * key-value pair in a schema
    * defines the name and the type of field in a MongoDB document
@@ -57,6 +58,7 @@
          }
       })
       ```
+
 ## Models
    * a model maps to a collection in the MongoDB database
    * Schema provide the definition for a model
