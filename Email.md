@@ -31,3 +31,13 @@
 * best-in-class, in-house deliverability team of experts who help maximize your email program's reach
 * implement strategic initiatives, tactical best practices
 * improve inbox placement and boost overall email ROI
+## In Summary
+* Static and Dynamic Audience Management
+   * confidently segment and tailor relations with customers even as audience grows
+   * easily update audiences in real-time as behaviors and attributes change
+* Email Reputation at Scale
+   * build and maintain a stellar email sending reputation with a dedicated IP
+   * best in-class deliverability
+* Templates your way
+   * design eye-catching emails and let your brand shine
+   * full creative control over creation experience
