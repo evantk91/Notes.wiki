@@ -30,3 +30,4 @@
 ## Maximize Email Deliverability
 * best-in-class, in-house deliverability team of experts who help maximize your email program's reach
 * implement strategic initiatives, tactical best practices
+* improve inbox placement and boost overall email ROI
