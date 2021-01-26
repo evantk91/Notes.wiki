@@ -19,3 +19,13 @@
 * small intern class with a dedicated mentor
 * deeply value **autonomy**
    * given the freedom to work with your mentor to find a project (or several) that interest you while providing value to the larger team
+## How you will make an impact
+* solve technical problems
+* Work collaboratively with cross-functional teams to plan and execute on your project
+* Perform code optimization, cleanup, and reorganization in an effort to make the services robust and scalable
+* You may work on:
+   * high performance large-scale data processing
+   * query compilation and optimization
+   * software-as-a-service platform
+   * user interface (JavaScript/HTML/CSS)
+   * software frameworks for stability and performance testing 
