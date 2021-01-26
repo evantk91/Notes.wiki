@@ -31,4 +31,4 @@
       * all analytics in one place to maximize success
       * custom reports and dashboards enable tracking and measuring of critical campaign metrics
 ## Feature Deep Dives
-* 
+* [Email](https://github.com/evantk91/Notes/wiki/Email)
