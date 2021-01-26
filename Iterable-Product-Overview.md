@@ -33,4 +33,4 @@
 ## Feature Deep Dives
 * [Email](https://github.com/evantk91/Notes/wiki/Email)
 * [Mobile](https://github.com/evantk91/Notes/wiki/Mobile)
-* 
+* [Catalog](https://github.com/evantk91/Notes/wiki/Catalog)
