@@ -16,3 +16,17 @@
 * Snippets eliminate the challenge of managing content consistency across campaigns
    * efficient way to create reusable content blocks
    * edit changes once and enable them everywhere
+## Get Interactive with AMP
+* support for Google AMP (Accelerated Mobile Pages)
+* allows you to send interactive, app-like messages that allow users to accomplish meaningful tasks
+* message experience is always responsive and real-time
+## Individualize Content with Catalog
+* catalog creates relevant content, offers, and product recommendations without support
+* marketer-friendly way to deliver highly personalized content experiences
+## Conduct Sophisticated Experiments
+* Quickly launch A/B and multivariate tests for any active campaign from a dashboard
+* see variant specific metrics or automatically apply winning elements to broader campaigns
+* test at each stage of the customer journey and optimize every workflow step
+## Maximize Email Deliverability
+* best-in-class, in-house deliverability team of experts who help maximize your email program's reach
+* implement strategic initiatives, tactical best practices
