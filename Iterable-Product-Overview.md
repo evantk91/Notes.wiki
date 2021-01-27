@@ -35,3 +35,4 @@
 * [Mobile](https://github.com/evantk91/Notes/wiki/Mobile)
 * [Catalog](https://github.com/evantk91/Notes/wiki/Catalog)
 * [Iterable AI](https://github.com/evantk91/Notes/wiki/Iterable-AI)
+* [Centralized Data](https://github.com/evantk91/Notes/wiki/Centralized-Data)
