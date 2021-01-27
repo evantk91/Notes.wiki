@@ -19,5 +19,8 @@
    * activation, nurture, and reactivation
    * each stage is marked by specific campaigns
    * proactively accommodate customer's changing needs
-
-  
+## Summary
+* continual testing
+* optimizing for higher engagement and a better customer experience
+* using strategies to attract customers based on highly personalized perferences
+* constantly collecting new data as you experiment with new strategies
