@@ -58,4 +58,4 @@
    * expression on the right side is evaluated then the result is stored in a new variable
    * the return statement of the function is then executed and the function is discarded from the call stack
 * when a new function is called, a new frame is created and placed at the top of the call stack
-
+* For recursive function calls, a new frame is created for each function calls until the base case is called
