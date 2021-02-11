@@ -41,3 +41,14 @@
       } 
    }
    ```
+## Call Stacks and Recursion
+* stack of **frames** that are used for functions that we are calling (Last In First Out)
+* **frame** is created in memory and pushed onto a call stack
+* Example:
+   ```
+   function add(num1, num2) {
+      output = num1 + num2;
+      return output;
+   }
+   ```
+
