@@ -57,3 +57,5 @@
    * the parameters then get the arguments passed in
    * expression on the right side is evaluated then the result is stored in a new variable
    * the return statement of the function is then executed and the function is discarded from the call stack
+* when a new function is called, a new frame is created and placed at the top of the call stack
+
