@@ -45,10 +45,15 @@
 * stack of **frames** that are used for functions that we are calling (Last In First Out)
 * **frame** is created in memory and pushed onto a call stack
 * Example:
+
    ```
    function add(num1, num2) {
       output = num1 + num2;
       return output;
    }
    ```
-
+   * a frame is created for add function
+   * the frame is then pushed onto the call stack
+   * the parameters then get the arguments passed in
+   * expression on the right side is evaluated then the result is stored in a new variable
+   * the return statement of the function is then executed and the function is discarded from the call stack
