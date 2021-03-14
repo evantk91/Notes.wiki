@@ -1,7 +1,7 @@
 ## Binary Search
 * Linear Search - search each element one by one, **O(n)**
 * Binary Search
-   * finding the position of the target value by comparing the middle value of sorted values with the target
+   * finding the position of the target value by comparing the middle value of **sorted** values with the target
    * if the middle value is equal to the target, then we have the solution
    * eliminates half of the search space during each iteration
 * Efficiency of Binary Search
