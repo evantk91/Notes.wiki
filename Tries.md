@@ -77,3 +77,5 @@
       }
    }
    ```
+* tries are helpful when dealing with sequential data, such as characters, words, or network nodes
+
