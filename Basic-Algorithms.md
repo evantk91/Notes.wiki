@@ -1,5 +1,5 @@
 * [Binary Search](https://github.com/evantk91/Notes/wiki/Binary-Search)
-* 
+* [Tries](https://github.com/evantk91/Notes/wiki/Tries)
 
 ## Heaps
 * Heap properties:
