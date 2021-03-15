@@ -1,4 +1,4 @@
-* **self balancing** tree minimizes the number of levels during insertion and deletion
+* **Self Balancing** tree minimizes the number of levels during insertion and deletion
 * **Red-Black Tree** - extension of binary search tree
    * Rule 1 - nodes are assigned a color property
    * Rule 2 - null leaf nodes that are colored black
