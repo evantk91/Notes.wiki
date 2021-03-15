@@ -16,3 +16,64 @@
          'i': {'wordEnd': True},
          'worldEnd': False}}
    ```
+   * words overlap in storage which allows for memory to be saved.
+   * we can check if a word exists in a trie
+
+   ```
+   function isWord(word) {
+      let currentNode = trie;
+
+      for(let i = 0; i < word.length; i++) {
+         if(!currentNode[char]) {
+            return false;
+         }
+         currentNode = currentNode[char];
+      }
+      reutrn currentNode['word_end'];
+   }
+   ```
+## Tries as a class
+* lets use classes to build a Trie
+* we can implement a function that adds a word to the Trie and a function that returns true if the word exists
+
+   ```
+   class TrieNode {
+      constructor() {
+         this.isWord = false;
+         this.children = {};
+      }
+   }
+
+   class Trie {
+      constructor() {
+         this.root = new TrieNode();
+      }
+
+      add(word) {
+         let currentNode = this.root;
+
+         for(let i = 0; i < word.length; i++) {
+            let char = word[i];
+            if(!currentNode.children[char) {
+               currentNode.children[char] = new TrieNode();   
+            }
+            currentNode = currentNode.children[char];
+         }
+         currentNode.isWord = true;
+      }
+
+      exists(word) {
+         let currentNode = this.root;
+         
+         for(let i = 0; i < word.length; i++) {
+            let char = word[i];
+            if(!currentNode.children[char]) {
+               return false;
+            }
+            currentNode = currentNode.children[char];
+         }
+
+         return currentNode.isWord;
+      }
+   }
+   ```
