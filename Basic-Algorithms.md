@@ -2,8 +2,6 @@
 * [Tries](https://github.com/evantk91/Notes/wiki/Tries)
 * [Heaps](https://github.com/evantk91/Notes/wiki/Heaps)
 
-## Heaps
-
 ## Self-Balancing Tree
 * **self balancing** tree minimizes the number of levels during insertion and deletion
 * **Red-Black Tree** - extension of binary search tree
