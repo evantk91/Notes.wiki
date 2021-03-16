@@ -1,8 +1,10 @@
 ## Introduction
-* Naive approach - compare every element to every other element
+* **Naive approach** - compare every element to every other element
 * Most sorting problems involve one of the classic algorithms
-* Important to understand how sorting work and have runtimes memorized
-* Consider if sorting occurs in place or not
+   * Important to understand how sorting work
+   * have runtimes memorized
+   * Consider if sorting occurs in place or not
+      * in-place rearranges elements in existing data structure (lower space complexity)
 ## Bubble Sort (Naive Approach)
 * go through elements in an array and switch them based on comparison
 * the largest values "bubble" up to the end of the array
