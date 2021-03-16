@@ -8,12 +8,12 @@
 ## Bubble Sort (Naive Approach)
 * go through elements in an array and switch them based on comparison
 * the largest values "bubble" up to the end of the array
-* the runtime for one pass is N-1
-* the number of passes is N-1
 * Notes on efficiency:
-   * overall runtime for bubble sort is **O(N^2)**
-   * the best case runtime is O(N)
-   * the **space complexity is O(1)** since the sorting is done **in place**
+   * the runtime for one pass is N-1
+   * the number of passes is N-1
+   * **overall runtime** for bubble sort is **O(N^2)**
+   * the best case runtime is **O(N)**
+   * the **space complexity** is **O(1)** since the sorting is done **in-place**
 ## Merge Sort
 * split array down and sort each part (divide and conquer)
 * implementation:
