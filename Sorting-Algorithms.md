@@ -36,9 +36,15 @@
    * the auxillary space required was **O(N)**
 ## Quick Sort
 * implementation:
-   * pick one of the values as a pivot (pivot is selected at the end by convention)
-   * move all values larger than it above it and all values smaller than it behind it
-   * the pivot is selected recursively in the upper and lower sections
+   * pick one of the values as a **pivot**
+      * pivot is selected at the end by convention
+      * move all values larger than it above it, move all values smaller than it behind it
+      * sorting is done **in-place**
+         * if an element is moved, the element where the pivot is moved replaces it
+      * once this is done, we know the pivot is in the right location in the array
+   * we continue **recursively**
+      * selecting a pivot in the upper and lower sections
+      * then moving accordingly
 * efficiency:
    * worst case: O(N^2) - arrays that are near sorted 
    * two main reasons quick sort is useful:
