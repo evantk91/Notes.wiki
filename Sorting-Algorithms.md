@@ -46,10 +46,10 @@
       * selecting a pivot in the upper and lower sections
       * then moving accordingly
 * efficiency:
-   * worst case: O(N^2) - arrays that are near sorted 
-   * two main reasons quick sort is useful:
-      * the average and best case is O(N log N) - pivot final location divides the array evenly on each iteration
+   * **worst case:** O(N^2) - arrays that are **near sorted**
+   * quick sort is useful due to:
+      * the average and best case is **O(N log N)** - pivot final location divides the array evenly on each iteration
       * optimizations can be performed to improve the efficiency
-   * space complexity is O(1) 
+   * space complexity is **O(1)** - sorting occurs in place
 
   
