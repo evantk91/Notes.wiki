@@ -46,6 +46,6 @@
        * if the calculated distance of the unvisited neighbor is less than the known distance in the result dictionary, update the shortest distance in **result**
        * if there is an update in the result, you need to update the **path** dictionary for the same key
        * remove the node from the **unvisited** set
-* efficiency:** O(N^2)**
+* efficiency: **O(N^2)**
 
  
