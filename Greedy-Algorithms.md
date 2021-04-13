@@ -1,14 +1,25 @@
 ## Introduction
-* Greedy Technique - picks up the "best" possible solution to a sub-problem available at the moment
-* greedy algorithms use the greedy technique
+* Greedy Technique
+   * picks up the "best" possible solution to a sub-problem **available at the moment**
+   * greedy algorithms use the greedy technique
 * for example, lets say you have to points A, B, C, D
    * reaching B from A takes 1 min
    * reaching D from B takes 10 min
    * reaching C from A takes 5 min
    * reaching D from C takes 10 min
-* following the greedy technique, we choose to go via B from the standpoint of A
-* Note: greedy algorithms tend to have worse efficiency compared to other techniques (Divide and conquer, dynamic programming)
-* when considering a greedy algorithm consider whether or not the greedy technique will work for all future steps
+   * following the greedy technique, we choose to go via B from the standpoint of A
+* Greedy algorithms might not be the most effective at all times (greedy algorithms tend to have worse efficiency compared to other techniques such as divide and conquer, dynamic programming)
+* famous greedy algorithms:
+   * Dijkstra's Shortest Path Algorithm
+   * A* search Algorithm
+   * Prim's algorithm for minimal spanning tree
+   * Kruskal's algorithm for minimal spanning tree
+   * knapsack problem
+   * travelling salesman problem
+* key takeaways:
+   * greedy solution uses best possible choice at each step of the algorithm
+   * as we are not considering future scenarios, a greedy solution might not be the most effective solution
+   * consider whether or not the greedy technique will work for all future steps
 ## Dijkstra's Shortest Path Algorithm
 * at each node, keep track of nearest neighbors
 * determine path in reverse order
