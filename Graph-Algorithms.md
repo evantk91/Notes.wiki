@@ -4,11 +4,16 @@
 * anatomy:
    * elements are called **nodes**
    * connections are called **edges**
+* nodes and edges **both can contain information**
+* **directed graph**
+   * edges have a direction property
+* cycles
    * cycles can occur where nodes are connected in a loop (cycles can result in infinite loops)
    * you often need to make sure graph is **acyclic**
-* nodes and edges **both can contain information**
-* **directed graph** - edges have a direction property
-* **connectivity** - minimum number of edges that need to be removed for a graph to be disconnected
+   * a common type of graph is a **directed acyclic graph (DAG)**  
+* **connectivity**
+   * minimum number of edges that need to be removed for a graph to be disconnected
+   * depending on the information represented, connectivity can be used to determine which graph is stronger
 ## Graph Representation
 * representation chosen based on situation
 * you could create vertex and edge objects
