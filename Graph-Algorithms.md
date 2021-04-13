@@ -54,7 +54,7 @@
 * graph search vs. traversal
    * search ends when element is found
    * traversal goes through all elements
-##DFS (Depth-First Search)
+## DFS (Depth-First Search)
 * algorithm:
    * pick a node and mark as seen
    * store node on a **stack**
@@ -66,7 +66,7 @@
    * repeat process of picking an edge and marking node as seen until there is nothing to explore (base case)
    * move back to last level of recursion or the previous node in the search
 * runtime for DFS is **O(E + V)**, the number of edges and vertices
-##BFS (Breadth-First Search)
+## BFS (Breadth-First Search)
 * we visit every edge and mark each node as visited
 * algorithm:
    * start with a random node and mark it as visited
@@ -77,7 +77,7 @@
 * when we dequeue, we are getting a node adjacent to the one we started with
 * we can envision a BFS as creating a tree out of a graph
 * efficiency: runtime for BFS is O(E + V), the number of edges and vertices
-##Shortest Path Problem and Dijkstra's Algorithm
+## Shortest Path Problem and Dijkstra's Algorithm
 * Shortest Path Problem without weighted edges are solved using **Breath-First Search**
 * Shortest Path Problem with weighted edges is solved using **Dijkstra's Algorithm**
    * begin with distance value for each node
