@@ -21,12 +21,16 @@
    * as we are not considering future scenarios, a greedy solution might not be the most effective solution
    * consider whether or not the greedy technique will work for all future steps
 ## Dijkstra's Shortest Path Algorithm
-* at each node, keep track of nearest neighbors
-* determine path in reverse order
-* the previous optimal node is the "best" node that could lead us to a selected node
-* We can use Dijkstra's algorithm to find the shortest path to all nodes starting from a given source node
-* algorithm:
+* Given a graph containing nodes
+   * each node is connected with a connecting edge with a distance
+* We can use **Dijkstra's algorithm** to find the shortest path to all nodes starting from a given source node
+* Algorithm:
    1. Create a dictionary to store the shortest distance for each node
+
+      ```
+      {'A': 0, 'B': 5, 'C': 3, 'D': 2, 'F': 6, 'E': 4}
+      ```
+
    2. Start with the source node
    3. Set initial distance for the other nodes to infinity
    4. Create a set containing nodes to be visited
