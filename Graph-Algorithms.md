@@ -6,7 +6,7 @@
    * connections are called **edges**
    * cycles can occur where nodes are connected in a loop (cycles can result in infinite loops)
    * you often need to make sure graph is **acyclic**
-* nodes and edges both can contain information
+* nodes and edges **both can contain information**
 * **directed graph** - edges have a direction property
 * **connectivity** - minimum number of edges that need to be removed for a graph to be disconnected
 ## Graph Representation
