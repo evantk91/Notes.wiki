@@ -15,36 +15,39 @@
    * minimum number of edges that need to be removed for a graph to be disconnected
    * depending on the information represented, connectivity can be used to determine which graph is stronger
 ## Graph Representation
-* representation chosen based on situation
 * you could create vertex and edge objects
    * give the vertex the list of edges it is connected to
    * operations that traverse graphs can be more inconvenient using objects
-* **edge list**
-   * list of edges
-   * the edges are represented by list of node IDs
+* several list based representations that are easier to traverse:
+   * **edge list**
+      * list of edges
+      * the edges are represented by list of node IDs
 
-      ``` 
-      [[0, 1], [1, 2], [1, 3], [2, 3]]
-      ```
-* **adjacency list**
-   * the vertices corresponds to index in array
-   * the elements represent the list of nodes adjacent to the node represented by the array index
+         ``` 
+         [[0, 1], [1, 2], [1, 3], [2, 3]]
+         ```
+
+   * **adjacency list**
+      * the vertices corresponds to index in array
+      * the elements represent the list of nodes adjacent to the node represented by the array index
    
-      ```      
-      [[1], [0, 2, 3], [1, 3], [1, 2]]
-      ```
-* **adjacency matrix**
-   * similar to adjacency list
-   * indices represent nodes on graph
-   * inner lists have one slot for each node in the graph, 
-      * 1 if the node is adjacent
-      * 0 if the node is not adjacent
-   * diagonal is always zero, it would only be 1 if there was edge that started and ended on the same node
+         ```      
+         [[1], [0, 2, 3], [1, 3], [1, 2]]
+         ```
 
-      ``` 
-      [[0, 1, 0, 0], [1, 0, 1, 1], [0, 1, 0, 1], [0, 1, 1, 0]]
-      ```
+   * **adjacency matrix**
+      * similar to adjacency list
+      * indices represent nodes on graph
+      * inner lists have one slot for each node in the graph, 
+         * 1 if the node is **adjacent**
+         * 0 if the node is **not adjacent**
+      * diagonal is **always zero**, it would only be 1 if there was edge that started and ended on the same node
 
+         ``` 
+         [[0, 1, 0, 0], [1, 0, 1, 1], [0, 1, 0, 1], [0, 1, 1, 0]]
+         ```
+      * note: a single edge is represented twice
+* representation chosen based on situation
 ## Graph Traversal
 * graphs are easily traversed based on connections
 * **DFS (Depth-First Search)**
