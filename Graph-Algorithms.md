@@ -80,15 +80,20 @@
 * we can envision a BFS as creating a tree out of a graph
 * efficiency: runtime for BFS is O(E + V), the number of edges and vertices
 ## Shortest Path Problem and Dijkstra's Algorithm
-* Shortest Path Problem without weighted edges are solved using **Breath-First Search**
+* Shortest Path Problem without weighted edges
+   * solved using **Breath-First Search**
+   * start at one node and visit closest nodes first until the target is found
+   * keeping track of the path with the least number of edges
 * Shortest Path Problem with weighted edges is solved using **Dijkstra's Algorithm**
    * begin with distance value for each node
    * uses a minimum priority queue
+      * element with a minimum priority is removed efficiently
    * store neighbors into queue
       * pick node with smallest distance (greedy technique)
    * repeat the process, visiting all adjacent elements in the queue
    * we keep going until the destination node is extracted from the queue
-* The runtime for Dijkstra's Algorithm is O(N^2). If the priority queue is efficient, the runtime is O(E + V log V).   
+* The runtime for Dijkstra's Algorithm is **O(N^2)**
+* If the priority queue is efficient, the runtime is **O(E + V log V)**.   
 
  
  
