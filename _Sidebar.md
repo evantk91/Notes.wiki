@@ -2,6 +2,7 @@
 * [Python](https://github.com/evantk91/Notes/wiki/Python)
 * [Design](https://github.com/evantk91/Notes/wiki/Design)
 * [JavaScript](https://github.com/evantk91/Notes/wiki/Javascript)
+* [Java](https://github.com/evantk91/Notes/wiki/Java)
 * [Git](https://github.com/evantk91/Notes/wiki/Git)
 * [React](https://github.com/evantk91/Notes/wiki/React)
 * [Career Resources](https://github.com/evantk91/Notes/wiki/Career-Resources)
