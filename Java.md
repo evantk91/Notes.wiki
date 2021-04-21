@@ -1,1 +1,1 @@
-* [Java vs. JavaScript](https://github.com/evantk91/Notes/wiki/Java-vs.-JavaScript)
+* [Java Structure](https://github.com/evantk91/Notes/wiki/Java-Structure)
