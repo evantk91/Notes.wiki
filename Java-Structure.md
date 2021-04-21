@@ -38,9 +38,18 @@
       }
    }
    ```
+* Java statements
+   * Java uses methods that come from objects
+   * objects are packages of state and behavior, often modeled on the real-world
+
+      ```
+      System.out.println("Hello World!")
+      ```
+   * out is an object responsible for various types of output
+   * out is located within another object called System, representing our computer in our program
+   * **semicolons** mark the end of a statement
 * white space is not interpreted by Java but is used to make code more readible
 
-* semicolons mark the end of a statement
 * Java is a compiled language
    * compiler catches mistakes
    * compilers transform code into an executable class 
