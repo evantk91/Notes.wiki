@@ -14,7 +14,31 @@
       }
    }
    ```
+* Java comments add helpful context to humans
+   ```
+   public class Review {
+      public static void main(String[] args) {
+         //single line comment
 
+         /* 
+         multi-line comment to say more stuff
+         */
+
+         /**
+         Javadoc comment that will be eventually used in documentation
+         make sure comments like these are especially thoughtful
+         */
+
+         ...
+      }
+   }
+   ```
+* white space is not interpreted by Java but is used to make code more readible
+* curly brace indicate the scope of a class or method
+* semicolons mark the end of a statement
+* Java is a compiled language
+   * compiler catches mistakes
+   * compilers transform code into an executable class 
 ## Java vs. Javascript:
 * **statically** typed vs. **dynamically** typed
    * In Java, you have to declare the type of variable and it must remain that type
