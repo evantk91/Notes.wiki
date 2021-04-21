@@ -7,14 +7,15 @@
    * each class represent one real-world idea
    * main method runs the tasks making up the program
 
-   ```
-   public class Review {
-      public static void main(String[] args) {
+      ```
+      public class Review {
+         public static void main(String[] args) {
          ...
+         }
       }
-   }
-   ```
+      ```
 * Java comments add helpful context to humans
+
    ```
    public class Review {
       public static void main(String[] args) {
