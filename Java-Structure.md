@@ -5,6 +5,10 @@
 ## Java Structure
 * Java programs have at least one class and one main method
    * each class represent one real-world idea
+      * the name of the class _must_ match the name of the program
+      * capitalize each word (pascal case)
+   * curly braces indicate the scope of a class or method
+      * classes or methods are camel-cased
    * main method runs the tasks making up the program
 
       ```
@@ -35,7 +39,7 @@
    }
    ```
 * white space is not interpreted by Java but is used to make code more readible
-* curly brace indicate the scope of a class or method
+
 * semicolons mark the end of a statement
 * Java is a compiled language
    * compiler catches mistakes
