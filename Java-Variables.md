@@ -52,6 +52,11 @@
    * result is floored to remove the decimal
 * Compound assignment operators (+=, -=, *=, /=, %=)
 * Order of operations (parentheses => multiplication => division => modulo => addition => subtraction)
-* relational operators evaluate to boolean values
+* relational operators evaluate to boolean values (>, <, ==, !=)
+* Strings 
+   * comparison uses built in method **.equals()**
+   * concatenation using +
+* using final keyword, declares a variable that cannot be manipulated
+   
 
   
