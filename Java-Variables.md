@@ -20,3 +20,9 @@
    ```
    boolean javaIsACupOfCoffee = false;
    ```
+## char data type
+* declare a char type as follows:
+
+   ```
+   char grade = 'A';
+   ```
