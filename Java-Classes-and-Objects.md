@@ -35,3 +35,19 @@
    }
    ```
 * car is declared as a _reference data type_ whose value is a reference to the instance's memory address
+* constructor sets the initial state of the object using _instance variables_ and constructor parameters
+
+   ```
+   public Class Car {
+      String color;
+
+      public Car(string carColor) {
+         color = carColor;
+      }
+
+      public static void main(String[] args) {
+         Car ferrari = new Car();
+      }  
+   }
+   
+   ```
