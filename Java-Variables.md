@@ -42,3 +42,16 @@
 * case sensitive
 * names start with a letter, $, or _
 * variables of more than one word are camel-cased
+## Operations
+* data type of an expression is determined by the resulting value
+* Addition and subtraction:
+   * we can add and subtract double and int data type
+   * we can increment and decrement using ++ and --
+* Multiplication and Division:
+   * division with integers - any remainder is lost
+   * result is floored to remove the decimal
+* Compound assignment operators (+=, -=, *=, /=, %=)
+* Order of operations (parentheses => multiplication => division => modulo => addition => subtraction)
+* relational operators evaluate to boolean values
+
+  
