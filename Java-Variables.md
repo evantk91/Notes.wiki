@@ -26,3 +26,11 @@
    ```
    char grade = 'A';
    ```
+## Strings
+* strings are objects rather than primitive data types and have built in behavior
+* strings can be declared with a literal or by creating a new object
+
+   ```
+   String greeting = "Hello World";
+   Srting salutation = new String("Hello World");
+   ```
