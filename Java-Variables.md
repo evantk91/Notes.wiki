@@ -14,3 +14,9 @@
    ```
    double price = 8.99;
    ```
+## boolean data type
+* declare a boolean type as follows:
+
+   ```
+   boolean javaIsACupOfCoffee = false;
+   ```
