@@ -54,3 +54,19 @@
 * the type of the value at invocation must _match_ the type declared by the parameter
 * we access the value of the field using the **dot operator**
 * class constructors can have multiple parameters. we must pass values into the constructor at invocation in the same order as the parameters.
+## Methods
+* methods are repeatable, modular blocks of code used to accomplish specific tasks
+* we can use methods to break down a large problem into smaller, more manageable problems
+
+   ```
+   public void checkBalance() {
+      System.out.println("Hello!");
+      System.out.println("Your balance is " + balance);
+   }
+   ```
+* void indicates that there is no specific output from the method
+* the method is available to an object of that class
+
+   ```
+   myAccount.checkBalance();
+   ```
