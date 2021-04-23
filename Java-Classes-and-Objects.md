@@ -19,3 +19,4 @@
    }
    ///scope of Car class ends after curly brace
    ```
+* _public_ is an access level modifier that allows other classes to interact with this class
