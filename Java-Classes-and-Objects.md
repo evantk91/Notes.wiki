@@ -20,3 +20,18 @@
    ///scope of Car class ends after curly brace
    ```
 * _public_ is an access level modifier that allows other classes to interact with this class
+* In order to create an object, we invoke a constructor method in the within main()
+
+   ```
+   public Class Car {
+      //constructor method
+      public Car() {
+
+      }
+
+      public static void main(String[] args) {
+         Car ferrari = new Car();
+      }  
+   }
+   ```
+* car is declared as a _reference data type_ whose value is a reference to the instance's memory address
