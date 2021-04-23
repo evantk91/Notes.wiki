@@ -53,3 +53,4 @@
    ```
 * the type of the value at invocation must _match_ the type declared by the parameter
 * we access the value of the field using the **dot operator**
+* class constructors can have multiple parameters. we must pass values into the constructor at invocation in the same order as the parameters.
