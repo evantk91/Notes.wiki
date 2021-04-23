@@ -70,3 +70,4 @@
    ```
    myAccount.checkBalance();
    ```
+* Note: variables declared inside of method scope cannot be accessed outside of the method scope
