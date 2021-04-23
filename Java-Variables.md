@@ -34,3 +34,11 @@
    String greeting = "Hello World";
    Srting salutation = new String("Hello World");
    ```
+## Static checking
+* Java programs will not compile variable is assigned value of incorrect type
+* static typing helps prevent runtime errors resulting in safer code
+## Variable Naming
+* naming is used to make code clear, readable, and maintainable
+* case sensitive
+* names start with a letter, $, or _
+* variables of more than one word are camel-cased
