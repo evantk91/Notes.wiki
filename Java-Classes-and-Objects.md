@@ -46,8 +46,10 @@
       }
 
       public static void main(String[] args) {
-         Car ferrari = new Car();
+         Car ferrari = new Car("red");
       }  
    }
    
    ```
+* the type of the value at invocation must _match_ the type declared by the parameter
+* we access the value of the field using the **dot operator**
