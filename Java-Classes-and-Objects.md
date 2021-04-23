@@ -71,3 +71,12 @@
    myAccount.checkBalance();
    ```
 * Note: variables declared inside of method scope cannot be accessed outside of the method scope
+* methods can be called with multiple parameters
+* methods can be non-void and return a specified data type. The return values type must match the return type of the method.
+
+   ```
+   public int numberOfTires() {
+      int tires = 4;
+      return tires;
+   }
+   ```
