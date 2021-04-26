@@ -16,3 +16,14 @@
    ```
    if(true) System.out.println("Brevity is the soul of wit"); 
    ```
+## If-Then-Else
+* conditional statement ensures that exactly one of two code blocks will be run
+* if _condition_ is true, then do something. Else, do something different.
+
+   ```
+   if(isFilled) {
+      System.out.println("Shipping")
+   } else {
+      System.out.println("Order not ready")
+   }
+   ```
