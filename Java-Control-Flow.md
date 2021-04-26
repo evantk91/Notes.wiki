@@ -63,3 +63,14 @@
    }
    ``` 
 * **break** keyword is used to end the statement after a match is found
+## Conditional Operators
+* conditional operators combine two conditionals evaluating to a single boolean value
+   * Conditional-And: &&
+   * Conditional-Or: ||
+   * Logical-Not: !
+* conditional operators can be combined
+* order of operations is as follows:
+   1. conditions placed in parentheses
+   2. NOT !
+   3. AND &&
+   4. OR ||
