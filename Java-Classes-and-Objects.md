@@ -80,3 +80,12 @@
       return tires;
    }
    ```
+* methods can be passed objects. The method can use any of the passed object's attributes
+
+   ```
+   public void energyTransfer(Droid droid) {
+      int tmpBatteryLevel = batteryLevel;  
+      batteryLevel = droid.batteryLevel;    
+      droid.batteryLevel = tmpBatteryLevel;
+   }
+   ```
