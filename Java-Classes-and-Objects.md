@@ -64,7 +64,7 @@
       System.out.println("Your balance is " + balance);
    }
    ```
-* void indicates that there is no specific output from the method
+* **void** indicates that there is no specific output from the method
 * the method is available to an object of that class
 
    ```
