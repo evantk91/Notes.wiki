@@ -16,7 +16,7 @@
    ```
    if(true) System.out.println("Brevity is the soul of wit"); 
    ```
-## If-Then-Else
+## If-Then-Else Statement
 * conditional statement ensures that exactly one of two code blocks will be run
 * if _condition_ is true, then do something. Else, do something different.
 
@@ -27,3 +27,18 @@
       System.out.println("Order not ready")
    }
    ```
+## Chained Conditional Statement
+* conditional statement can be chained together to check as many conditions as required
+* the first condition to evaluate to true will have the code block run
+
+   ```
+   if(condition1) {
+      ...
+   } else if(condition2) {
+      ...
+   } else if(condition3) {
+      ...
+   } else {
+      ...
+   }
+   ``` 
