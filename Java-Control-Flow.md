@@ -41,4 +41,25 @@
    } else {
       ...
    }
+   ```
+## Switch Statement
+* alternative to chaining if-then-else conditions together
+* check a given value against any number of conditions and run the code block where there is a match
+* when no value matches, the **default** block is run
+
+   ```
+   switch(...) {
+      case case1:
+         ...
+         break;
+      case case2:
+         ...
+         break;
+      case case3:
+         ...
+         break;
+      default:
+         ...
+   }
    ``` 
+* **break** keyword is used to end the statement after a match is found
