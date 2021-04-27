@@ -16,9 +16,6 @@
 * the Arrays package is imported using an import statement as follows:
 
    ```
-
- 
-   ```
    import java.util.Arrays;
    ```
 * elements of the array are accessed by index
