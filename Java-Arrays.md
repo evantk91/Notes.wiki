@@ -18,3 +18,8 @@
    ```
    import java.util.Arrays;
    ```
+* elements of the array are accessed by index
+
+   ```
+   System.out.println(prices[1]);
+   ```
