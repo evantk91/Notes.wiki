@@ -10,5 +10,5 @@
 * we can then initialize the array to contain the data we want to store:
 
    ```
-   prices = {13.15, 15.87, 14.22, 16.66}
+   prices = {13.15, 15.87, 14.22, 16.66};
    ```
