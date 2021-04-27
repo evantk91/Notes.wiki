@@ -42,3 +42,21 @@
 * args is a parameter that is a string array
 * args contains the arguments that we pass in from the terminal when we run the class file
 * Example:
+
+   ```
+   public class HelloYou {
+      public static void main(String[] args) {
+         System.out.println("Hello " + args[0]);
+      }
+   }
+   ```
+* When we run the file in the terminal we can pass in an argument
+
+   ```
+   java HelloYou Laura
+   ```
+* This results in the output
+
+   ```
+   Hello Laura
+   ```
