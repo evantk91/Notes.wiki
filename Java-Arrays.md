@@ -16,6 +16,9 @@
 * the Arrays package is imported using an import statement as follows:
 
    ```
+
+ 
+   ```
    import java.util.Arrays;
    ```
 * elements of the array are accessed by index
@@ -37,3 +40,8 @@
    ```
 
 * once the size is declared, it cannot be changed
+
+## String[] args
+* args is a parameter that is a string array
+* args contains the arguments that we pass in from the terminal when we run the class file
+* Example:
