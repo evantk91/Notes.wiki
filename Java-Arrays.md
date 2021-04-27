@@ -12,3 +12,9 @@
    ```
    prices = {13.15, 15.87, 14.22, 16.66};
    ```
+* we can print out the contents of the array using the toString() method from the Arrays package
+* the Arrays package is imported using an import statement as follows:
+
+   ```
+   import java.util.Arrays;
+   ```
