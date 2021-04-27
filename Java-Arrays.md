@@ -29,3 +29,11 @@
    ```
    String[] menuItems = new String[5];
    ```
+* An array can also be declared first then sized subsequently
+
+   ```
+   String[] menuItems;
+   menuItems = new String[10];
+   ```
+
+* once the size is declared, it cannot be changed
