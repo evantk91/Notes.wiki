@@ -23,3 +23,9 @@
    ```
    System.out.println(prices[1]);
    ```
+## Create an Empty Array
+* Empty arrays can be initialized with a fixed size:
+
+   ```
+   String[] menuItems = new String[5];
+   ```
