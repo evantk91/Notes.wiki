@@ -36,3 +36,9 @@
    ```
    carShow.size();
    ```
+## Accessing element
+* we use the get method to access an element at an index
+
+   ```
+   carShow.get(0)
+   ```
