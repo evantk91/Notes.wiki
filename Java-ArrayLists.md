@@ -31,4 +31,8 @@
       ```
       carShow.add(1, corvette);
       ```
+* We can get the size of an ArrayList as follows:
 
+   ```
+   carShow.size();
+   ```
