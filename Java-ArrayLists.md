@@ -40,5 +40,10 @@
 * we use the get method to access an element at an index
 
    ```
-   carShow.get(0)
+   carShow.get(0);
+   ```
+* we can change the value of an element using the set method
+
+   ```
+   carShow.set(0, 'porsche');
    ```
