@@ -47,3 +47,9 @@
    ```
    carShow.set(0, 'porsche');
    ```
+* we can remove an item by specifying the index or value to be removed
+
+   ```
+   carShow.remove(0);
+   carShow.remove('porsche');
+   ```
