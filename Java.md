@@ -4,3 +4,4 @@
 * [Java Control Flow](https://github.com/evantk91/Notes/wiki/Java-Control-Flow)
 * [Java Arrays](https://github.com/evantk91/Notes/wiki/Java-Arrays)
 * [Java ArrayLists](https://github.com/evantk91/Notes/wiki/Java-ArrayLists)
+* [Java Loops](https://github.com/evantk91/Notes/wiki/Java-Loops)
