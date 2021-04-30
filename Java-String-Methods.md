@@ -6,7 +6,7 @@
    * Strings are immutable objects
    * we change the value by referencing a _new_ object
   
-   ```
-   String name = new String("Code");
-   name = name.concat("cademy");
-   ```
+      ```
+      String name = new String("Code");
+      name = name.concat("cademy");
+      ```
