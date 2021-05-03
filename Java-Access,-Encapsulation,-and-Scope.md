@@ -55,7 +55,7 @@
       }
    }
    ```
-
+* Helper methods are often designated as **private** to encapsulate calculations that are not directly called
 ## Scope
 * determined by where the variable is declared
 * a variable declared inside a method is only available within that method's scope
