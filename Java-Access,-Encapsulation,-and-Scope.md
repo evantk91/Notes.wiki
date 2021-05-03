@@ -22,6 +22,67 @@
    }
    ```
 * when a instance variable or method is marked as private, you can only access those structures from elsewhere inside that same class
+## Encapsulation
 * The private keyword allows **encapsulation**
    * by making methods and instance variables private, we can encapsulate our code into bundles of logic
    * by limiting access, we are able to segment our code into individual units 
+## Accessor and Mutator Methods
+* When we write classes, we often make all of our instance variables **private**
+* to give other classes access to a private instance, we can write an **accessor method**
+
+   ```
+   public class Dog {
+      private String name;
+
+      public String getName() {
+         return name;
+      }
+   }
+   ```
+* **Mutator methods** allow other classes to reset the value stored in private instance variables
+
+   ```
+   public class Dog {
+      private String name;
+
+      public void setName(String newName) {
+         name = newName;
+      }
+
+      public static void main(String[] args) {
+         Dog myDog = new Dog("Cujo");
+         myDog.setName("Lassie");
+      }
+   }
+   ```
+
+## Scope
+* determined by where the variable is declared
+* a variable declared inside a method is only available within that method's scope
+* similarly, parameters passed into a method is also only available within that method's scope
+* this also extends to conditionals and loops
+## this keyword
+* local variables are often created that have the same name as instance variables
+* instance variables are designated using the **this** keyword
+
+   ```
+   public class Dog {
+      public String name;
+
+      public Dog(String inputName) {
+         name = inputName; 
+      }
+
+      public void speakNewName(String name) {
+         System.out.println("Hello, my new name is" + this.name);
+      }
+
+      public static void main(String[] args) {
+         Dog a = new Dog("Fido");
+         Dog b = new Dog("Odie");
+
+         a.speakNewName("Winston");
+         b.speakNewName("Darla");
+      }
+   }
+   ```
