@@ -81,8 +81,15 @@
          Dog a = new Dog("Fido");
          Dog b = new Dog("Odie");
 
-         a.speakNewName("Winston");
-         b.speakNewName("Darla");
+         a.speakNewName("Winston"); //prints "Fido"
+         b.speakNewName("Darla");  //prints "Odie"
       }
    }
    ```
+* we often have instance variables with the same name as parameters in constructors
+
+   ```
+   public Dog(String name) {
+      this.name = name;
+   }
+   ``` 
