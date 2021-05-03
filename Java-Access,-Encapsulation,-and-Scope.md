@@ -93,3 +93,4 @@
       this.name = name;
    }
    ``` 
+* Note: using this for instance variables is not explicitly necessary. If there is no local variable with the dame name, Java will know to use the instance variable with that name.
