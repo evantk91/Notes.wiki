@@ -94,3 +94,11 @@
    }
    ``` 
 * Note: using this for instance variables is not explicitly necessary. If there is no local variable with the dame name, Java will know to use the instance variable with that name.
+* this keyword can be used to serve as a placeholder for calling an object in a method. This refers to the object that calls the method.
+
+   ```
+   public void resetSettings() {
+      this.setBrightness(0);
+      this.setVolume(0);
+   }
+   ```
