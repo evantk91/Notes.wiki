@@ -130,3 +130,10 @@
 
    Monster[] monsters = {dracula, wolfman, zombie};
    ```
+* We can iterate through the list, regardless of the subclass, and perform the same action on them
+
+   ```
+   for(Monster monster : monsters) {
+      monster.attack();
+   }
+   ```
