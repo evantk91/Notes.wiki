@@ -111,3 +111,11 @@
       }
    }
    ```
+## Using a Child Class as its Parent Class
+* we can use a child class object where an object of its parent class is expected
+
+   ```
+   BankAccount kaylasAccount = new CheckingAccount(600.00);
+   ```
+* methods are overrided as if it where a member of the child class
+* the child class object cast as a parent class object _does not_ have access to the child members
