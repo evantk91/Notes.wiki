@@ -7,3 +7,4 @@
 * [Java Loops](https://github.com/evantk91/Notes/wiki/Java-Loops)
 * [Java String Methods](https://github.com/evantk91/Notes/wiki/Java-String-Methods)
 * [Java Access, Encapsulation and Scope](https://github.com/evantk91/Notes/wiki/Java-Access,-Encapsulation,-and-Scope)
+* [Java Inheritance](https://github.com/evantk91/Notes/wiki/Java-Inheritance)
