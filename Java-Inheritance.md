@@ -15,3 +15,23 @@
 * most Java programs utilize multiple classes
    * each class requires its own file
    * only one file runs the main() method
+## Inheriting the Constructor
+* the **super()** method acts like the parent constructor inside the child class constructor
+
+   ```
+   class Triangle extends Shape {
+      Triangle() {
+         super(3);
+      }
+   }
+   ```
+* we can also write the constructor to call the parent constructor (the parent class' no-argument constructor is called)
+* the shape constructor is called first. Then, we set this.numSides to 3.
+
+   ```
+   class Triangle extends Shape {
+      Triangle() {
+         this.numSides = 3;
+      }
+   }
+   ```
