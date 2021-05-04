@@ -35,3 +35,13 @@
       }
    }
    ```
+## Parent Class Aspect Modifiers
+* child class does not inherit its parent's private members
+* we can use the modifier **protected** to allow child classes to access the member and to files in the package its contained in
+
+   ```
+   class Shape {
+      protected double perimeter;
+   }
+   ```
+* the **final** keyword disallows any child classes from changing that method
