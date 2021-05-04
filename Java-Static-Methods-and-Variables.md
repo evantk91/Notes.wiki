@@ -1,5 +1,5 @@
 ## Static vs. Non-Static Method
-* a static method can be called without creating an object of the class
+* a **static** method can be called without creating an object of the class
 
    ```
    class Numbers {
@@ -9,7 +9,7 @@
       }
    }
    ```
-* a non-static method requires an object of the class is created
+* a **non-static** method requires an object of the class is created
 * the non-static method is then called on the object
 
    ```
@@ -33,6 +33,23 @@
       }
    }
    ```
-
+* if an object is not created, a non-static method cannot be accessed
 ## Math class
 * Every method in the math class is static
+* several useful methods:
+   * abs()
+   * pow()
+   * sqrt()
+   * random()
+* if the Math class is imported, we only need to reference the method name
+
+   ```
+   import static java.lang.Math.*;
+
+   class Numbers {
+      public static void main(String[] args) {
+         int smallerNumber = min(3, 10);
+         System.out.println(smallerNumber);
+      }
+   }
+   ```
