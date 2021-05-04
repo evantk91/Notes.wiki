@@ -1,5 +1,8 @@
 ## Static vs. Non-Static Method
-* a **static** method can be called without creating an object of the class
+* a **static** method
+   * belongs to an entire class, not a specific object of the class 
+   * can be called without creating an object of the class
+   * Note: main() is a static method called on your custom class
 
    ```
    class Numbers {
@@ -9,6 +12,7 @@
       }
    }
    ```
+* Note: static methods cannot interact with non-static instance variables
 * a **non-static** method requires an object of the class is created
 * the non-static method is then called on the object
 
@@ -53,3 +57,13 @@
       }
    }
    ```
+## Static variables
+* static variables belong to the class itself instead of a particular object
+
+   ```
+   public class Dog {
+      public static String genus = "Canis";
+   }
+   ```
+* you can access static variables from a specific object of the class
+* we can edit static variables similar to any non-static variable
