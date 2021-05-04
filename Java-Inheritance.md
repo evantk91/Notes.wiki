@@ -137,3 +137,4 @@
       monster.attack();
    }
    ```
+* We can also pass a child instance as an argument for a parent class in a method
