@@ -119,3 +119,14 @@
    ```
 * methods are overrided as if it where a member of the child class
 * the child class object cast as a parent class object _does not_ have access to the child members
+* we can put instances of different classes that share a parent class together in an array or arraylist
+
+   ```
+   Monster dracula, wolfman, zombie;
+
+   dracula = new Vampire();
+   wolfman = new Wolfman();
+   zombie = new Zombie;
+
+   Monster[] monsters = {dracula, wolfman, zombie};
+   ```
