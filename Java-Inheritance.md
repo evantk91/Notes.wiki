@@ -45,3 +45,15 @@
    }
    ```
 * the **final** keyword disallows any child classes from changing that method
+## Polymorphism
+* Polymorphism - a child class shares information and behavior of its parent while also incorporating its own functionality
+* Through inheritance, you can use a child in the same context as its parent
+
+   ```
+   String makeJuice(Fruit fruit) {
+      return "Apple juice and " + fruit.squeeze();
+   }
+
+   Orange orange = new Orange();
+   System.out.println(juicer.makeJuice(orange));
+   ```
