@@ -57,3 +57,57 @@
    Orange orange = new Orange();
    System.out.println(juicer.makeJuice(orange));
    ```
+* Advantages of Polymorphism:
+   * simplifying syntax
+   * reducing cognitive overload for developers
+* particularly helpful when we want to develop our own Java packages
+* Note: we cannot use a generic parent class instance where a child instance is required
+## Method Overiding
+* We can use polymorphism to override parent class methods
+* We do this when we want the child method to have the same name but behave a bit differently
+
+   ```
+   class BankAccount {
+      protected double balance;
+
+      public BankAccount(double balanceIn) {
+         balance = balanceIn;
+      }
+
+      public void printBalance() {
+         System.out.println("Your account balance is $" + balance);
+      }
+   }
+
+   class CheckingAccount extends BankAccount {
+      public CheckingAccount(double balance) {
+         super(balance);
+      }
+
+      @Override
+      public void printBalance() {
+         System.out.println("Your checking account is $" + balance);
+      }
+   }
+   ```
+
+* Note: in order to properly override, child method has the same method name, return type, and parameters
+* we can use super to call a superclass's method instead of the overriden subclass method
+
+   ```
+   class CheckingAccount extends BankAccount {
+      public CheckingAccount(double balance) {
+         super(balance);
+      }
+
+      @Override
+      public void printBalance() {
+         System.out.println("Your checking account is $" + balance);
+      }
+
+      public void checkBalance() {
+         printBalance();
+         super.printBalance();
+      }
+   }
+   ```
