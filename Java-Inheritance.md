@@ -11,6 +11,7 @@
       ...
    }
    ```
+* subclass has access to all variables and methods of the superclass
 * most Java programs utilize multiple classes
-* each class requires its own file
-* only one file runs the main() method
+   * each class requires its own file
+   * only one file runs the main() method
