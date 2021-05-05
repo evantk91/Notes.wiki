@@ -43,10 +43,10 @@
 
    ```
    int i = 0, j = 0;
-   while(i < wordData.length) {
+   while(i < charData.length) {
       j = 0;
-      while(j < wordData[i].length) {
-         System.out.println(wordData[i)[j] + ": [" + i + "[" + j + "]");
+      while(j < charData[i].length) {
+         System.out.println(charData[i)[j] + " ");
          j++;
       }
       i++;
