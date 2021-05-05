@@ -18,3 +18,8 @@
    ```
    double[][] doubleValues = {{1.5, 2.6, 3.7}, {7.5, 6.4, 5.3}, {9.8, 8.7, 7.6}, {3.6, 5.7, 7.8}};
    ```
+* we do this without defining the size initially
+## Accessing data
+* data is accessed using two indices
+   * the first index represents the sub array
+   * the second index represents the element in the sub array
