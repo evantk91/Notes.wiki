@@ -63,3 +63,21 @@
       System.out.println();
    }
    ```
+* **Row-Major Order**
+   * traversal path which moves horizontally through each row starting at the first row and ending with the last
+   * used to process data by row (row average or sum for example)
+   * enhanced for loops are always in row-major order
+* **Column-Major Order**
+   * traversal path moves vertically through each column
+   * use to process data by column (average daily temperature for example)
+
+   ```
+   double colSum = 0.0;
+   for(int o = 0; o < data[0].length; o++) {
+      colSum = 0.0;
+      for(int i = 0; i < data.length; i++) {
+         colSum += data[i][o];
+      }
+      System.out.println("Column: " + o +", Sum: " + colSum);
+   }
+   ```
