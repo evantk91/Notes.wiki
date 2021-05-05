@@ -23,3 +23,43 @@
 * data is accessed using two indices
    * the first index represents the sub array
    * the second index represents the element in the sub array
+## Traversing 2D Arrays
+* Given the following 2D array of character data:
+
+   ```
+   char[][] charData = {{'a', 'b', 'c', 'd', 'e', 'f'}, {'g', 'h', 'i', 'j', 'k', 'l'}};
+   ```
+* we can use a nested for loop as follows:
+
+   ```
+   for (int i = 0; i < charData.length; i++) {
+      for (int j = 0; j < charData[i].length; j++) {
+         System.out.println(charData[i][j] + " ");
+      }
+      System.out.println();
+   }
+   ```
+* we can similarly use a nested while loop as follows:
+
+   ```
+   int i = 0, j = 0;
+   while(i < wordData.length) {
+      j = 0;
+      while(j < wordData[i].length) {
+         System.out.println(wordData[i)[j] + ": [" + i + "[" + j + "]");
+         j++;
+      }
+      i++;
+   }
+   ```
+
+* we can use enhanced for loops without keeping track of indices
+
+   ```
+   for(char[] charRow : charData) {
+      for(char c: charRow) {
+         System.out.println(c + " ");
+      }
+      System.out.println();
+   }
+   ```
