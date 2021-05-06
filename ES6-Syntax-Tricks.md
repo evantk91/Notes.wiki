@@ -24,3 +24,24 @@
    const dogsName = 'Sir Woody BarksALot';
    const [title, lastName] = dogsName.split(' ');
    ```
+## Default value
+* function arguments can be given a default value that is used unless an argument is passed in at the function call
+* the parameter with a default value is typically listed last
+
+   ```
+   function discountedPrice(itemPrice, discount = 0.25) {
+      return itemPrice - (itemPrice * 0.25);
+   }
+   ```
+## rest parameter
+* allows you to collect the rest of your remaining arguments that you are passing into your function into an array
+* we might not know exactly how many arguments we want to pass into a function
+   
+   ```
+   function muppetLab(a, b, ...muppets) {
+      console.log(muppets);
+   }
+
+   muppetLab("Dr. Bunson", "Beaker", "Miss Piggy", "Kermit", "Animal"); => 
+   prints ["Miss Piggy", "Kermit", "Animal"]
+   ```
