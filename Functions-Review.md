@@ -41,3 +41,12 @@
       console.log('Yet more razzling');
    });
    ```
+## Function as an Expression
+* we can declare a variable and assign the function to the variable
+
+   ```
+   const fn = function() {
+      console.log("Yet more dazzling!!";
+   }
+   ```
+* function expressions are _not hoisted_ similar to any variable assignment
