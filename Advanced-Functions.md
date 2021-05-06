@@ -1,1 +1,1 @@
-* dd
+* [Functions Review](https://github.com/evantk91/Notes/wiki/Functions-Review)
