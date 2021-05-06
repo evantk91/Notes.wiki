@@ -33,7 +33,7 @@
       return itemPrice - (itemPrice * 0.25);
    }
    ```
-## rest parameter
+## Rest parameter
 * allows you to collect the rest of your remaining arguments that you are passing into your function into an array
 * we might not know exactly how many arguments we want to pass into a function
    
@@ -44,4 +44,29 @@
 
    muppetLab("Dr. Bunson", "Beaker", "Miss Piggy", "Kermit", "Animal"); => 
    prints ["Miss Piggy", "Kermit", "Animal"]
+   ```
+## Spread Operator
+* allows us to pass elements of an array into a function as an argument
+  
+   ```
+   function add(a, b, c) {
+      return a + b + c;
+   }
+   const arr = [1, 2, 3];
+
+   add(...arr);
+   ```
+* Whether rest or spread is used, depends on the context
+   * rest is used upon defining a function and its arguments
+   * spread is used when a function is called
+## Object Assign
+* allows us to combine properties from multiple objects into a single object
+* the first argument is the object into which all of the properties are merged
+* every additional object is an object whose properties we merge into the first argument
+* if multiple objects have the same key, the last key defined overwrites the key-value pair
+
+   ```
+   Object.assign({ eggs: 3 }, { chocolateChips: '1 cup', flour: '2 cups' }, { flour: '1/2 cup' });
+
+   //Object = {eggs: 3, chocolateChips: '1 cup', flour: '1/2 cup'}
    ```
