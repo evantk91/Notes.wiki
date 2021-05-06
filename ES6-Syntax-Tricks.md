@@ -70,3 +70,10 @@
 
    //Object = {eggs: 3, chocolateChips: '1 cup', flour: '1/2 cup'}
    ```
+* Object.assign() can be used to create a new object instead of modifying or overwriting an existing object
+
+   ```
+   function nondestructivelyUpdateObject(obj, key, value) {
+      return Object.assign({}, obj, { [key]: value });
+   }
+   ```
