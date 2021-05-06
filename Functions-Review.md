@@ -50,3 +50,13 @@
    }
    ```
 * function expressions are _not hoisted_ similar to any variable assignment
+## Instantly Invoked Function Expression (IIFE)
+* an anonymous function is defined and invoked immediately
+
+   ```
+   (function(baseNumber){ return baseNumber + 3 })(2);
+   ```
+* the first parentheses are interpreted as the function expression and the second parentheses invoke the function
+## Scope Chain
+* a function defined within another function has access to variables in the outer function(s)
+* however, functions do not have access to variables defined in functions nested inside them
