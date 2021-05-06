@@ -10,3 +10,34 @@
    }
    ```
 * razzle is the pointer in the above case
+* a function can be **hoisted** - called before they are defined
+* a function must be defined using a function declaration for hoisting to work
+
+   ```
+   razzle();
+   function razzle() {
+      console.log("You've been razzled!");
+   }
+   ```
+## Function Expressions
+* function expressions can return primitive values
+* function expressions can also return a function itself
+
+   ```
+   (function() {
+      console.log("Yet more razzling");
+   })
+   ```
+* the grouping operator is used to distinguish the above as a function expression rather than a function declaration
+* it tells JS to interpret as a value whats inside the parentheses
+## Anonymous Functions
+* function that does not have a name
+* anonymous functions cannot be called using a pointer
+* anonymous functions are commonly used as callbacks
+
+   ```
+   const button = document.getElementById('button');
+   button.addEventListener('click', function() {
+      console.log('Yet more razzling');
+   });
+   ```
