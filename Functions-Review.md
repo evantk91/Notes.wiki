@@ -111,4 +111,4 @@
       }
    )(2)
    ```
-* answer and theBase are closures, they have access to the base variable. When executed, they "let out" the values of the sum and the base number.
+* answer and theBase are **closures**, they have access to the base variable. When executed, they "let out" the values of the sum and the base number.
