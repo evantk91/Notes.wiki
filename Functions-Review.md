@@ -58,5 +58,57 @@
    ```
 * the first parentheses are interpreted as the function expression and the second parentheses invoke the function
 ## Scope Chain
+* JavaScript has "function-level" scope
 * a function defined within another function has access to variables in the outer function(s)
 * however, functions do not have access to variables defined in functions nested inside them
+
+   ```
+   function outer(greeting, msg="It's a fine day to learn") {
+      const innerFunction = function(name, lang="Python") {
+         return `${greeting}, ${name}! ${msg} ${lang}`;
+      }
+      return innerFunction("student", "JavaScript");
+   }
+
+   outer("Hello"); \\ => "Hello, student! It's a fine day to learn JavaScript"
+   ```
+* Note: the values being passed to the inner function have to be changed in the body of the outer function
+* Lets have the outer function return the inner function
+
+   ```
+   function outer(greeting, msg="It's a fine day to learn") {
+      const innerFunction = function(name, lang="Python") {
+         return `${greeting}, ${name}! ${msg} ${lang}`;
+      }
+      return innerFunction;
+   }
+
+   outer("Hello")("student", "JavaScript");
+   ```
+* We can tighten this up further by just returning the function expression
+
+   ```
+   function outer(greeting, msg="It's a fine day to learn") {
+      return const innerFunction = function(name, lang="Python") {
+         return `${greeting}, ${name}! ${msg} ${lang}`;
+      }
+   }
+
+   outer("Hello")("student", "JavaScript");
+   ```
+## Closure
+* we refer to the inner function as a **closure** - it encloses the function-level scope of its parent
+* it carries information it sees outside of the parent's scope
+
+   ```
+   const [answer, theBase] = (
+      function (thingToAdd) {
+         const base = 3;
+         return [
+            function() { return base + thingToAdd; },
+            function() { return base; }
+         ];
+      }
+   )(2)
+   ```
+* answer and theBase are closures, they have access to the base variable. When executed, they "let out" the values of the sum and the base number.
