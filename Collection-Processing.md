@@ -11,7 +11,7 @@
    * passing arguments based on each visited element in the collection
    * gather a new collection or combine into an aggregate result
 ## Review of Map and Reduce
-* map - produces a new array after "transforming" each element
+* **map** - produces a new array after "transforming" each element
    
    ```
    const mapToNegativize = function(arr) {
@@ -23,7 +23,7 @@
    }
    ```
 
-* reduce
+* **reduce**
    * starts with an initial value
    * we do some "work" involving each element and aggregate that work to the initial value
 
@@ -35,4 +35,29 @@
          }
          return result;
       }
-      ```  
+      ```
+## Using function callbacks
+* function callbacks can be used to reduce duplication
+* function callbacks are when a function expression or pointer is passed to a function
+
+   ```
+   function sayHello(name="") {
+      console.log(`Hello${name}`)
+   }
+
+   let sayHola = function(name="") {
+      console.log(`Hola${name}`)
+   }
+
+   functionUsingCallback(sayHello, sayHola, function(name="") {
+      console.log(`Ni Hao${name}`)
+   }, " Gary")
+
+   function functionUsingCallback(en, es, zh, name) {
+      en()
+      es()
+      zh()
+   }
+   ```
+* In JavaScript, the correspondence to the number of parameters specified is not enforced
+* The number of arguments expected is called _arity_
