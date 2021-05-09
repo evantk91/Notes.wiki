@@ -36,6 +36,7 @@
          return result;
       }
       ```
+* JavaScript has built in map and reduce functions, refer to documentation
 ## Using function callbacks
 * function callbacks can be used to reduce duplication
 * function callbacks are when a function expression or pointer is passed to a function
@@ -61,3 +62,23 @@
    ```
 * In JavaScript, the correspondence to the number of parameters specified is not enforced
 * The number of arguments expected is called _arity_
+## Array Element Finding
+* JavaScript has two methods used to locate data in an array
+* **IndexOf()**
+   * takes in two arguments the value searched for and the optional start position
+   * returns index of the first matching element
+   * returns -1 if the value is not found after the starting position
+* **find()**
+   * allows for passing in a callback
+   * automatically iterates through array, calls callback on each value, and returns the first element that satisfies the condition
+   * automatically passes three arguments to the callback: the current element of the array, the index of the current element and the array itself
+   * returns the first element that satisfies the callback
+
+      ```
+      function isOdd(element, index, array) {
+         return (element % 2 === 1);
+      }
+
+      [4, 6, 8, 10].find(isOdd);
+      ```
+   * Note: the callback does not have to use all three arguments passed to it
