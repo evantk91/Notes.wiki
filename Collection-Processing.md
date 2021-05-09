@@ -9,4 +9,30 @@
 * we need to understand:
    * capturing work using anonymous functions
    * passing arguments based on each visited element in the collection
-   * gather a new collection or combine into an aggregate result  
+   * gather a new collection or combine into an aggregate result
+## Review of Map and Reduce
+* map - produces a new array after "transforming" each element
+   
+   ```
+   const mapToNegativize = function(arr) {
+      let result = [];
+      for(let i = 0; i < arr.length; i++) {
+         result.push(arr[i] * -1);
+      }
+      return result;
+   }
+   ```
+
+* reduce
+   * starts with an initial value
+   * we do some "work" involving each element and aggregate that work to the initial value
+
+      ```
+      const reduceToTotal = function(arr, start=0) {
+         let result = start;
+         for(let i = 0; i < arr.length; i++) {
+            result += arr[i];
+         }
+         return result;
+      }
+      ```  
