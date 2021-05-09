@@ -82,3 +82,8 @@
       [4, 6, 8, 10].find(isOdd);
       ```
    * Note: the callback does not have to use all three arguments passed to it
+## forEach method
+* map and reduce are the child of the forEach processing method
+* We want to avoid forEach since it communicates the least to other programmers
+* forEach is best used when we need to cause some sort of "side effect" such as printing information to the screen
+* forEach can also be useful when you are directly mutating the input
