@@ -87,3 +87,4 @@
 * We want to avoid forEach since it communicates the least to other programmers
 * forEach is best used when we need to cause some sort of "side effect" such as printing information to the screen
 * forEach can also be useful when you are directly mutating the input
+## 
