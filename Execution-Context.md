@@ -17,5 +17,27 @@
 * When a function is called, it is provided an execution context
 * execution context is an object either implicitly or explicitly passed
 * we can explicitly pass a context using the methods call, apply and bind
-## this keyword
-* returns the current execution context while the function is being run
+## Access Implicitly Set Context in an Object 
+* when a function is called, it gets an execution context passed in
+* the context will be whatever the function is 'called on'
+   
+   ```
+   let speak = function() { return `It ain't easy being ${this.name}` }
+   let frog = { name: "Kermit" }
+   let pig = { name: "Miss Piggy" }
+   frog.speak = speak
+   pig.speak = speak
+   frog.speak()
+   pig.speak()
+   ```
+## Accessing Implicitly Set Global Object in a Function Expression
+* when a function is invoked and its not defined inside an object, JavaScript invisibly adds the global object
+* in the browser environment, the global object is the **window**
+
+   ```
+   let contextReturner = function() {
+      return this
+   }
+
+   contextReturner() === window //=> true
+   ```
