@@ -1,13 +1,15 @@
 ## Introduction
-* execution context - when functions run, they have an associated object that goes along with them which they can access by the keyword this
-* this - reference to the object that represents the function's execution context
-* call
-   * a method on a function that calls the function
-   * provide a new execution context as the first argument
-   * the arguments you want to send to the function after the first argument
-* apply
-   * a method on a function that calls the function
-   * provide a new execution context as the first argument
-   * the arguments you want to send to the function as an array
-* bind
-   * returns a copy of the function but with the execution context set to the argument thats passed to bind
+* Execution context can be used to refactor our code
+* Key definitions:
+   * **execution context** - when functions run, they have an associated object that goes along with them which they can access by the keyword this
+   * **this** - reference to the object that represents the function's execution context
+   * **call**
+      * a method on a function that calls the function
+      * provide a new execution context as the first argument
+      * the arguments you want to send to the function after the first argument
+   * **apply**
+      * a method on a function that calls the function
+      * provide a new execution context as the first argument
+      * the arguments you want to send to the function as an array
+   * **bind**
+      * returns a copy of the function but with the execution context "set" to the argument thats passed to bind
