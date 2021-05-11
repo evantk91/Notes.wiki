@@ -31,7 +31,7 @@
    pig.speak()
    ```
 ## Accessing Implicitly Set Global Object in a Function Expression
-* when a function is invoked and its not defined inside an object, JavaScript invisibly adds the global object
+* when a function is invoked and its not defined inside an object, JavaScript invisibly adds the **global object**
 * in the browser environment, the global object is the **window**
 
    ```
@@ -40,4 +40,29 @@
    }
 
    contextReturner() === window //=> true
+   ```
+## Prevent Implicitly Setting a Global Object in Function Calls
+* "use strict" inside of a function will stop passing the implicit execution context of the global object
+* If "use strict" is placed at the top of a JavaScript file, it will apply this rule to all functions
+
+   ```
+   function noInferringAllowed() {
+      "use strict"
+      return this
+   }
+
+   noInferringAllowed() === undefined //=> true
+   ```
+## Access Implicitly Set New Object in Object-Oriented Programming Constructor
+* this is implicitly set when new instances of classes are created
+
+   ```
+   class Poodle {
+      constructor(name, pronoun) {
+         this.name = name;
+         this.pronoun = pronoun;
+         this.sonicAttack = "ear-rupturing atomic bark"
+         this.mostHatedThing = "noises in the apartment hallway"
+      }
+   }
    ```
