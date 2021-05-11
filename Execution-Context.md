@@ -13,3 +13,9 @@
       * the arguments you want to send to the function as an array
    * **bind**
       * returns a copy of the function but with the execution context "set" to the argument thats passed to bind
+## Execution Context
+* When a function is called, it is provided an execution context
+* execution context is an object either implicitly or explicitly passed
+* we can explicitly pass a context using the methods call, apply and bind
+## this keyword
+* returns the current execution context while the function is being run
