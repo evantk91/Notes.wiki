@@ -66,3 +66,51 @@
       }
    }
    ```
+## Explicit Override Context
+* call and apply allow us to override the execution context
+* instead of passing in a record as a parameter, it can be assumed as a context and thus accessible via **this**
+* call and apply take in a **thisArg** as the first argument. The argument becomes the **this** inside of the function.
+
+   ```
+   let asgardianBrothers = [
+      {
+         firstName: "Thor",
+         familyName: "Odinsson"
+      },
+      {
+         firstName: "Loki",
+         familyName: "Laufeysson-Odinsson"
+      }
+   ]
+
+   function introWithContext(line) {
+      return `${this.firstName} ${this.familyName} says: ${line}`
+   }
+
+   let phrase = "I like this brown drink very much, bring me another!"
+   introWithContext.call(asgardianBrothers[0], phrase);
+   ```
+* suppose we can to create a function that is permanently bound to an object
+* bind method returns a function that is "hard set" to what is pass into bind
+* bind makes a copy of the functionality but will all this references locked in place
+
+   ```
+   let asgardianBrothers = [
+      {
+         firstName: "Thor",
+         familyName: "Odinsson"
+      },
+      {
+         firstName: "Loki",
+         familyName: "Laufeysson-Odinsson"
+      }
+   ]
+
+   function introWithContext(line) {
+      return `${this.firstName} ${this.familyName} says: ${line}`
+   }
+
+   let thorIntro = introWithContext.bind(asgardianBrothers[0]) 
+   thorIntro("Hi, Jane");
+   thorIntro("I love snakes");
+   ```
