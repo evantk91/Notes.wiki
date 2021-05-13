@@ -195,3 +195,18 @@
       printCard.call(configuration)
       ```
     * In ES6, the arrow function expression allows us to automatically bound a function to its parent's context without creating a context of its own
+    * arrow functions are more predictable since they do not create their own context
+    * arrow functions are used commonly as anonymous functions passed as first-class data into another function
+
+      ```
+      let printCard = function() {
+         console.log(this.frontContent)
+         console.log(this.insideContent)
+
+         let outerContext = this
+
+         this.signatories.forEach(s => console.log(`${this.closing[s]}, ${s}`))
+      }
+
+      printCard.call(configuration)
+      ```
