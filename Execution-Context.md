@@ -141,3 +141,66 @@
       })
    }
    ```
+* Inside the forEach, the execution context is not the configuration object. It is the global object
+* A function defaults to the global scope as its execution context and it does not get its parents execution context automatically
+* Several solutions to this issue:
+   * we could pass an argument for thisArg after the function expression. This explicitly provides a context for the function.
+ 
+      ```
+      let configuration = {
+         frontContent: "Happy Birthday, Odin One-Eye!",
+         insideContent: "From Asgard to Nifelheim, you're the best all-father ever. \n\nLove",
+         closing: {
+            "Thor": "Admiration, respect, and love",
+            "Loki": "Your son"
+         },
+         signatories: [
+            "Thor",
+            "Loki"
+         ]
+      }
+
+      let printCard = function() {
+         console.log(this.frontContent)
+         console.log(this.insideContent)
+   
+         this.signatories.forEach(function(signatory) {
+            let message = `${this.closing[signatory]}, ${signatory}`
+            console.log(message)
+         }, this)
+      }
+
+      printCard.call(configuration)
+      ```
+   * we could also accomplish this similarly using bind
+
+      ```
+      let configuration = {
+         frontContent: "Happy Birthday, Odin One-Eye!",
+         insideContent: "From Asgard to Nifelheim, you're the best all-father ever. \n\nLove",
+         closing: {
+            "Thor": "Admiration, respect, and love",
+            "Loki": "Your son"
+         },
+         signatories: [
+            "Thor",
+            "Loki"
+         ]
+      }
+
+      let printCard = function() {
+         console.log(this.frontContent)
+         console.log(this.insideContent)
+
+         let contextBoundForEachExpr = function(signatory) {
+            let message = `${this.closing[signatory]}, ${signatory}`
+            console.log(message)
+         }.bind(this)
+   
+         this.signatories.forEach(contextBoundForEachExpr)
+      }
+
+      printCard.call(configuration)      
+      ```
+
+
