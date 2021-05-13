@@ -147,19 +147,6 @@
    * we could pass an argument for thisArg after the function expression. This explicitly provides a context for the function.
  
       ```
-      let configuration = {
-         frontContent: "Happy Birthday, Odin One-Eye!",
-         insideContent: "From Asgard to Nifelheim, you're the best all-father ever. \n\nLove",
-         closing: {
-            "Thor": "Admiration, respect, and love",
-            "Loki": "Your son"
-         },
-         signatories: [
-            "Thor",
-            "Loki"
-         ]
-      }
-
       let printCard = function() {
          console.log(this.frontContent)
          console.log(this.insideContent)
@@ -172,22 +159,9 @@
 
       printCard.call(configuration)
       ```
-   * we could also accomplish this similarly using bind
+   * we could also accomplish this similarly using **bind**
 
       ```
-      let configuration = {
-         frontContent: "Happy Birthday, Odin One-Eye!",
-         insideContent: "From Asgard to Nifelheim, you're the best all-father ever. \n\nLove",
-         closing: {
-            "Thor": "Admiration, respect, and love",
-            "Loki": "Your son"
-         },
-         signatories: [
-            "Thor",
-            "Loki"
-         ]
-      }
-
       let printCard = function() {
          console.log(this.frontContent)
          console.log(this.insideContent)
@@ -202,5 +176,22 @@
 
       printCard.call(configuration)      
       ```
+    * We could assign the context to a variable and leverage function level scope to regain access to the outer context
+    * by using an assignment, we put the original context within the function level scope that the inner function encloses as a closure
 
+      ```
+      let printCard = function() {
+         console.log(this.frontContent)
+         console.log(this.insideContent)
 
+         let outerContext = this
+
+         this.signatories.forEach(function(signatory) {
+            let message = `${outerContext.closing[signatory]}, ${signatory}`
+            console.log(message)
+         })
+      }
+
+      printCard.call(configuration)
+      ```
+    * In ES6, the arrow function expression allows us to automatically bound a function to its parent's context without creating a context of its own
