@@ -1,1 +1,18 @@
 ## Introduction
+* process of building software by composing pure functions, avoiding shared state, mutable data, and side-effects
+* declarative rather than imperative, application state flows through pure functions
+* tends to be more concise, more predictable and easier to test
+## Pure Function
+* function where given the _same_ inputs always returns the _same_ output
+* no associated side effects
+* **referential transparency**
+   * you can replace a function call with its resulting value without changing the meaning of the program
+   * if the function has side effects such as logging to the console, it does not have **referential transparency** 
+* pure functions must not rely on or alter any external mutable state
+## Function Composition
+* the process of combining two or more functions in order to produce a new function
+* important step towards understanding how software is constructed using functional programming
+## Shared State
+* any variable, object or memory space that exists in a shared scope or as the property of an object being passed between scopes
+* functional programming avoids shared state
+* functional programming relies on immutable data structures and pure calculations to derive _new data_ from __existing data__
