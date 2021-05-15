@@ -17,3 +17,17 @@
 * functional programming avoids shared state
 * functional programming relies on immutable data structures and pure calculations to derive _new data_ from _existing data_
 * the problem with shared state is that in order to understand the effects of a function, you need to know the entire history of every shared variable that the function uses or affects
+* another common problem is changing the order in which functions are called can cause failures 
+* **removing function call timing dependency can eliminate an entire class of bugs**
+## Immutability
+* **immutable** object is an object that cannot be modified after creation
+* without immutability, data flow can be lossy
+* immutable objects can be created by freezing the object
+
+   ```
+   const a = Object.freeze({
+      foo: 'Hello',
+      bar: 'world',
+      baz: '!'
+   });
+   ```
