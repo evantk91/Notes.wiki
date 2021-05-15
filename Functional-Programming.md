@@ -32,4 +32,9 @@
    });
    ```
 * **trie** data structures are special immutable data structures
-   * structural sharing is used to share reference memory locations for all the parts of the object which are unchanged after an object has been copied by an operator
+   * **structural sharing** is used to share reference memory locations for all the parts of the object which are unchanged after an object has been copied by an operator
+   * several libraries take advantage of tries
+## Side Effects
+* any application state change that is observable outside the function other than its return value
+* side effects are mostly avoided in functional programming
+* side effect actions need to be _isolated_
