@@ -31,3 +31,5 @@
       baz: '!'
    });
    ```
+* **trie** data structures are special immutable data structures
+   * structural sharing is used to share reference memory locations for all the parts of the object which are unchanged after an object has been copied by an operator
