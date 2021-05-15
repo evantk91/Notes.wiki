@@ -15,4 +15,4 @@
 ## Shared State
 * any variable, object or memory space that exists in a shared scope or as the property of an object being passed between scopes
 * functional programming avoids shared state
-* functional programming relies on immutable data structures and pure calculations to derive _new data_ from __existing data__
+* functional programming relies on immutable data structures and pure calculations to derive _new data_ from _existing data_
