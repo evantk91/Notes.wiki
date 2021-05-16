@@ -44,4 +44,32 @@
 * higher offer functions are used to:
    * abstract or isolate actions, effects, or sync flow control
    * create utilities which can act on a wide variety of data types
-   * 
+   * partially apply a function to its arguments or create a curried function for the purpose of reuse or function composition
+   * take a list of functions and return some composition of those input functions
+## Containers, Functors, Lists, and Streams
+* **functor** - a container which has an interface which can be used to apply a function to the values inside it
+* in the case of Array.prototype.map(), the functor is an array
+* we can abstract the data type from the mapping utility to make map() usable with any data type
+## Declarative vs. Imperative
+* functional programming is a **declarative** paradigm meaning that the program logic is expressed without explicitly describing the flow control
+* **imperative** programming spend lines of code describing the specific steps used to achieve the desired results
+* imperative:
+
+   ```
+   const doubleMap = numbers => {
+      const doubled = [];
+      for(let i = 0; i < numbers.length; i++) {
+         doubled.push(numbers[i] * 2);
+      }
+      return doubled;
+   };
+
+   console.log(doubleMap([2, 3, 4]));
+   ```
+* declarative:
+ 
+   ```
+   const doubleMsp = numbers => numbers.map(n => n * 2);
+
+   console.log(doubleMap([2, 3, 4]));
+   ```
