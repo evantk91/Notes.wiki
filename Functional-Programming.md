@@ -38,3 +38,10 @@
 * any application state change that is observable outside the function other than its return value
 * side effects are mostly avoided in functional programming
 * side effect actions need to be _isolated_
+## Reusability Through Higher Order Functions
+* first class functions allow us to treat functions as data
+* higher order function is any function which takes a function as an argument, returns a function or both
+* higher offer functions are used to:
+   * abstract or isolate actions, effects, or sync flow control
+   * create utilities which can act on a wide variety of data types
+   * 
