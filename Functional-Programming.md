@@ -73,3 +73,5 @@
 
    console.log(doubleMap([2, 3, 4]));
    ```
+* declarative code relies on expressions which are evaluated to some value and the resulting value is used
+
