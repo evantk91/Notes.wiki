@@ -1,1 +1,1 @@
-* Introduction
+* [Object Orientation: Introduction](https://github.com/evantk91/Notes/wiki/Object-Orientation:-Introduction)
