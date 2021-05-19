@@ -28,3 +28,8 @@
       }
    }
    ```
+* We can initialize an instance of the class as follows:
+
+   ```
+   let evan = new Person('Evan', 34);
+   ```
