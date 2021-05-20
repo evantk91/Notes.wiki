@@ -24,11 +24,17 @@
 
 * the issue with this is it is not clear that the object is a user
 * we tell JavaScript to specify the object as a specific type using the keyword **new**
-* In order to use new, we need to write a constructor function
+* In order to use new, we need to write a **constructor** function
+   * this tells function to set properties on _itself_
+   * **new** keyword tells function to create a copy of itself and set the properties on the new copy leaving the original _unchanged_
+   * the _new copy_ is passed into the constructor function
 
    ```
    function User(name, email) {
       this.name = name;
       this.email = email;
    }
-   ``` 
+
+   let lauren = new User("Lauren", "lauren@example.com");
+   ```
+* One problem with this design is it is incredibly memory inefficient 
