@@ -22,3 +22,25 @@
    }
    ```
 * In addition to inheriting functionality, each child class extends the functionality of the parent
+## Use of the super method
+* In a child class contstructor, **super** method is used to call the parent constructor before continuing with the child constructor
+* if we need to define custom behavior in a child constructor we can do so without having to override or ignore the parent
+
+   ```
+   class Dog extends Pet {
+      constructor(name, breed) {
+         super(name);
+         this.breed = breed;
+      } 
+   }
+   ```
+* the super keyword can also be used as an object when referring to a parent class' properties or methods
+
+   ```
+   get info() {
+      if(super.owner) {
+         return `${this.name} is a ${this.breed} owned by ${super.owner}`;
+      }
+      return `${this.name} is a ${this.breed}`;
+   }
+   ```
