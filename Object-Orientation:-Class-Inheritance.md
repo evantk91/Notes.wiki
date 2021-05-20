@@ -44,3 +44,4 @@
       return `${this.name} is a ${this.breed}`;
    }
    ```
+* using super as an object is useful in situations where a parent class contains a static method that we want to expand on in a child class
