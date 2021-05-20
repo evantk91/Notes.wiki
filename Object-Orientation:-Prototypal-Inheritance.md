@@ -37,4 +37,20 @@
 
    let lauren = new User("Lauren", "lauren@example.com");
    ```
-* One problem with this design is it is incredibly memory inefficient 
+* One problem with this design is it is incredibly memory inefficient
+## Using Prototypes
+* when instances of a class share a method, we can place the method in a place called the "prototype"
+* we can access the **prototype** of a constructor function by adding the attribute to the class name
+
+   ```
+   function User(name, email) {
+      this.name = name;
+      this.email = email;
+   }
+
+   User.prototype.sayHello = function() {
+      console.log(`Hello everybody, my name is ${this.name}`);
+   }
+   ```
+* the prototype is an object
+* sharing methods between instances of a class improves efficiency   
