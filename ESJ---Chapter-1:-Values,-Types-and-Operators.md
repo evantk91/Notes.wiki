@@ -40,3 +40,18 @@
    ```
    condition ? run if condition is true : run if condition is false
    ```
+## Empty Values
+* **null** and **undefined** denotes the absence of a meaningful value
+* values that carry no information
+* many operations that don't produce a meaningful value yield undefined since they have to yield some value
+## Automatic Type Conversion
+* **type coercion** - JavaScript will convert value types to allow an operation to take place
+* When null or undefined occurs on either side of the == operator, it produces true only if both sides are one of either null or undefined
+   * this is useful when you want to test whether a value has a real value
+* **strict equality/inequality** can be tested using === and !==
+## Short-Circuiting of Logical Operators
+* operands are converted to boolean values and returns either the original left hand side or right hand side
+
+   ```
+   console.log(null || "user") => user
+   ```
