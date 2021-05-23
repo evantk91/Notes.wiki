@@ -13,4 +13,5 @@
 * [JavaScript Backend Development](https://github.com/evantk91/Notes/wiki/JavaScript-Backend-Development)
 * [ES6 Syntax Tricks](https://github.com/evantk91/Notes/wiki/ES6-Syntax-Tricks)
 * [Advanced Functions](https://github.com/evantk91/Notes/wiki/Advanced-Functions)
-* [Object Orientation](https://github.com/evantk91/Notes/wiki/Object-Orientation-in-JavaScript) 
+* [Object Orientation](https://github.com/evantk91/Notes/wiki/Object-Orientation-in-JavaScript)
+* [Eloquent JavaScript](https://github.com/evantk91/Notes/wiki/Eloquent-JavaScript) 
