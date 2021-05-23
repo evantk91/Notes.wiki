@@ -10,3 +10,8 @@
 ## What is JavaScript?
 * introduced in 1995 as a way to off programs to web pages in the Netscape Navigator browser
 * JavaScript is _ridiculously liberal_ in what it allows
+   * this actually makes finding programs in your programs harder since the system will not point them out to you
+   * flexibility allows for a lot of techniques that are impossible in more rigid languages
+* JavaScript is an evolving languages with updates coming out every year
+* Some databases use JavaScript as their scripting and query language
+* Node.js provides an environment for programming JavaScript outside of the browser
