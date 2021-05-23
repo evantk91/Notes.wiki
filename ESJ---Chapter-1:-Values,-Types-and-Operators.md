@@ -35,4 +35,8 @@
 ## Logical Operators
 * $$ (AND), || (OR), and ! (NOT)
 * || has the lowest precedence, then &&, then comparison operators, then the rest
-* conditional or **ternary** operator - condition ? run if condition is true : run if condition is false
+* conditional or **ternary** operator
+ 
+   ```
+   condition ? run if condition is true : run if condition is false
+   ```
