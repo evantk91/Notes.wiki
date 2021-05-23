@@ -32,3 +32,7 @@
 * When comparing strings, characters are converted to their unicode values and compared from left to right
    * uppercase characters are always less than lowercase characters
 * NaN is the only value in JavaScript that is not equal to itself
+## Logical Operators
+* $$ (AND), || (OR), and ! (NOT)
+* || has the lowest precedence, then &&, then comparison operators, then the rest
+* conditional or **ternary** operator - condition ? run if condition is true : run if condition is false
