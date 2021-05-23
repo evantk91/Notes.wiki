@@ -50,8 +50,15 @@
    * this is useful when you want to test whether a value has a real value
 * **strict equality/inequality** can be tested using === and !==
 ## Short-Circuiting of Logical Operators
-* operands are converted to boolean values and returns either the original left hand side or right hand side
+* || operator - operands are converted to boolean values and returns either the original left hand side or right hand side
 
    ```
    console.log(null || "user") => user
    ```
+* we can use this functionality to set up a default value. If the initial value can be converted to false, you will get the replacement value.
+* && operator - when the value to the left is converted to false, it returns that value and otherwise it returns the value to the right
+
+   ```
+   console.log(null || "user") => null
+   ```
+* **short-circuit evaluation** - the right operand is only evaluated if necessary 
