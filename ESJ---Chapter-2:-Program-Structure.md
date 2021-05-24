@@ -48,4 +48,21 @@
 ## Dispatching on a Value With Switch
 * allows for expressing multiple cases for a condition 
 * program will execute at the label that corresponds to the value given to the switch statement or at default if no matching value is found
-* it will continue executing across other labels until a break statement is reached  
+* it will continue executing across other labels until a break statement is reached
+
+   ```
+   switch(prompt("What is the weather like?")) {
+      case "rainy":
+         console.log("Remember to bring an umbrella.");
+         break;
+      case "sunny":
+         console.log("Dress lightly.");
+      case "cloudy":
+         console.log("Go outside.");
+         break;
+      default:
+         console.log("Unknown weather type!");
+         break;
+   }
+   ```
+* the above switch statement will print out "go outside" for both "sunny" and "cloudy" cases  
