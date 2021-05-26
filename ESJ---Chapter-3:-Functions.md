@@ -75,7 +75,7 @@
 * When called, a function body sees the environment _in which it is created_, not the environment in which it is called
 ## Recursion
 * a function that calls itself
-* recursive solutions are slower than iterative solutions
+* recursive solutions are **slower** than iterative solutions
 * speed vs. elegance
 * recursion can be the best way to solve certain problems that require exploring and processing branches
 
@@ -94,3 +94,14 @@
       return find(1, "1");
    }
    ```
+## Growing Functions
+* two natural ways to write functions:
+   * taking repeated functionality out and putting it into a function
+   * you need a functionality that you haven't written yet that deserves its own function
+* try to use a _single concept_ when naming a function
+* useful principle is to not add cleverness unless you need it
+## Functions and Side Effects
+* functions that create values are easier to combine in new ways than functions that directly perform side effects
+* **pure function** - value producing function that has no side effects and does not rely on the side effects of other code
+* pure functions can be replaced by its return value without changing the meaning of the code
+* side effects can be useful for certain purposes
