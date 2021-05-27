@@ -166,4 +166,19 @@
          Math.sqrt((n10 + n11) * (n00 + n01) * (n01 + n11) * (n00 + n10));
    }
    ```
+## JSON
+* objects and arrays are stored in memory as sequences of bits holding addresses of their contents
+* to send data over the network we can serialize the data as **JSON**
+* JSON is widely used as a data storage and communications format
+* JSON is similar to JavaScript objects
+   * all property names are surrounded by double quotes
+   * only simple data expressions are allowed
+   * no function calls or bindings
+
+   ```
+   {
+      "squirrel": false,
+      "events": ["work", "touched tree", "pizza", "running"]
+   }
+   ```
  
