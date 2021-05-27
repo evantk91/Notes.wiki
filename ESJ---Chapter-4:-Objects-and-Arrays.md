@@ -8,3 +8,17 @@
    let listOfNumbers = [2, 3, 5, 7, 11];
    ```
 * first index of array is zero and the element of the array is accessed with the index
+## Properties
+* property can be accessed with the property name using dot notation
+
+   ```
+   value.x
+   ```
+* dot notation only works with names that are valid binding names
+* property can be accessed using square brackets where the expression between the brackets is evaluated to get the property name
+
+   ```
+   value[x]
+   ```
+* elements in an array are stored as the array's properties accessed using the index
+## Methods
