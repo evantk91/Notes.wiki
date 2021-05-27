@@ -91,3 +91,57 @@
    //not allowed
    score = {visitors: 1, home: 1}
    ```
+## Arrays Loops
+* Array for loops can be simplified if the counter is not explicitly used
+* the loop will loop over every element of the value after the keyword **of**
+
+   ```
+   for(let entry of JOURNAL) {
+      console.log(`${entry.events.length} events.`);
+   }
+   ```
+## Other Object Related Concepts
+* we can use shorthand notation to represent a key value pair such as {events: events}
+* if a property name in brace notation is not followed by a value, its value is taken from the binding with the same name
+
+   ```
+   let journal = [];
+   function addEntry(events, squirrel) {
+      journal.push({events, squirrel});
+   }
+   ```
+* Arrays have several built-in useful methods
+   * unshift()
+   * shift()
+   * indexOf() - looks for a single array element
+   * lastIndexOf()
+   * slice()
+   * concat()
+* Strings have several built-in useful methods
+   * slice()
+   * indexOf() - can search for a string containing more than one character
+   * trim()
+   * padStart()
+   * split()
+   * join()
+   * repeat()
+## Rest Parameters
+* useful for a function to accept any number of arguments
+* the rest parameter is bound to an array containing all further arguments
+  
+   ```
+   function max(...numbers) {
+      let result = -Infinity;
+      for (let number of numbers) {
+         if (number > result) result = number;
+      }
+      return result;
+   }
+   ```
+* you can similarly call the function using the **spread** operator
+* this "spreads" out the array to be included in the function call as arguments
+
+   ```
+   let numbers = [5, 1, 7];
+   max(9, ...numbers, 2);
+   ``` 
