@@ -62,3 +62,31 @@
    ```
 * Arrays are just specialized objects for storing sequences of things
 ## Mutability
+* numbers, strings, and booleans are immutable as in the values themselves cannot be changed
+   * you can combine them and derive values from them
+* objects are mutable
+   * object values have different references in the same object
+   * two different object can contain the _same reference_
+
+   ```
+   let object1 = {value: 10};
+   let object2 = object1;
+   let object3 = {value: 10};
+
+   console.log(object1 == object2);  // => true
+   console.log(object1 == object3);  // => false
+
+   object1.value = 15;
+   console.log(object2.value); // => 15
+   console.log(object3.value); // => 10
+   ```
+* object1 and object2 reference the same object (changing object1 also changes object2)
+* if an object is defined with a const binding, its reference _cannot change_ but its contents _can_
+
+   ```
+   const score = {visitors: 0, home: 0};
+   //allowed
+   score.visitors = 1;
+   //not allowed
+   score = {visitors: 1, home: 1}
+   ```
