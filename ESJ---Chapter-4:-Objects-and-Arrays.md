@@ -144,4 +144,26 @@
    ```
    let numbers = [5, 1, 7];
    max(9, ...numbers, 2);
-   ``` 
+   ```
+## Math Object
+* used as a container to group a bunch of related functionality
+* this prevents the function from being defined globally. Having too many global bindings pollutes the namespace and can lead to accidentally overwriting binding values.
+* almost never useful as a value alone
+* Some useful math methods and properties:
+   * Math.sin(), Math.cos(), Math.tan(), Math.acos(), Math.asin(), Math.atan()
+   * Math.PI
+   * Math.random()
+   * Math.floor()
+   * Math.ceil()
+   * Math.round()
+   * Math.abs()
+## Destructuring
+* If you know the values you are binding in an array, you can use square brackets to "look inside" of the value, binding its contents
+
+   ```
+   function phi([n00, n01, n10, n11]) {
+      return (n11 * n00 - n10 * n01) / 
+         Math.sqrt((n10 + n11) * (n00 + n01) * (n01 + n11) * (n00 + n10));
+   }
+   ```
+ 
