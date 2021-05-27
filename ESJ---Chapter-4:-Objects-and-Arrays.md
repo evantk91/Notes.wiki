@@ -62,9 +62,9 @@
    ```
 * Arrays are just specialized objects for storing sequences of things
 ## Mutability
-* numbers, strings, and booleans are immutable as in the values themselves cannot be changed
+* numbers, strings, and booleans are **immutable** as in the values themselves cannot be changed
    * you can combine them and derive values from them
-* objects are mutable
+* objects are **mutable**
    * object values have different references in the same object
    * two different object can contain the _same reference_
 
