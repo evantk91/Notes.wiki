@@ -81,6 +81,7 @@
    console.log(object3.value); // => 10
    ```
 * object1 and object2 reference the same object (changing object1 also changes object2)
+* objects are compared by identity not by contents
 * if an object is defined with a const binding, its reference _cannot change_ but its contents _can_
 
    ```
