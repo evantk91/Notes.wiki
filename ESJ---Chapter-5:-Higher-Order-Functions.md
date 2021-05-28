@@ -71,3 +71,53 @@
       });
    });
    ```
+## Filtering Function
+* One area where higher-order functions shine is data processing
+* to filter out elements that don't pass a test, we can use the following
+
+   ```
+   function filter(array, test) {
+      let passed = [];
+      for(let element of array) {
+         if(test(element)) {
+            passed.push(element);
+         }
+      }
+      return passed;
+   }
+
+   filter(SCRIPTS, script => script.living);
+   ```
+* this function is a pure function and does not modify the array it is passed in
+## Transforming with Map
+* the **map** method transforms an array by applying a function to all its elements and building a new array from the returned values
+* the new array will have the same length as the input array
+
+   ```
+   function map(array, transform) {
+      let mapped = [];
+      for(let element of array) {
+         mapped.push(transform(element));
+      }
+      return mapped;
+   }
+
+   map(rtlScripts, s => s.name);
+   ```
+## Summarizing with Reduce
+* another common operation is computing a single value from the array
+* summing a collection, finding the script with the most characters can be done with **reduce**
+* it builds a value by repeatedly taking a single element from the array and combining it with the current value
+
+   ```
+   function reduce(array, combine, start) {
+      let current = start;
+      for(let element of array) {
+         current = combine(current, element);
+      }
+      return current;
+   }
+
+   reduce([1, 2, 3, 4], (a, b) => a + b, 0);
+   ```
+   
