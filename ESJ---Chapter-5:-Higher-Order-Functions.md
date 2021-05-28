@@ -120,4 +120,27 @@
 
    reduce([1, 2, 3, 4], (a, b) => a + b, 0);
    ```
+* we can use reduct to repeatedly compare elements
+
+   ```
+   SCRIPTS.reduce((a, b) => {
+      return characterCount(a) < characterCount(b) ? b : a;
+   });
+   ```
+## Composability
+* Higher order functions allow you to compose operations
+* lets write code to find the average year of origin for living and dead scripts in the data set
+
+   ```
+   function average(array) {
+      return array.reduce((a, b) => a + b) / array.length;
+   }
+
+   Math.round(average(SCRIPTS.filter(s => s.living).map(s => s.year)));
+   Math.round(average(SCRIPTS.filter(s => !s.living).map(s => s.year)));
+   ```
+* writing the computation in this way makes the code a lot more organized and readable
+* intermediate results can be picked out coherently
+* **readability** comes at the cost of **efficiency**
+
    
