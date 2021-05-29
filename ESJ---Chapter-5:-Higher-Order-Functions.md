@@ -142,5 +142,72 @@
 * writing the computation in this way makes the code a lot more organized and readable
 * intermediate results can be picked out coherently
 * **readability** comes at the cost of **efficiency**
-
+## Strings and Character Codes
+* Each script has a array of character code ranges associated with it
+* Given a character code, we can write a function that finds the corresponding script
    
+   ```
+   function characterScript(code) {
+      for (let script of SCRIPTS) {
+         if(script.ranges.some(([from, to]) => {
+            return code >= from && code < to;
+         })) {
+            return script;
+         }
+      }
+      return null;
+   }
+   ```
+* the **some** method takes a test function and tells whether that function returns true for any of the elements in the array
+* JavaScript strings are encoded as a sequence of **code units**
+   * **UTF-16** is the format used by JavaScript strings
+   * some characters such as emojis require the use of two-unit characters
+   * unfortunately, operations on strings deal with code units only
+   * common methods:
+      * **charCodeAt()** - gives you a code unit, not a full character code
+      * **codePointAt()** - gives full Unicode character code 
+      * note argument passed into codePointAt() is still an index into a sequence of code units
+## Recognizing Text
+* We can write a function that count characters that belong to each script
+
+   ```
+   function countBy(items, groupName) {
+      let counts = [];
+      for(let item of items) {
+         let name = groupName(item);
+         let known = counts.findIndex(c => c.name == name);
+         if(known == -1) {
+            counts.push({name, count: 1});
+         } else {
+            counts[known].count++;
+         }
+      }
+      return counts;
+   }
+
+   countBy([1, 2, 3, 4, 5], n => n > 2);
+   ```
+* countBy returns an array of objects, each of which names a group and tells you the number of elements found in the group
+* **findIndex** is an array method that funds the first value for which the given function returns true
+* Using countBy, we can write the function that tells us which scripts are used in a piece of text
+
+   ```
+   function textScripts(text) {
+      //counts characters by name
+      //using characterScript to assign a script name
+      /// filter drops every entry for "none"
+      let scripts = countBy(text, char => {
+         let script = characterScript(char.codePointAt(0));
+         return script ? script.name : "none";
+      }). filter(({name}) => name != "none");
+
+      //computes total number of characters belonging to a script 
+      let total = scripts.reduce((n, {count}) => n + count, 0);
+      if(total == 0) return "No scripts found";
+
+      //maps over scripts, calculates percentages and prints appropriately
+      return scripts.map(({name, count}) => {
+         return `${Math.round(count * 100 / total)}% ${name}`;
+      }).join(",");
+   }
+   ```
