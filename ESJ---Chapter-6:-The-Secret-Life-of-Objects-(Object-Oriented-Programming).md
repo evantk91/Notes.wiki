@@ -9,8 +9,38 @@
 * different pieces of the program interact through **interfaces**
 * program pieces are modeled using **objects**
 * interfaces consist a specific set of **public** methods and properties
-* private members:
+* **private** members:
    * JavaScript does not yet have a way to prevent accessing private methods and properties
    * private members are denoted by an underscore by convention
    * typically, the available interface is described in documentation or comments
+## Methods
+* usually methods do something with the object it is called on
+* the binding **this** points to the object that it is called on
+
+   ```
+   function speak(line) {
+      console.log(`The ${this.type} rabbit says '${line}'`);
+   }
+
+   let whiteRabbit = {type: "white", speak};
+   let hungryRabbit = {type: "white", speak};
+
+   whiteRabbit.speak("Oh my ears and whiskers, how late it's getting!")
+   ```
+* If we want to pass this explicitly, you can use a function's **call** method which is passed the value for this and the parameters for the function call
+
+   ```
+   speak.call(hungryRabbit, "Burp!");
+   \\ => The hungry rabbit says 'Burp!'
+   ```
+* arrow functions _do not bind_ their own this, but can see the this binding of the scope around them
+
+   ```
+   function normalize() {
+      console.log(this.coords.map(n => n / this.length));
+   }
+
+   normalize.call({coords: [0, 2, 3], length: 5});
+   // => [0, 0.4, 0.6]
+   ```
  
