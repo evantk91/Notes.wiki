@@ -1,0 +1,16 @@
+## Introduction
+* object-oriented programming is a set of techniques that use objects as the central principle of program organization
+* object-oriented programming has shaped the design of many programming languages
+## Encapsulation
+* divide program into smaller pieces that are responsible for managing its own state
+   * knowledge can be kept local
+   * the rest of the program does not need to be aware of whats going on in the piece
+   * whenever there are local changes, only the code directly around it needs to be updated
+* different pieces of the program interact through **interfaces**
+* program pieces are modeled using **objects**
+* interfaces consist a specific set of **public** methods and properties
+* private members:
+   * JavaScript does not yet have a way to prevent accessing private methods and properties
+   * private members are denoted by an underscore by convention
+   * typically, the available interface is described in documentation or comments
+ 
