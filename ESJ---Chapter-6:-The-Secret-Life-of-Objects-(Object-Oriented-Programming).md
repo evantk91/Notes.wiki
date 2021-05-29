@@ -43,4 +43,29 @@
    normalize.call({coords: [0, 2, 3], length: 5});
    // => [0, 0.4, 0.6]
    ```
- 
+* the function above references this from inside a local function
+## Prototypes
+* **prototype** is another object that is used a fallback source of properties
+* when an object gets a request for a property that it does not have, its prototype will be searched for the property
+* **Object.getPrototypeOf** returns the prototype of an object
+
+   ```
+   Object.getPrototypeOf(Math.max) //=> Function.prototype
+   ```
+* prototype objects have a prototype themselves to indirectly provide methods
+* **Object.create** can be used to create an object with a specific prototype
+
+   ```
+   let protoRabbit = {
+      speak(line) {
+         console.log(`The ${this.type} rabbit says '${line}'`);
+      }
+   }
+
+   let killerRabbit = Object.create(protoRabbit);
+   killerRabbit.type = "killer";
+   killerRabbit.speak("SKREEE!");
+   // => The killer rabbit says 'SKREEE!'
+   ```
+* a property like speak(line) in an object expression is a shorthand way of defining a method
+* an individual object contains the properties that apply only to itself and derives shared properties from its prototype
