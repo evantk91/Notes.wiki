@@ -69,3 +69,32 @@
    ```
 * a property like speak(line) in an object expression is a shorthand way of defining a method
 * an individual object contains the properties that apply only to itself and derives shared properties from its prototype
+## Classes
+* defines the shape of a type of object
+* an object is an **instance** of a class
+* To create an instance, you have to make an object that derives from the proper prototype, but also make sure it has the properties that instances of the class are supposed to have
+
+   ```
+   function makeRabbit(type) {
+      let rabbit = Object.create(protoRabbit);
+      rabbit.type = type;
+      return rabbit;
+   }
+   ```
+* putting **new** keyword in front of a function call treats the function as a **constructor**
+   * this means an object with the right prototype is automatically created, bound to this in the function, and returned
+   * constructors automatically get a property named **prototype** which holds an empty object derived from Object.prototype
+   * you can add properties to the prototype object
+
+   ```
+   function Rabbit(type) {
+      this.type = type;
+   }
+
+   Rabbit.prototype.speak = function(line) {
+      console.log(`The ${this.type} rabbit says '${line}' `)
+   }
+
+   let weirdRabbit = new Rabbit("weird");
+   ```
+* Note: the actual prototype of a constructor is Function.prototype. The prototype property of the constructor holds the prototype used by _instances_ created through it.
