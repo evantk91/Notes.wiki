@@ -98,3 +98,46 @@
    let weirdRabbit = new Rabbit("weird");
    ```
 * Note: the actual prototype of a constructor is Function.prototype. The prototype property of the constructor holds the prototype used by _instances_ created through it.
+## Class Notation
+* JavaScript classes are constructor functions with a prototype property
+* In 2015, the **class** keyword was introduced. This allows us to define a constructor and a set of methods all in a single place.
+
+   ```
+   class Rabbit {
+      constructor(type) {
+         this.type = type;
+      }
+
+      speak(line) {
+         console.log(`The ${this.type} rabbit says '${line}'`);
+      }
+   }
+
+   let killerRabbit = new Rabbit("killer");
+   let blackRabbit = new Rabbit("black");
+   ```
+* the **constructor** method provides the blueprint for the object instances
+* any number of methods may be written inside the declaration's braces and are packaged into the constructor's prototype
+* class declarations currently _only allow_ methods to be added to the prototype. Non-function values can be added to the prototype after declaring the class.
+* class can be used in both statements and expressions
+
+   ```
+   let object = new class { getWord() {return "hello";} };
+   console.log(object.getWord()); // => hello
+   ```
+## Overriding Derived Properties
+* When you add a property to an object, the property is added to the object _itself_
+* if there was already a property with the same name in the prototype, this property will _no longer_ affect the object
+
+   ```
+   Rabbit.prototype.teeth = "small";
+   console.log(killerRabbit.teeth); //=> small
+   killerRabbit.teeth = "long, sharp, and bloody";
+   console.log(killerRabbit.teeth); //=> long, sharp, and bloody
+   console.log(blackRabbit.teeth); //=> small
+   console.log(Rabbit.prototype.teeth); //=> small
+   ```
+* overriding properties can be used to express exceptional properties in instances of a more generic class of objects
+* non-exceptional objects take a standard value from the prototype
+* overriding is also used to give the function and array prototypes a different method from the basic object prototype
+
