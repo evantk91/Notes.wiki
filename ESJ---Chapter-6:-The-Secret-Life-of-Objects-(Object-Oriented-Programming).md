@@ -48,12 +48,16 @@
 * **prototype** is another object that is used a fallback source of properties
 * when an object gets a request for a property that it does not have, its prototype will be searched for the property
 * **Object.getPrototypeOf** returns the prototype of an object
+   * many objects don't directly have Object.prototype (Function.prototype, Array.prototype) as their prototype but instead have another object that provides a different set of default properties
+   * prototype objects will also themselves have prototypes (Object.prototype) that indirectly provide methods
 
    ```
    Object.getPrototypeOf(Math.max) //=> Function.prototype
    ```
-* prototype objects have a prototype themselves to indirectly provide methods
 * **Object.create** can be used to create an object with a specific prototype
+   * speak(line) in an object expression is a shorthand way of defining a method
+   * an individual object contains the properties that apply only to itself 
+(type) and derives shared properties from its prototype
 
    ```
    let protoRabbit = {
@@ -67,8 +71,7 @@
    killerRabbit.speak("SKREEE!");
    // => The killer rabbit says 'SKREEE!'
    ```
-* a property like speak(line) in an object expression is a shorthand way of defining a method
-* an individual object contains the properties that apply only to itself and derives shared properties from its prototype
+
 ## Classes
 * defines the shape of a type of object
 * an object is an **instance** of a class
