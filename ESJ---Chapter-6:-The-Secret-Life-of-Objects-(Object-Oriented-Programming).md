@@ -106,7 +106,10 @@
 * Note: the actual prototype of a constructor is Function.prototype since constructors are functions. The prototype _property_ of the constructor holds the prototype object used by _instances_ created through it.
 ## Class Notation
 * JavaScript classes are constructor functions with a prototype property
-* In 2015, the **class** keyword was introduced. This allows us to define a constructor and a set of methods all in a single place.
+* In 2015, the **class** keyword was introduced
+   * allows us to define a constructor and a set of methods all in a single place.
+   * the **constructor** method provides the blueprint for the object instances and is _bound_ to the class name
+   * any number of methods may be written inside the declaration's braces and are packaged into the constructor's _prototype_ object
 
    ```
    class Rabbit {
@@ -122,10 +125,10 @@
    let killerRabbit = new Rabbit("killer");
    let blackRabbit = new Rabbit("black");
    ```
-* the **constructor** method provides the blueprint for the object instances
-* any number of methods may be written inside the declaration's braces and are packaged into the constructor's prototype
-* class declarations currently _only allow_ methods to be added to the prototype. Non-function values can be added to the prototype after declaring the class.
-* class can be used in both statements and expressions
+
+* class declarations currently _only allow_ methods to be added to the prototype 
+* non-function values can be added to the prototype after declaring the class
+* class can be used in both statements and expressions. When used as an expression, it produces the constructor as a value.
 
    ```
    let object = new class { getWord() {return "hello";} };
