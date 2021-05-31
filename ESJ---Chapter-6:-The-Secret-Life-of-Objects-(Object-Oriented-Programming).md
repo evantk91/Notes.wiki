@@ -207,9 +207,10 @@
    console.log(stringObject[toStringSymbol]());
    ```
 ## The Iterator Interface
-* Symbol.iterator 
+* When an object is passed to a for/of loop it is expected to be **iterable**
+   * it has a method named with the **Symbol.iterator** symbol 
    * when called, returns an object providing a second interface, iterator
-   * iterator.next returns an object representing the next result
+   * **iterator.next()** returns an object representing the next result
    * the returned object has a value property and a done property which is true when there are no more results
 
    ```
@@ -220,4 +221,29 @@
    //=> {value: "K", done: false}
    console.log(okIterator.next());
    //=> {value: undefined, done: true}
+   ```
+* Lets implement an iterable data structure
+
+   ```
+   class Matrix {
+      constructor(width, height, element = (x, y) => undefined) {
+         this.width = width;
+         this.height = height;
+         this.content = [];
+
+         for (let y = 0; y < height; y++) {
+            for (let x = 0; x < width; x++) {
+               this.content[y * width + x] = element(x, y);
+            }
+         }
+      }
+
+      get(x, y) {
+         return this.content[y * this.width + x];
+      }
+  
+      set(x, y, value) {
+         this.content[y * this.width + x] = value;
+      }
+   }
    ```
