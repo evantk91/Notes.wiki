@@ -206,3 +206,18 @@
 
    console.log(stringObject[toStringSymbol]());
    ```
+## The Iterator Interface
+* Symbol.iterator 
+   * when called, returns an object providing a second interface, iterator
+   * iterator.next returns an object representing the next result
+   * the returned object has a value property and a done property which is true when there are no more results
+
+   ```
+   let okIterator = "OK"[Symbol.iterator]();
+   console.log(okIterator.next());
+   //=> {value: "O", done: false}
+   console.log(okIterator.next());
+   //=> {value: "K", done: false}
+   console.log(okIterator.next());
+   //=> {value: undefined, done: true}
+   ```
