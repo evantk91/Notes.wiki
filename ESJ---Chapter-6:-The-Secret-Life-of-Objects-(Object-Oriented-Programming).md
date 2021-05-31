@@ -86,9 +86,10 @@
       return rabbit;
    }
    ```
-* putting **new** keyword in front of a function call treats the function as a **constructor**
-   * this means an object with the right prototype is automatically created, bound to this in the function, and returned
-   * constructors automatically get a property named **prototype** which holds an empty object derived from Object.prototype
+* if you put the **new** keyword in front of a function call, the function is treated as a **constructor**
+   * this means an object with the right prototype is automatically created, bound to **this** in the function, and returned
+   * constructors automatically get a property named **prototype** which holds an empty object derived from **Object.prototype**
+   * prototype object is found by taking the prototype property of the constructor
    * you can add properties to the prototype object
 
    ```
@@ -102,7 +103,7 @@
 
    let weirdRabbit = new Rabbit("weird");
    ```
-* Note: the actual prototype of a constructor is Function.prototype. The prototype property of the constructor holds the prototype used by _instances_ created through it.
+* Note: the actual prototype of a constructor is Function.prototype since constructors are functions. The prototype _property_ of the constructor holds the prototype object used by _instances_ created through it.
 ## Class Notation
 * JavaScript classes are constructor functions with a prototype property
 * In 2015, the **class** keyword was introduced. This allows us to define a constructor and a set of methods all in a single place.
