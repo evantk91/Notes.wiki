@@ -111,6 +111,7 @@
    * the **constructor** method provides the blueprint for the object instances and is _bound_ to the class name
    * any number of methods may be written inside the declaration's braces and are packaged into the constructor's _prototype_ object
 
+
    ```
    class Rabbit {
       constructor(type) {
