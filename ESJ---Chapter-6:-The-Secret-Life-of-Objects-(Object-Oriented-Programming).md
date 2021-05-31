@@ -247,3 +247,6 @@
       }
    }
    ```
+* this class stores its content in a single array of elements
+* constructor takes a width, a height and an optional function that will be used to fill in the values
+
