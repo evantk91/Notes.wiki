@@ -173,3 +173,4 @@
       console.log({x: 1}.hasOwnProperty("x")) //=> true
       console.log({x: 1}.hasOwnProperty("toString")) //=> false
       ```
+## Polymorphism
