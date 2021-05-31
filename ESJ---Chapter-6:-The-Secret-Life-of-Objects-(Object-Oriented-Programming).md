@@ -73,8 +73,10 @@
    ```
 
 ## Classes
-* defines the shape of a type of object
-* an object is an **instance** of a class
+* defines the shape of a type of object - what methods and properties it has
+   * an object is an **instance** of a class
+   * prototypes are useful for defining properties for which all instances of a class share the same value
+   * properties that differ per instance need to be stored directly in the objects themselves 
 * To create an instance, you have to make an object that derives from the proper prototype, but also make sure it has the properties that instances of the class are supposed to have
 
    ```
