@@ -174,3 +174,35 @@
       console.log({x: 1}.hasOwnProperty("toString")) //=> false
       ```
 ## Polymorphism
+* When a piece of code is written to work with objects that have a certain interface, any kind of object that happens to support this interface can be plugged into the code
+* this allows values of different shapes to work with the same interface
+## Symbols
+* **symbols** are values created using the Symbol() function and are _unique_
+* property names can also be symbols
+
+   ```
+   let sym = Symbol("name");
+   Rabbit.prototype[sym] = 55;
+   console.log(blackRabbit[sym]);
+
+* multiple symbols can have the same string passed to it
+* suitable for defining interfaces
+
+   ```
+   const toStringSymbol = Symbol("toString");
+   Array.prototype[toStringSymbol] = function() {
+      return `${this.length} cm of blue yarn`;
+   }
+
+   console.log([1, 2][toStringSymbol]());
+   ```
+
+* it is possible to include symbol properties in object expressions and classes by using square brackets around the property name
+
+   ```
+   let stringObject = {
+      [toStringSymbol]() { return "a jute rope"; }
+   };
+
+   console.log(stringObject[toStringSymbol]());
+   ```
