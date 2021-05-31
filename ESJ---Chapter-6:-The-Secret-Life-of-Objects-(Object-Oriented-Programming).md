@@ -48,7 +48,7 @@
 * **prototype** is another object that is used a fallback source of properties
 * when an object gets a request for a property that it does not have, its prototype will be searched for the property
 * **Object.getPrototypeOf** returns the prototype of an object
-   * many objects don't directly have Object.prototype (Function.prototype, Array.prototype) as their prototype but instead have another object that provides a different set of default properties
+   * many objects don't directly have Object.prototype as their prototype but instead have another object (Function.prototype, Array.prototype) that provides a different set of default properties
    * prototype objects will also themselves have prototypes (Object.prototype) that indirectly provide methods
 
    ```
