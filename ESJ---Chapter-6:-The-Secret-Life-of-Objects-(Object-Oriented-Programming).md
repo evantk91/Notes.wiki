@@ -129,7 +129,9 @@
 
 * class declarations currently _only allow_ methods to be added to the prototype 
 * non-function values can be added to the prototype after declaring the class
-* class can be used in both statements and expressions. When used as an expression, it produces the constructor as a value.
+* class can be used in both statements and expressions
+   * When used as an expression, it produces the constructor as a value
+   * You are allowed to omit the class name in a class expression.
 
    ```
    let object = new class { getWord() {return "hello";} };
@@ -150,4 +152,24 @@
 * overriding properties can be used to express exceptional properties in instances of a more generic class of objects
 * non-exceptional objects take a standard value from the prototype
 * overriding is also used to give the function and array prototypes a different method from the basic object prototype
+## Maps
+* map is a data structure that associates values with other values
+* Using plain objects as maps is dangerous
+   * plain objects derive from Object.prototype
+   * it is possible to create objects with no prototype
+* JavaScript has a class, Map, which stores a mapping and allows any type of key
 
+   ```
+   let ages = new Map();
+   ages.set("Boris", 39);
+   ages.set("Liang", 22);
+   ages.set("Julia", 62);
+   ```
+* If plain object is used as a map
+   * **Object.keys** returns only the objects own keys, not those in the prototype
+   * **hasOwnProperty** ignores the object's prototype and can be used instead of in
+
+      ```
+      console.log({x: 1}.hasOwnProperty("x")) //=> true
+      console.log({x: 1}.hasOwnProperty("toString")) //=> false
+      ```
