@@ -112,21 +112,20 @@
    * the **constructor** method provides the blueprint for the object instances and is _bound_ to the class name
    * any number of methods may be written inside the declaration's braces and are packaged into the constructor's _prototype_ object
 
+      ```
+      class Rabbit {
+         constructor(type) {
+            this.type = type;
+         }
 
-   ```
-   class Rabbit {
-      constructor(type) {
-         this.type = type;
+         speak(line) {
+            console.log(`The ${this.type} rabbit says '${line}'`);
+         }
       }
 
-      speak(line) {
-         console.log(`The ${this.type} rabbit says '${line}'`);
-      }
-   }
-
-   let killerRabbit = new Rabbit("killer");
-   let blackRabbit = new Rabbit("black");
-   ```
+      let killerRabbit = new Rabbit("killer");
+      let blackRabbit = new Rabbit("black");
+      ```
 
 * class declarations currently _only allow_ methods to be added to the prototype 
 * non-function values can be added to the prototype after declaring the class
@@ -134,10 +133,11 @@
    * When used as an expression, it produces the constructor as a value
    * You are allowed to omit the class name in a class expression.
 
-   ```
-   let object = new class { getWord() {return "hello";} };
-   console.log(object.getWord()); // => hello
-   ```
+      ```
+      let object = new class { getWord() {return "hello";} };
+      console.log(object.getWord()); // => hello
+      ```
+
 ## Overriding Derived Properties
 * When you add a property to an object, the property is added to the object _itself_
 * if there was already a property with the same name in the prototype, this property will _no longer_ affect the object
