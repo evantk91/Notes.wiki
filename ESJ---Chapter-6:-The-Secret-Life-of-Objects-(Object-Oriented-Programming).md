@@ -213,40 +213,41 @@
    * **iterator.next()** returns an object representing the next result
    * the returned object has a value property and a done property which is true when there are no more results
 
-   ```
-   let okIterator = "OK"[Symbol.iterator]();
-   console.log(okIterator.next());
-   //=> {value: "O", done: false}
-   console.log(okIterator.next());
-   //=> {value: "K", done: false}
-   console.log(okIterator.next());
-   //=> {value: undefined, done: true}
-   ```
+      ```
+      let okIterator = "OK"[Symbol.iterator]();
+      console.log(okIterator.next());
+      //=> {value: "O", done: false}
+      console.log(okIterator.next());
+      //=> {value: "K", done: false}
+      console.log(okIterator.next());
+      //=> {value: undefined, done: true}
+      ```
 * Lets implement an iterable data structure
+   * this class stores its content in a single array of elements
+   * constructor takes a width, a height and an optional function that will be used to fill in the values
 
-   ```
-   class Matrix {
-      constructor(width, height, element = (x, y) => undefined) {
-         this.width = width;
-         this.height = height;
-         this.content = [];
+      ```
+      class Matrix {
+         constructor(width, height, element = (x, y) => undefined) {
+            this.width = width;
+            this.height = height;
+            this.content = [];
 
-         for (let y = 0; y < height; y++) {
-            for (let x = 0; x < width; x++) {
-               this.content[y * width + x] = element(x, y);
+            for (let y = 0; y < height; y++) {
+               for (let x = 0; x < width; x++) {
+                  this.content[y * width + x] = element(x, y);
+               }
             }
          }
-      }
 
-      get(x, y) {
-         return this.content[y * this.width + x];
-      }
+         get(x, y) {
+            return this.content[y * this.width + x];
+         }
   
-      set(x, y, value) {
-         this.content[y * this.width + x] = value;
+         set(x, y, value) {
+            this.content[y * this.width + x] = value;
+         }
       }
-   }
-   ```
-* this class stores its content in a single array of elements
-* constructor takes a width, a height and an optional function that will be used to fill in the values
+      ```
+
 
