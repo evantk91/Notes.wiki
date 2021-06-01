@@ -51,26 +51,26 @@
    * many objects don't directly have Object.prototype as their prototype but instead have another object (Function.prototype, Array.prototype) that provides a different set of default properties
    * prototype objects will also themselves have prototypes (Object.prototype) that indirectly provide methods
 
-   ```
-   Object.getPrototypeOf(Math.max) //=> Function.prototype
-   ```
+      ```
+      Object.getPrototypeOf(Math.max) //=> Function.prototype
+      ```
 * **Object.create** can be used to create an object with a specific prototype
    * speak(line) in an object expression is a shorthand way of defining a method
    * an individual object contains the properties that apply only to itself 
 (type) and derives shared properties from its prototype
 
-   ```
-   let protoRabbit = {
-      speak(line) {
-         console.log(`The ${this.type} rabbit says '${line}'`);
+      ```
+      let protoRabbit = {
+         speak(line) {
+            console.log(`The ${this.type} rabbit says '${line}'`);
+         }
       }
-   }
 
-   let killerRabbit = Object.create(protoRabbit);
-   killerRabbit.type = "killer";
-   killerRabbit.speak("SKREEE!");
-   // => The killer rabbit says 'SKREEE!'
-   ```
+      let killerRabbit = Object.create(protoRabbit);
+      killerRabbit.type = "killer";
+      killerRabbit.speak("SKREEE!");
+      // => The killer rabbit says 'SKREEE!'
+      ```
 
 ## Classes
 * defines the shape of a type of object - what methods and properties it has
@@ -79,30 +79,31 @@
    * properties that differ per instance need to be stored directly in the objects themselves 
 * To create an instance, you have to make an object that derives from the proper prototype, but also make sure it has the properties that instances of the class are supposed to have
 
-   ```
-   function makeRabbit(type) {
-      let rabbit = Object.create(protoRabbit);
-      rabbit.type = type;
-      return rabbit;
-   }
-   ```
+      ```
+      function makeRabbit(type) {
+         let rabbit = Object.create(protoRabbit);
+         rabbit.type = type;
+         return rabbit;
+      }
+      ```
 * if you put the **new** keyword in front of a function call, the function is treated as a **constructor**
    * this means an object with the right prototype is automatically created, bound to **this** in the function, and returned
    * constructors automatically get a property named **prototype** which holds an empty object derived from **Object.prototype**
    * prototype object is found by taking the prototype property of the constructor
    * you can add properties to the prototype object
 
-   ```
-   function Rabbit(type) {
-      this.type = type;
-   }
+      ```
+      function Rabbit(type) {
+         this.type = type;
+      }
 
-   Rabbit.prototype.speak = function(line) {
-      console.log(`The ${this.type} rabbit says '${line}' `)
-   }
+      Rabbit.prototype.speak = function(line) {
+         console.log(`The ${this.type} rabbit says '${line}' `)
+      }
 
-   let weirdRabbit = new Rabbit("weird");
-   ```
+      let weirdRabbit = new Rabbit("weird");
+      ```
+
 * Note: the actual prototype of a constructor is Function.prototype since constructors are functions. The prototype _property_ of the constructor holds the prototype object used by _instances_ created through it.
 ## Class Notation
 * JavaScript classes are constructor functions with a prototype property
