@@ -226,6 +226,7 @@
 * Lets implement an iterable data structure
    * this class stores its content in a single array of elements
    * constructor takes a width, a height and an optional function that will be used to fill in the values
+   * get and set methods are used to retrieve and update elements
 
       ```
       class Matrix {
@@ -250,5 +251,29 @@
          }
       }
       ```
+* the iterator can be written as follows:
 
+   ```
+   class MatrixIterator {
+      constructor(matrix) {
+         this.x = 0;
+         this.y = 0;
+         this.matrix = matrix;
+      }
+
+      next() {
+         if(this.y == this.matrix.height) return {done: true};
+
+         let value = {x: this.x,
+                      y: this.y,
+                      value: this.matrix.get(this.x, this.y)};
+         this.x++;
+         if(this.x == this.matrix.width) {
+            this.x = 0;
+            this.y++;
+         }
+         return {value, done: false};
+      }
+   }
+   ```
 
