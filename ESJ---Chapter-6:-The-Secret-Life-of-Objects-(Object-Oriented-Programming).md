@@ -348,3 +348,7 @@
    ```
    console.log(new SymmetricMatrix(2) instanceof Matrix); \\=> true
    ```
+## Summary of Object Oriented Programming Principles
+* **Encapsulation** - objects can specify an interface and tell other objects to interact only through the interface. The remainder of the details of the object are hidden.
+* **Polymorphism** - code written to use an interface automatically knows how to work with any number of different objects that provide the interface
+* **Inheritance** - a class can be extended from another existing class to introduce new properties and methods
