@@ -293,5 +293,7 @@
       console.log(x, y, value);
    }
    ```
+## Getters, Setters and Statics
+
    
 
