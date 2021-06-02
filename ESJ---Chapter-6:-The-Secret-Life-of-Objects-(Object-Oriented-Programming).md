@@ -294,6 +294,29 @@
    }
    ```
 ## Getters, Setters and Statics
+* method used to read an object property are called **getters**
+* method used to write an object property are called **setters**
+* the class below stores temperatures as Celsius, but allows you to get or set temperatures in Fahrenheit
+
+   ```
+   class Temperature {
+      constructor(celsius) {
+         this.celsius = celsius;
+      }
+
+      get fahrenheit() {
+         return this.celsius * 1.8 + 32;
+      }
+
+      set fahrenheit(value) {
+         this.celsius = (value - 32) / 1.8;
+      }
+
+      static fromFahrenheit(value) {
+         return new Temperature((value - 32) / 1.8);
+      }
+   }
+   ```
 
    
 
