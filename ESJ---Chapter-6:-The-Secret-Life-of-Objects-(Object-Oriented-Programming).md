@@ -339,5 +339,7 @@
    }
    ```
 * **superclass** is the class that is derived from, **subclass** is the derived class
-* the superclass constructor is called through the **super** keyword    
+* the superclass constructor is called through the **super** keyword
+   * we can pass arguments to the superclass constructor using super()
+   * super can be used as an object to call the superclass methods, for example, super.set()    
 
