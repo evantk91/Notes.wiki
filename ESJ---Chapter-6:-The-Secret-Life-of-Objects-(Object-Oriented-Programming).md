@@ -251,29 +251,47 @@
          }
       }
       ```
-* the iterator can be written as follows:
+* the iterator can be written as the following class
+   * tracks the progress of iterating over a matrix in its x and y properties
+   * next() checks if bottom of matrix is reached => creates the object holding the value => updates the position, moving to the next row if necessary
+
+      ```
+      class MatrixIterator {
+         constructor(matrix) {
+            this.x = 0;
+            this.y = 0;
+            this.matrix = matrix;
+         }
+
+         next() {
+            if(this.y == this.matrix.height) return {done: true};
+
+            let value = {x: this.x,
+                         y: this.y,
+                         value: this.matrix.get(this.x, this.y)};
+            this.x++;
+            if(this.x == this.matrix.width) {
+               this.x = 0;
+               this.y++;
+            }
+            return {value, done: false};
+         }
+      }
+      ```
+* We can set up the matrix to be iterable
 
    ```
-   class MatrixIterator {
-      constructor(matrix) {
-         this.x = 0;
-         this.y = 0;
-         this.matrix = matrix;
-      }
+   Matrix.prototype[Symbol.iterator] = function() {
+      return new MatrixIterator(this);
+   };
+   ```
+* We can now loop over the matrix
 
-      next() {
-         if(this.y == this.matrix.height) return {done: true};
-
-         let value = {x: this.x,
-                      y: this.y,
-                      value: this.matrix.get(this.x, this.y)};
-         this.x++;
-         if(this.x == this.matrix.width) {
-            this.x = 0;
-            this.y++;
-         }
-         return {value, done: false};
-      }
+   ```
+   let matrix = new Matrix(2, 2, (x, y) => `value ${x}, ${y}`);
+   for(let {x, y, value} of matrix) {
+      console.log(x, y, value);
    }
    ```
+   
 
