@@ -338,5 +338,6 @@
       }
    }
    ```
-   
+* **superclass** is the class that is derived from, **subclass** is the derived class
+* the superclass constructor is called through the **super** keyword    
 
