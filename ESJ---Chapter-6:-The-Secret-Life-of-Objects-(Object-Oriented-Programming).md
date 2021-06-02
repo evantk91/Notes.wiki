@@ -344,5 +344,7 @@
    * super can be used as an object to call the superclass methods, for example, super.set()    
 * Inheritance fundamentally ties classes together and should not be the first tool used for program organization
 * **instanceof** operator will tell if an object is derived from a specific class
-
-
+   
+   ```
+   console.log(new SymmetricMatrix(2) instanceof Matrix); \\=> true
+   ```
