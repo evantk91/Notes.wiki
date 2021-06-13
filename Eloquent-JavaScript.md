@@ -4,3 +4,4 @@
 * [ESJ - Chapter 3: Functions](https://github.com/evantk91/Notes/wiki/ESJ---Chapter-3:-Functions)
 * [ESJ - Chapter 4: Objects and Arrays](https://github.com/evantk91/Notes/wiki/ESJ---Chapter-4:-Objects-and-Arrays)
 * [ESJ - Chapter 5: Higher-Order Functions](https://github.com/evantk91/Notes/wiki/ESJ---Chapter-5:-Higher-Order-Functions)
+* [ESJ - Chapter 6: The Secret Life of Objects](https://github.com/evantk91/Notes/wiki/ESJ---Chapter-6:-The-Secret-Life-of-Objects-(Object-Oriented-Programming))
