@@ -21,4 +21,11 @@
    * in strict mode, an error is reported for excluding the let keyword
    * this does not work when the binding already exists as a global binding
 * In strict mode, this binding holds the value undefined in functions that are not called as methods
-   * 
+   * outside of strict mode, this refers to the global object
+   * if you accidentally call a method in strict mode, JavaScript will produce an error as soon as it tries to read something from this
+
+      ```
+      "use strict";
+      function Person(name) { this.name = name; }
+      let ferdinand = Person("Ferdinand");
+      ```
