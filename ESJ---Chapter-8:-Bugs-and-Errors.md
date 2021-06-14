@@ -40,4 +40,8 @@
    * it only takes a few seconds to verify your program still behaves properly in all situations you wrote tests for
    * when you break something, you will immediately notice
 * **test runners** allow you to build collections of tests (test suites) by providing methods suited for expressing tests and by outputting informative information when a test fails
- 
+## Debugging
+* error messages will sometimes point at a specific line and the error description will indicate the error
+* sometimes the error is triggered by a false value produced and used in an invalid way
+* putting strategic console.log calls into the program is a good way of gathering information
+* you can also use the debugger capabilities of your browser to set up **breakpoints**, where you can inspect the values of bindings at that point 
