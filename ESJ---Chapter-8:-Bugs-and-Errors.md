@@ -44,4 +44,45 @@
 * error messages will sometimes point at a specific line and the error description will indicate the error
 * sometimes the error is triggered by a false value produced and used in an invalid way
 * putting strategic console.log calls into the program is a good way of gathering information
-* you can also use the debugger capabilities of your browser to set up **breakpoints**, where you can inspect the values of bindings at that point 
+* you can also use the debugger capabilities of your browser to set up **breakpoints**, where you can inspect the values of bindings at that point
+## Error Propagation
+* If your program communicates with the outside world, it is possible to get malformed input, to become overloaded with work or to have the network fail
+* We can report the bad input to the user
+
+   ```
+   function promptNumber(question) {
+      let result = Number(prompt(question));
+      if (Number.isNaN(result)) return null;
+      else return result;
+   }
+   ``` 
+* this can have downsides when the function can return every possible kind of value
+* it can also lead to awkward code
+## Exceptions
+* a mechanism that makes it possible for code that runs into a problem to raise an **exception**
+* an exception can be any value
+* **unwinding the stack** - an exception jumps out of not just the current function but also any of its callers all the way down to the first call that started the execution
+* you can **catch** an exception along the stack and do something to address the problem
+
+   ```
+   function promptDirection(question) {
+      let result = prompt(question);
+      if (result.toLowerCase() == "left") return "L";
+      if (result.toLowerCase() == "right") return "R";
+      throw new Error("Invalid direction: " + result);
+   }
+
+   function look() {
+      if (promptDirection("Which way?") == "L") {
+         return "a house";
+      } else {
+         return "two angry bears";
+      }
+   }
+
+   try {
+      console.log("You see", look());
+   } catch (error) {
+      console.log("Something went wrong: " + error);
+   }
+   ```
