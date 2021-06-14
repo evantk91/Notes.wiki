@@ -1,2 +1,22 @@
+## Introduction
+* if a program is a crystallized thought, you can roughly categorize bugs into those 
+   * caused by the thoughts being confused
+   * caused by mistakes introduced while converting a thought to code
 ## Language
-* dxzx
+* JavaScript's looseness is a hinderance
+* JavaScript rarely causes an error from nonsensical computation - instead producing NaN or undefined
+* mistake will manifest itself later, after the bogus value has traveled through several functions
+## Strict Mode
+* JavaScript can be made stricter by enabling strict mode in the file or function body
+
+   ```
+   function canYouSpotTheProblem() {
+      "use strict";
+      for(counter = 0; counter < 10; counter++) {
+         console.log("Happy happy");
+      }
+   }
+   canYouSpotTheProblem();
+   ```
+
+      * in strict mode, an error is reported for excluding the let keyword
