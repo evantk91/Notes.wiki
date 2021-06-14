@@ -115,7 +115,6 @@
       }
    }
    ```
-
-   ```
-
-   ```
+* the program above tracks the progress and repairs the damage if the program aborted at the inconsistent state
+* the finally block does not interfere with the exception
+## Selective Catching
