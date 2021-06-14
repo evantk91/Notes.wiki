@@ -91,3 +91,5 @@
 * When the **try** block causes an exception, the **catch** block is evaluated
 * the **Error** constructor is a standard JS constructor that creates an object with a message property
    * instances of this can also gather information about the call stack that existed when the exception was created (**stack trace**)
+* big advantage: error handling code is necessary only at the point where the error occurs and at the point where it is handled
+## Cleaning Up After Exceptions
