@@ -29,3 +29,15 @@
       function Person(name) { this.name = name; }
       let ferdinand = Person("Ferdinand");
       ```
+* "use strict" rarely hurts and might help you solve your problem
+## Types
+* JavaScript only considers types when actually running the program and even tries to implicitly convert values to the type it expects
+* A lot of mistakes come from being confused about the kind of value that goes into or out of a function
+* There are several JavaScript dialects that add types to the language and check them such as **TypeScript**
+## Testing
+* automated testing is the process of writing a program that tests another program
+* writing tests is a bit more work than testing manually
+   * it only takes a few seconds to verify your program still behaves properly in all situations you wrote tests for
+   * when you break something, you will immediately notice
+* **test runners** allow you to build collections of tests (test suites) by providing methods suited for expressing tests and by outputting informative information when a test fails
+ 
