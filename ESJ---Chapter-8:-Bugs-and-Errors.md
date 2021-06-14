@@ -19,3 +19,6 @@
    canYouSpotTheProblem();
    ```
    * in strict mode, an error is reported for excluding the let keyword
+   * this does not work when the binding already exists as a global binding
+* In strict mode, this binding holds the value undefined in functions that are not called as methods
+   * 
