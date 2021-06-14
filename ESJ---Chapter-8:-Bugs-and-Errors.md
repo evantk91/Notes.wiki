@@ -93,3 +93,29 @@
    * instances of this can also gather information about the call stack that existed when the exception was created (**stack trace**)
 * big advantage: error handling code is necessary only at the point where the error occurs and at the point where it is handled
 ## Cleaning Up After Exceptions
+* an exception can be used to prevent side effects from taking place
+* even functions that don't look like they will throw an exception might do so in exceptional circumstances
+* one way to address this is to use _fewer_ side effects
+* you can also compute new values instead of changing existing data
+* **finally** block is used to run code after the try block no matter what happens
+
+   ```
+   function transfer(from, account) {
+      if(account[from] < amount) return;
+      let progress = 0;
+      try {
+         accounts[from] -= amount;
+         progress = 1;
+         accounts[getAccount()] += amount;
+         progress = 2;
+      } finally {
+         if(progress == 1) {
+            accounts[from] += amount;
+         }
+      }
+   }
+   ```
+
+   ```
+
+   ```
