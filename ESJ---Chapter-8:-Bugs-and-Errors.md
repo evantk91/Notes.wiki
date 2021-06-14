@@ -39,7 +39,7 @@
 * writing tests is a bit more work than testing manually
    * it only takes a few seconds to verify your program still behaves properly in all situations you wrote tests for
    * when you break something, you will immediately notice
-* **test runners** allow you to build collections of tests (test suites) by providing methods suited for expressing tests and by outputting informative information when a test fails
+* **test runners** allow you to build collections of tests (**test suites**) by providing methods suited for expressing tests and by outputting informative information when a test fails
 ## Debugging
 * error messages will sometimes point at a specific line and the error description will indicate the error
 * sometimes the error is triggered by a false value produced and used in an invalid way
@@ -86,3 +86,8 @@
       console.log("Something went wrong: " + error);
    }
    ```
+* **throw** keyword is used to raise an exception
+* catching is done by wrapping a piece of code in a **try** block, followed by the **catch** keyword
+* When the **try** block causes an exception, the **catch** block is evaluated
+* the **Error** constructor is a standard JS constructor that creates an object with a message property
+   * instances of this can also gather information about the call stack that existed when the exception was created (**stack trace**)
