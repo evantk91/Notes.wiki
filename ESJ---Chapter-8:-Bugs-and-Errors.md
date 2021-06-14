@@ -18,5 +18,4 @@
    }
    canYouSpotTheProblem();
    ```
-
-      * in strict mode, an error is reported for excluding the let keyword
+   * in strict mode, an error is reported for excluding the let keyword
