@@ -118,3 +118,33 @@
 * the program above tracks the progress and repairs the damage if the program aborted at the inconsistent state
 * the finally block does not interfere with the exception
 ## Selective Catching
+* an **unhandled** exception is a reasonable way to signal a broken program and the JavaScript console will provide some information about which function calls were on the stack when the problem occurred
+* for problems that are _expected_ to happen during routine use, crashing with an unhandled exception is a terrible strategy
+* When a **catch** body is entered, all we know is something in our **try** body caused an exception
+* JavaScript **does not support selectively catching** exceptions and either catches all or none
+* When we want to catch a specific kind of exception, we can do this by checking in the **catch** block whether the exception we got is the one we are interested in and rethrowing it otherwise
+
+   ```
+   class InputError extends Error {}
+
+   function promptDirection(question) {
+      let result = prompt(question);
+      if (result.toLowerCase() == "left") return "L";
+      if (result.toLowerCase() == "right") return "R";
+      throw new InputError("Invalid direction: " + result);
+   }
+
+   for(;;) {
+      try {
+         let dir = promptDirection("Where?");
+         console.log("You chose ", dir);
+         break;
+      } catch(e) {
+         if(e instanceof InputError) {
+            console.log("Not a valid direction. Try again.");
+         } else {
+            throw e;
+         }
+      }
+   }
+   ```
