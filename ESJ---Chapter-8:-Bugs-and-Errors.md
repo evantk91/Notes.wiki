@@ -148,3 +148,18 @@
       }
    }
    ```
+* InputError objects behave like Error objects, except that they have a different class by which we can recognize them
+* this will catch only instances of InputError and let unrelated exceptions through
+## Assertions
+* checks inside a program that verify that something is the way it is supposed to be
+* not used to handle situations that can come up in normal operation but to find programmer mistakes
+* you want to reserve assertions for mistakes that are easy to make
+
+   ```
+   function firstElement(array) {
+      if(array.length == 0) {
+         throw new Error("firstElement called with []");
+      }
+      return array[0];
+   }
+   ```
