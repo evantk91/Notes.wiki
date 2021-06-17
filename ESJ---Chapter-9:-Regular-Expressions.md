@@ -12,8 +12,8 @@
    ```
 * backslashes
    * we need to put a backslash before any forward slash that we want to be part of the pattern
-   * backslashes that are not part of special character codes will be preserved
-   * characters that have special meaning in regular expressions must be preceded by a backslash if they are meant to represent the character itself
+   * backslashes that are not part of special character codes will be **preserved** and change the meaning of the pattern
+   * characters that have special meaning in regular expressions must be preceded by a backslash **if they are meant to represent the character itself**
 
       ```
       let eighteenPlus = /eighteen\+/
