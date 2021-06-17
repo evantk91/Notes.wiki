@@ -53,3 +53,33 @@
    ```
    let notBinary = /[^01]/;
    ```
+## Repeating Parts of a Pattern
+* When you put a **plus sign (+)** after something, it indicates that the element may be repeated more than once
+* Using a **star (*)** allows the pattern to match zero times
+
+   ```
+   console.log(/'\d+'/.test("'123'"));  \\=> true
+   ```
+* a **question mark** makes part of a pattern optional
+
+   ```
+   let neighbor = /neighbou?r/;
+   console.log(neighbor.test("neighbour"));
+   ```
+
+* use braces to indicate a pattern should occur a precise number of times
+* we can specify a range of times {1,4} or open-ended ranges such as {5,}
+
+   ```
+   let dateTime = /\d{1,2}-\d{1,2}-\d{4} \d{1,2}:\d{2}/;
+   ```
+## Grouping Subexpressions
+* use **parentheses** to enclose a part of a regular expression to be **counted as a single element**
+* the i at the end of the expression makes the expression case insensitive
+
+   ```
+   let cartoonCrying = /boo+(hoo+)+/i;
+   console.log(cartoonCrying.test("Boohoooohoohooo"));
+   ```
+## Matches and Groups
+*
