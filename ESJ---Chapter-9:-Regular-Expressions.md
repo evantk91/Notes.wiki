@@ -48,4 +48,8 @@
    \S - non-whitespace character
    . - ant character except for newline
    ```
+* a caret character after the opening bracket **inverts** a set of character, match any character except the ones in the set
 
+   ```
+   let notBinary = /[^01]/;
+   ```
