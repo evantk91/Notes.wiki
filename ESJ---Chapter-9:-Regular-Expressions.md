@@ -37,4 +37,15 @@
    ```
    console.log(/[0-9]/).test("in 1992");
    ```
+* Common character groups have their own built-in shortcuts
+
+   ```
+   \d - any digit character
+   \w - alphanumeric character
+   \s - any whitespace character
+   \D - character that is not a digit
+   \W - non-alphanumeric character
+   \S - non-whitespace character
+   . - ant character except for newline
+   ```
 
