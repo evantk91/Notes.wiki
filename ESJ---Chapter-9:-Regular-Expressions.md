@@ -18,3 +18,23 @@
       ```
       let eighteenPlus = /eighteen\+/
       ```
+## Testing for Matches
+* regular expression objects have a number of methods
+* if you pass it a string, it will return a boolean telling you whether the string contains a match of the pattern in the expression
+
+   ```
+   console.log(/abc/.test("abcde")); //=> true
+   ```
+* a regular expression consisting of only nonspecial characters simply represents that sequence of characters
+## Sets of Characters
+* putting a set of characters between square brackets makes that part of the expression match any of the characters between the brackets
+   
+   ```
+   console.log(/[0123456789]/).test("in 1992");
+   ```
+* within square brackets, a hyphen between two characters can be used to indicate a range of characters, where ordering is determined by the unicode number
+
+   ```
+   console.log(/[0-9]/).test("in 1992");
+   ```
+
