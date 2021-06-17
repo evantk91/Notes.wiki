@@ -79,7 +79,8 @@
 
    ```
    let cartoonCrying = /boo+(hoo+)+/i;
-   console.log(cartoonCrying.test("Boohoooohoohooo"));
+   console.log(cartoonCrying.test("Boohoooohoohooo")); \\=> true
    ```
+
 ## Matches and Groups
-*
+* 
