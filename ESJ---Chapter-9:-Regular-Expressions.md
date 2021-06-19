@@ -83,4 +83,16 @@
    ```
 
 ## Matches and Groups
+* **exec** method will return null if no match was found and return an object with information about the match otherwise
+   * exec has an index property that tells us where in the string the successful match begins
+   * the object looks like an array of strings
+
+      ```
+      let match = /\d+/.exec("one two 100")
+      console.log(match);
+      // => ["100"]
+      console.log(match.index);
+      // => 8
+      ```
+
 * 
