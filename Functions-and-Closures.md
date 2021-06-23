@@ -30,3 +30,33 @@
    print(statistics.sum)
    print(statistics.2)
    ```
+* functions can be nested and nested functions have access to the outer function's scope.
+
+   ```
+   func returnFifteen() -> Int {
+      var y = 10
+      func add() {
+         y += 5
+      }
+      add()
+      return y
+   }
+   ```
+* functions are a **first-class type**
+   * functions can return another function
+      
+      ```
+      func makeIncrementer() -> ((Int) -> Int) {
+         func addOne(number: Int) -> Int {
+            return 1 + number
+         }
+         return addOne
+      }
+      ```
+   * functions can take a function as an argument
+
+      ```
+      func hasAnyMatches(list: [Int], condition:) {
+
+      }
+      ```
