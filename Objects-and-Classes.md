@@ -84,3 +84,25 @@
       }
    }
    ```
+* we can set up code that is run before (willSet) or after (didSet) setting the new value
+
+   ```
+   class TriangleAndSquare {
+      var triange: EquilateralTriangle {
+         willSet {
+            square.sideLength = newValue.sideLength
+         }
+      }
+
+      var square: Square {
+         willSet {
+            triangle.sideLength = newValue.sideLength
+         }
+      }
+
+      init(size: Double, name: String) {
+         square = Square(sideLength: size, name: name)
+         triangle = EquilateralTriangle(sideLength: size, name: name)
+      }
+   }
+   ```  
