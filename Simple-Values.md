@@ -33,4 +33,11 @@
    I said "I have \(apples) apples."
    And then I said "I have \(apples + oranges) pieces of fruit."
    """
+   ```
+* create arrays and dictionaries using brackets
+* create empty array or dictionary using initializer syntax
+
+   ```
+   let emptyArray: [String] = []
+   let emptyDictionary: [String: Float] = [:] 
    ``` 
