@@ -57,6 +57,28 @@
 
       ```
       func hasAnyMatches(list: [Int], condition:) {
-
+         for item in list {
+            if condition(item) {
+               return true
+            }
+         }
+         return false
       }
+
+      func lessThanTen(number: Int) -> Bool {
+         return number < 10
+      }
+
+      var numbers = [20, 19, 7, 12]
+      hasAnyMatches(list: numbers, condition: lessThanTen)
+      ```
+* functions are a special case of **closures**
+   * closures have access to variables and functions that were available where the closure was created, even if the closure is executed in a different scope
+   * we can write a closure without a name as follows
+
+      ```
+      numbers.map({ (number: Int) -> Int in
+         let result = 3 * number
+         return result
+      })
       ```
