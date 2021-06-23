@@ -84,7 +84,7 @@
       }
    }
    ```
-* we can set up code that is run before (willSet) or after (didSet) setting the new value
+* we can set up code that is run before (**willSet**) or after (**didSet**) setting the new value
 
    ```
    class TriangleAndSquare {
