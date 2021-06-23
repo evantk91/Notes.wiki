@@ -33,7 +33,7 @@
    }
    ```
 
-* subclasses include their superclass name after their class name, separated by a colon
+* **subclasses** include their superclass name after their class name, separated by a colon
    * no requirement for classes to subclass any standard root class
    * methods that override the superclass's implementation are marked with **override** (overriding without an override is detected as an error)
    * the complier also detects methods with override that don't actually override any methods
