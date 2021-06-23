@@ -82,3 +82,14 @@
          return result
       })
       ```
+   * when a closure's type is already known, you can omit the type of its parameters, its return type, or both
+
+      ```
+      let mappedNumbers = numbers.map({ number in 3 * number })
+      ```
+   * you can refer to parameters by number
+   * when a closure is the only argument to a function, you can omit the parentheses entirely
+
+      ```
+      let sortedNumbers = numbers.sorted { $0 > $1 }
+      ```            
