@@ -2,7 +2,7 @@
 * use -> to separate the parameter names and types from the function's return type
 
    ```
-   func greet(person: String, day: String) -> String {
+   func greet(_ person: String, on day: String) -> String {
       return "Hello \(person), today is \(day)."   
    }
    greet("John", on: "Wednesday")
