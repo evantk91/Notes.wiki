@@ -1,0 +1,13 @@
+## Introduction
+* code is written in **global scope** as the entry point to the program
+* you do not need to import a separate library for functionality like input/output or string handling
+## Simple Values
+* **let** keyword is used for constant values
+* **var** keyword is used for variable values
+* value does not need to be known at compile time
+* value type is inferred when providing a value
+* type can be specified by writing it after the variable separated by a colon
+
+   ```
+   let explicitFloat: Float
+   ```
