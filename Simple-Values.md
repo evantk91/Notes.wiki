@@ -5,9 +5,16 @@
 * **let** keyword is used for constant values
 * **var** keyword is used for variable values
 * value does not need to be known at compile time
-* value type is inferred when providing a value
+* value type is **inferred** when providing a value
 * type can be specified by writing it after the variable separated by a colon
 
    ```
    let explicitFloat: Float
+   ```
+* values are never converted to another type implicitly
+
+   ```
+   let label = "The width is "
+   let width = 94
+   let widthLabel = label + String(width)
    ```
