@@ -18,7 +18,7 @@
    let fullName: String = "John Appleseed"
    let informalGreeting = "Hi \(nickname ?? fullName)"
    ```
-* switch statement
+* **switch** statement
    * after executing the code inside the switch case matched, the program exits from the switch statement
    * default case is required to make the switch statement exhaustive
 
@@ -35,3 +35,23 @@
             print("everything is good in soup")
       }
       ```
+* for-in loop can be used to iterate over a dicitonary
+
+   ```
+   let interestingNumbers = [
+      "Prime": [2, 3, 5, 7, 11, 13],
+      "Fibonacci": [1, 1, 2, 3, 5, 8],
+      "Square": [1, 4, 9, 16, 25]
+   ]
+
+   var largest = 0
+   var largestType: String = "Prime"
+   for (type, numbers) in interestingNumbers {
+      for number in numbers {
+         if number > largest {
+            largest = number
+            largestType = type
+         }
+      }
+   }
+   ```
