@@ -105,4 +105,5 @@
          triangle = EquilateralTriangle(sideLength: size, name: name)
       }
    }
-   ```  
+   ```
+* you can indicate optional methods, properties and subscripting using ? before the optional value  
