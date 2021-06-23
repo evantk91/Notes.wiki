@@ -18,3 +18,20 @@
    let fullName: String = "John Appleseed"
    let informalGreeting = "Hi \(nickname ?? fullName)"
    ```
+* switch statement
+   * after executing the code inside the switch case matched, the program exits from the switch statement
+   * default case is required to make the switch statement exhaustive
+
+      ```
+      let vegetable = "red pepper"
+      switch vegetable {
+         case "celery":
+            print("Add some raisins and make ants in a log.")
+         case "cucumber", "watercress":
+            print("That would make a good tea sandwich")
+         case let x where x.hasSuffix("pepper"):
+            print("Is it a spicy \(x)?")
+         default:
+            print("everything is good in soup")
+      }
+      ```
