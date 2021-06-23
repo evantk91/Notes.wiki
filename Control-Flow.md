@@ -35,7 +35,7 @@
             print("everything is good in soup")
       }
       ```
-* for-in loop can be used to iterate over a dicitonary
+* **for-in** loop can be used to iterate over a dictionary
 
    ```
    let interestingNumbers = [
@@ -53,5 +53,22 @@
             largestType = type
          }
       }
+   }
+   ```
+* Use **while** loops to repeat until a condition changes. Putting the condition at the end allows the loop **runs at least once**.
+
+   ```
+   var m = 2
+   repeat {
+      m *= 2
+   } while m < 100
+   ```
+
+* we can keep an index in a loop by using **..<** to make a range of indices. **..<** omits the upper value, while using **...** includes the upper value.
+  
+   ```
+   var total = 0
+   for i in 0..<4 {
+      total += i
    }
    ```
