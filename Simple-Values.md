@@ -18,3 +18,9 @@
    let width = 94
    let widthLabel = label + String(width)
    ```
+* values can be included in strings using the following syntax
+
+   ```
+   let apples = 3
+   let appleSummary = "I have \(apples) apples."
+   ```
