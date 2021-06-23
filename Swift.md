@@ -1,1 +1,1 @@
-## Introduction
+* [Simple Values](https://github.com/evantk91/Notes/wiki/Simple-Values)
