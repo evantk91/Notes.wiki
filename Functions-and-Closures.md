@@ -25,4 +25,8 @@
       }
       return (min, max, sum)
    }
+
+   let statistics = calculateStatistics(scores: [5, 3, 100, 3, 9])
+   print(statistics.sum)
+   print(statistics.2)
    ```
