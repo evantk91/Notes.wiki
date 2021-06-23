@@ -40,4 +40,5 @@
    ```
    let emptyArray: [String] = []
    let emptyDictionary: [String: Float] = [:] 
-   ``` 
+   ```
+* you can also infer value type when you set a new value 
