@@ -14,4 +14,6 @@
    * implement restarting the game
    * add the leaderboard screen
    * update the style
- 
+## Views
+* anything that gets drawn on the screen
+* a view can act as containers for other views 
