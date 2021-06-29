@@ -140,3 +140,4 @@
 
       export default Cafe
       ```
+* When a state setting function is called, the component is re-rendered and the state value is set with the new value. Thus, constant values such as isHungry is not reassigned.
