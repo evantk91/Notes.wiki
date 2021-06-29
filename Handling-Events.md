@@ -28,4 +28,8 @@
 
       export default PizzaTranslator;
       ```
+## Handling Touches
+* provides components to handle all sorts of common gestures
+* displaying the basic button
+
 
