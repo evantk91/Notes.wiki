@@ -102,6 +102,9 @@
 * we can add state to a component by calling the **useState** hook
    * a hook is a special function that allows you to "hook into" React features
    * allows you to build stateful components without using classes
+   * useState declares a state variable which persists between function calls
+      * we pass to useState the initial state
+      * useState returns the current state and a function to update state
 
       ```
       import React, { useState } from "react";
