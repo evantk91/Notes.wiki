@@ -31,5 +31,17 @@
 ## Handling Touches
 * provides components to handle all sorts of common gestures
 * displaying the basic button
+   * pressing the button will call the onPress function
+   * in this case, an alert will pop up
+
+      ```
+      <Button
+         onPress={() => {
+            alert('You tapped the button!');
+         }}
+         title="Press Me"
+      />
+      ```
+   
 
 
