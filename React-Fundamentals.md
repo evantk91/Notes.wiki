@@ -100,11 +100,11 @@
 * a component's personal storage
 * useful for handling data that changes over time or that comes from user interaction
 * we can add state to a component by calling the **useState** hook
-   * a hook is a special function that allows you to "hook into" React features
+   * a hook is a special function that allows you to _"hook into"_ React features
    * allows you to build stateful components without using classes
-   * useState declares a state variable which persists between function calls
-      * we pass to useState the initial state
-      * useState returns the current state and a function to update state
+ * **useState** declares a state variable which persists between function calls
+   * we pass to useState the initial state
+   * useState returns the _current state_ and _a function to update state_
 
       ```
       import React, { useState } from "react";
