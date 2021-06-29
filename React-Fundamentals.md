@@ -97,3 +97,6 @@
 * React native core components can be passed props
 * To build in interactivity, we also need state
 ## State
+* a component's personal storage
+* useful for handling data that changes over time or that comes from user interaction
+* we can add state to a component by calling the **useState** hook
