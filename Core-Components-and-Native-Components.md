@@ -6,11 +6,14 @@
 * **Core Components** - set of essential ready to use native components
 ## Core Components
 * most common core components
-   * <view>
-   * <text>
-   * <image>
-   * <ScrollView>
-   * <TextInput>
+
+   ```
+   <view>
+   <text>
+   <image>
+   <ScrollView>
+   <TextInput>
+   ```
 * React Native also lets you build out your own Native components
 * React Native uses the same API structure as React components
  
