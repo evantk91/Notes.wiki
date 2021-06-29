@@ -30,8 +30,8 @@
       ```
 ## Handling Touches
 * provides components to handle all sorts of common gestures
-* displaying the basic button
-   * pressing the button will call the onPress function
+* displaying the **basic** button
+   * pressing the button will call the **onPress** function
    * in this case, an alert will pop up
 
       ```
@@ -42,6 +42,9 @@
          title="Press Me"
       />
       ```
+* React native provides "touchable" components - provides the capability to capture tapping gestures and can display feedback when a gesture is recognized
+* detecting long presses can be handled by passing a function to the **onLongPress** prop of any touchable component
+
    
 
 
