@@ -68,3 +68,32 @@
 
    export default Cafe;
    ```
+* **Parent** component - any component that renders other components
+* each child component can be customized with props
+## Props
+* properties passed to react components
+
+   ```
+   const Cat = (props) => {
+      return (
+         <View>
+            <Text>Hello, I am {props.name}!</Text>
+         </View>
+      );
+   }
+
+   const Cafe = () => {
+      return (
+         <View>
+            <Cat name="Maru" />
+            <Cat name="Jellylorum" />
+            <Cat name="Spot" />
+         </View>
+      );
+   }
+
+   export default Cafe;
+   ```
+* React native core components can be passed props
+* To build in interactivity, we also need state
+## State
