@@ -28,3 +28,6 @@
    * array type can be inferred by the values
    * subranges can be used to get a range of items
    * subranges retain the indices of the original array
+* Strings
+   * collections of characters
+   
