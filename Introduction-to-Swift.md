@@ -36,8 +36,9 @@
       * String.index type
       * to get other indices, we use index(_:offsetBy:)
 
-   ```
-   var i = str.index(str.startIndex, offsetBy: 4)
-   ```
+
+      ```
+      var i = str.index(str.startIndex, offsetBy: 4)
+      ```
 
    * getting a substring
