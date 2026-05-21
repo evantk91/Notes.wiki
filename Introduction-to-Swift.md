@@ -42,3 +42,14 @@
       ```
 
    * getting a substring
+
+      ```
+      var str = "Hello, world!"
+      var start = str.index(str.startIndex, offsetBy: 7)
+      var end = str.index(str.startIndex, offsetBy: 11)
+      var substring = str[start...end]
+
+      var newString = String(substring)
+      ```
+
+    * Note: substring retains the reference of the original string
