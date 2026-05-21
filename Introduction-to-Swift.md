@@ -1,1 +1,32 @@
-* blah
+* About Swift
+   * compiled language - requires compiler to translate into machine code
+   * statically typed
+      * variables must have a specific data type when declared
+      * variables cannot change their data type once defined
+      * function arguments and return types have explicit type requirements
+   * protocol oriented
+      * offers more flexibility
+      * emphasis on defining protocols
+      * protocols do not provide implementations
+      * offers safer, more modular and maintainable applications
+* Data types
+   * Strings
+      * escape sequences - allow for embedding expressions and variables
+      * unicode escapes - allow for embedded emojis and special characters
+* Variables
+   * mutable value
+   * var keyword
+   * type can be inferred from value
+* Constants
+   * immutable value
+   * let keyword
+* Tuple
+   * compound type
+   * you can access using index, tupleName.index
+   * can be created from variables
+* Array
+   * array type can be inferred by the values
+   * subranges can be used to get a range of items
+   * subranges retain the indices of the original array
+* Strings
+   * collections of characters
