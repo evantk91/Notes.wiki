@@ -24,3 +24,7 @@
    * compound type
    * you can access using index, tupleName.index
    * can be created from variables
+* Array
+   * array type can be inferred by the values
+   * subranges can be used to get a range of items
+   * subranges retain the indices of the original array
