@@ -30,3 +30,5 @@
    * subranges retain the indices of the original array
 * Strings
    * collections of characters
+   * matching strings
+      * hasPrefix and hasSuffix
