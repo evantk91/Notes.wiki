@@ -71,4 +71,4 @@
     * removing key - assign nil to the key
         * removeValue method will remove key and assign value to a variable
 * Sets
-   * Unorderd, Unique, all values have the same type
+   * Unordered, Unique, all values have the same type
