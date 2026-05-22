@@ -65,3 +65,5 @@
           "bananas": 4.44
        ]
        ```
+    * optional types are denoted with ? - type is optional when inferred
+    * forced unwrap operator (!) - only use when you are certain the value of lookup exists
