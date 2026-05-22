@@ -59,10 +59,10 @@
     * all keys must have the same type and all values must have the same type
     * dictionary types can be inferred implicitly
     
-    ```
-    var prices: [String: Double] = [
-       "bread": 2.99,
-       "oatmeal": 1.25,
-       "bananas": 4.44
-    ]
-    ```
+       ```
+       var prices: [String: Double] = [
+          "bread": 2.99,
+          "oatmeal": 1.25,
+          "bananas": 4.44
+       ]
+       ```
