@@ -95,3 +95,5 @@
          print("Price of \(item) is $\(price).")
       }
       ```
+   * ****break**** - stops iteration immediately and continues execution after iteration block
+   * ****continue**** - stops execution of the current code block and begins execution with the next value 
