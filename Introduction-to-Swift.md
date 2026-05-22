@@ -67,3 +67,6 @@
        ```
     * optional types are denoted with ? - type is optional when inferred
     * forced unwrap operator (!) - only use when you are certain the value of lookup exists
+    * adding/updating key - assign value to a key or new key
+    * removing key - assign nil to the key
+        * removeValue method will remove key and assign value to a variable
