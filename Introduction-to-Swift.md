@@ -72,3 +72,26 @@
         * removeValue method will remove key and assign value to a variable
 * Sets
    * Unordered, Unique, all values have the same type
+* Control Flow and Conditionals
+   * arrays, dictionaries and sets are all iterable
+   * use **for-in**
+
+      ```
+      var primes = [2,3,5,7,11]
+      for prime in primes {
+         print(prime)
+      }
+      ```
+   * iterating over a dictionary
+   
+      ```
+      var prices = [
+         "bread": 2.99,
+         "oatmeal": 1.25,
+         "bananas": 4.44
+      ]
+
+      for (item, price) in prices {
+         print("Price of \(item) is $\(price).")
+      }
+      ```
