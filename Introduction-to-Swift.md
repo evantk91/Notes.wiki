@@ -124,3 +124,8 @@
              print("The number is negative.")
           }
           ``` 
+       * ternary operator
+          ```
+          var n = Int.random(in: -10...10)
+          n > 0 ? print("Positive!") : print("Not positive!")
+          ```
