@@ -129,13 +129,13 @@
           var n = Int.random(in: -10...10)
           n > 0 ? print("Positive!") : print("Not positive!")
           ```
-    * optional unwrapping with if let
+    * optional unwrapping with **if let**
        
        ```
        var prices = [
           "bread": 2.99,
 	  "oatmeal": 1.25,
-	  "bananas": 4.44 
+          "bananas": 4.44 
        ]
 
        if let bananaPrice = prices["bananas"] {
