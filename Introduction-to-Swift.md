@@ -109,4 +109,18 @@
           }
           print("Blastoff!")
           ```
-       * **repeat-while** - loop must be executed at least once  
+       * **repeat-while** - loop must be executed at least once 
+   * conditional branching
+       * if, else if, else
+          
+          ```
+          var number = Int.random(in: -10...10)
+
+          if number > 0 {
+             print("The number is positive.")
+          } else if number == 0 {
+             print("The number is 0.")
+          } else {
+             print("The number is negative.")
+          }
+          ``` 
