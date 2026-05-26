@@ -96,4 +96,16 @@
       }
       ```
    * ****break**** - stops iteration immediately and continues execution after iteration block
-   * ****continue**** - stops execution of the current code block and begins execution with the next value 
+   * ****continue**** - stops execution of the current code block and begins execution with the next value
+   * while
+      * looping based on a condition
+      * variable scope - variables declared inside a loop are only available inside the loop
+
+          ```
+          var i = 0
+          while i > 0 {
+             print(i)
+             i = i - 1
+          }
+          print("Blastoff!")
+          ```  
