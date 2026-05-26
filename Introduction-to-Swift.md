@@ -134,7 +134,7 @@
        ```
        var prices = [
           "bread": 2.99,
-	  "oatmeal": 1.25,
+          "oatmeal": 1.25,
           "bananas": 4.44 
        ]
 
