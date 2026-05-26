@@ -1,5 +1,5 @@
 * [Introduction to Swift](https://github.com/evantk91/Notes/wiki/Introduction-to-Swift)
-* Swift Functions and Closures
+* [Functions and Closures](https://github.com/evantk91/Notes/wiki/Swift-%E2%80%90-Functions-and-Closures)
 * Object Oriented Programming
 * Swift Patterns
 
