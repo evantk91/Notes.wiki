@@ -108,4 +108,5 @@
              i = i - 1
           }
           print("Blastoff!")
-          ```  
+          ```
+       * **repeat-while** - loop must be executed at least once  
