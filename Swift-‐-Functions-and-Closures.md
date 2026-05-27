@@ -30,7 +30,7 @@
 
       greet("Jane")
       ```
-* Default values
+* Default values - passing the parameter becomes optional
 
    ```
    func greet(person: String, nicely: Bool = true) {
@@ -40,5 +40,7 @@
          print("Oh, it's \(person) again...")
       }
    }
+
+   greet(person: "Bob")
    ```
  
