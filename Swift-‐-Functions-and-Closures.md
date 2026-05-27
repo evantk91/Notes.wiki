@@ -12,8 +12,7 @@
    ```
 * argument labels
    * if no argument label is given, the default is the parameter name
-   * to call a function without a label, use an underscore
- 
+
       ```
       func greet(withGreeting greeting: String, to person: String) {
          print("\(greeting), \(person)!")
@@ -21,3 +20,25 @@
 
       greet(withGreeting: "Hey", to: "Alice")
       ```
+
+   * to call a function without a label, use an underscore
+
+      ```
+      func greet(_ person: String) {
+         print("Hello, \(person)!")
+      }
+
+      greet("Jane")
+      ```
+* Default values
+
+   ```
+   func greet(person: String, nicely: Bool = true) {
+      if nicely {
+         print("Hello, \(person)!")
+      } else {
+         print("Oh, it's \(person) again...")
+      }
+   }
+   ```
+ 
