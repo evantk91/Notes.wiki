@@ -14,11 +14,7 @@
 
    "I have always been interested in leveraging my education as a mechanical engineer in the technology sector. I am fascinated by the prospect of working on an application that solves the friction points of managing properties. As a mechanical engineer, I worked on multiple energy audits of large scale facilities in the State of Hawaii. Being able to work on the team that the develops the platform that will facilitates real-world impacts coming from gathering intelligence across multiple devices really excites me"
 
-* **what makes you unique?**
-
-* **why should we hire you?** 
-
-* **What is one of your greatest weaknesses?**
+3. **What is one of your greatest weaknesses?**
 
    * employer may be looking for red flags
    * are you able to acknowledge your flaws?
@@ -39,6 +35,12 @@
    * bias to action
    * I tend to want to understand a problem fully before diving in
    * This is a skill that I am working on 
+
+* **what makes you unique?**
+
+* **why should we hire you?** 
+
+
 
 * Questions for the hiring manager
    * What is your favorite thing about working for PointCentral?
