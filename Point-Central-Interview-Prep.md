@@ -1,1 +1,29 @@
 * Tell us about yourself
+
+   * response should be tailored specifically to how its relevant to the role and the company
+
+* What is one of your greatest weaknesses?
+
+   * employer may be looking for red flags
+   * are you able to acknowledge your flaws?
+   * do you resist constructive criticism?
+   * avoid the instinct to use a "false" weakness
+
+   * choose a weakness that isnt detrimental to the job you are working for
+   * try to identify a weakness that:
+      * a true area of improvement you see in yourself
+      * you are working to improve
+      * is not vital to the role
+      * is not associated with your personality
+   * showcase self-awareness and growth mindset
+   * lead with a positive frame
+
+------------------------------------------------------
+
+   * bias to action
+   * I tend to want to understand a problem fully before diving in
+   * This is a skill that I am working on 
+
+* Questions for the hiring manager
+   * What is your favorite thing about working for PointCentral?
+   * What would success look like in this role?
