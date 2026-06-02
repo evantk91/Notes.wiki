@@ -50,4 +50,7 @@
 2. What would success look like in this role?
 3. Given the current volatility in the broader tech sector, how does PointCentral’s backing by Alarm.com influence the team’s long-term stability, roadmap, and funding for new initiatives?
 4. I'm fascinated by the IoT aspect of this role, especially given my early career background in mechanical design and HVAC systems. Can you share more about the hardware integrations (like BLE) and how the React Native app interfaces with physical property tech?"
+5. The job description emphasizes collaborating on product development rather than blindly building to a spec. Can you share a recent example of a feature that was heavily driven or reshaped by engineering input?
+6. I noticed the role mentions an interest in helping with C# backend development. My most recent backend work has been in Scala; what does the onboarding or cross-training look like for engineers stepping into the backend here?
+7. You mentioned a small team of full-stack developers. What does the current balance look like between mobile-first engineers versus backend-first engineers, and where is the biggest gap you are hoping this role will fill?
    
