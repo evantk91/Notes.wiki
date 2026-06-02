@@ -65,6 +65,7 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 
 11. What is your preferred work environment/leadership style?
 -----------------------------------------------------------------
+"I prefer a collaborative in person work environment. I believe that working in office would benefit me greatly. During my experience at Iterable, I felt like the remote work environment became difficult to collaborate effectively with teammates. Some of the most productive work done with my coworkers was when I worked with them in person. For example, during a conference for Android development, I was able to architect the entire solution of a major new feature by locking ourselves in a room and collaborating over the course of several hours."
 
 12. What is one of your greatest strengths?
 ------------------------------------------------------------------
