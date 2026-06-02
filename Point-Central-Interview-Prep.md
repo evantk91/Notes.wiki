@@ -20,11 +20,26 @@
 
    "Yes, my team was deep into the embedded messaging project with pressing deadlines. I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure."
 
-4. What is your greatest accomplishment at Iterable?
+4. **What is your greatest accomplishment at Iterable?**
 ---------------------------------------------------------------------------------------------------------------------------------------------
 "Successfully filling in the role for managing the team's enablement of the European Data Center. Several senior team members were on leave. As a junior engineer, I was tasked with making the SDK changes to integrate with the new Data Center. I decided to fill in the role of managing the team's work at stakeholder meetings without my manager telling me to do so. He was thrilled and allowed me to fill the responsibility. This lead to the successful configuration of my team's services on time with limited team resources."
 
-5. **What is one of your greatest weaknesses?**
+5. **You've been part of teams during periods of massive revenue growth. Can you talk about how you ensure mobile SDKs or applications remain performant and scalable during that kind of rapid expansion?**
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+6. **Tell me about a time you were handed a high-level architecture or concept. How do you manage the hands-on technical execution and implementation of a complex feature, like an embedded messaging channel, across multiple platforms?**
+------------------------------------------------------------------------------------------------------------------------------------------
+
+7. **Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.**
+------------------------------------------------------------------------------------------------------------------------------------------
+
+8. **We want high-quality experiences across iOS and Android using React Native. Can you walk me through a major launch you led on a React Native framework and how you handled platform-specific edge cases?**
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+9. **We are looking into leveraging AI technologies in our app development. How are you currently upskilling or exploring AI-assisted development tools in your day-to-day workflow?**
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+10. **What is one of your greatest weaknesses?**
 
    * employer may be looking for red flags
    * are you able to acknowledge your flaws?
@@ -50,8 +65,12 @@
 
 * **what makes you unique?**
 
-* **why should we hire you?** 
+* **why should we hire you?**
 
+---------------------------------------------
+**Closing statement:**
+
+"" 
 
 --------------------------------------------
 **Questions for the hiring manager**
@@ -63,4 +82,5 @@
 5. The job description emphasizes collaborating on product development rather than blindly building to a spec. Can you share a recent example of a feature that was heavily driven or reshaped by engineering input?
 6. I noticed the role mentions an interest in helping with C# backend development. My most recent backend work has been in Scala; what does the onboarding or cross-training look like for engineers stepping into the backend here?
 7. You mentioned a small team of full-stack developers. What does the current balance look like between mobile-first engineers versus backend-first engineers, and where is the biggest gap you are hoping this role will fill?
+8. When would I hear about next steps?
    
