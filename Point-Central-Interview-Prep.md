@@ -2,7 +2,7 @@
 
    * response should be tailored specifically to how its relevant to the role and the company
 
-------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------
 
    "I have always loved problem solving ever since I was fascinated by mazes as a kid. I bring a unique systems oriented mindset coming from a mechanical design background. I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. At Iterable, I have worked on various high impact projects as a member of the channels team dealing with multiple messaging channels such as in-app, push, SMS and embedded messaging that are directly interacted with by end users. I loved developing tester applications to test the messaging channels that I developed in the mobile SDKs. What excites me about this role is being able to develop production applications that provide real world solutions to improve the residential experience"
 
@@ -10,17 +10,21 @@
 
    * show company research
 
--------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------
 
    "I have always been interested in leveraging my education as a mechanical engineer in the technology sector. I am fascinated by the prospect of working on an application that solves the friction points of managing properties. As a mechanical engineer, I worked on multiple energy audits of large scale facilities in the State of Hawaii. Being able to work on the team that the develops the platform that will facilitates real-world impacts coming from gathering intelligence across multiple devices really excites me"
 
 3. **Can you tell me about a difficult work situation and how you overcame it?**
 
--------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------
 
    "Yes, my team was deep into the embedded messaging project with pressing deadlines. I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure."
 
-4. **What is one of your greatest weaknesses?**
+4. What is your greatest accomplishment at Iterable?
+---------------------------------------------------------------------------------------------------------------------------------------------
+"Successfully filling in the role for managing the team's enablement of the European Data Center. Several senior team members were on leave. As a junior engineer, I was tasked with making the SDK changes to integrate with the new Data Center. I decided to fill in the role of managing the team's work at stakeholder meetings without my manager telling me to do so. He was thrilled and allowed me to fill the responsibility. This lead to the successful configuration of my team's services on time with limited team resources."
+
+5. **What is one of your greatest weaknesses?**
 
    * employer may be looking for red flags
    * are you able to acknowledge your flaws?
