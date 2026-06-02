@@ -44,7 +44,7 @@
 
 
 --------------------------------------------
-* **Questions for the hiring manager**
+**Questions for the hiring manager**
 
 1. What is your favorite thing about working for PointCentral?
 2. What would success look like in this role?
