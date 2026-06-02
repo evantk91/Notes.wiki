@@ -34,7 +34,7 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 
 7. **Tell me about a time you were handed a high-level architecture or concept. How do you manage the hands-on technical execution and implementation of a complex feature, like an embedded messaging channel, across multiple platforms?**
 ------------------------------------------------------------------------------------------------------------------------------------------
-
+"One example I can point to was the architecture of the embedded messaging channel on the React Native SDK. I implemented a lot of the feature on the native SDKs (Android SDK and iOS SDK). I laid out the blueprint and technical execution details for the embedded messaging channel on the React Native SDK. The implementation of the channel was handed off to a coworker after I had been transitioned into a backend role. I got the feedback that the architectural groundwork I had laid was instrumental in the successful implementation on the React Native SDK on the new architecture of React Native."
 
 8. **We want high-quality experiences across iOS and Android using React Native. Can you walk me through a major launch you led on a React Native framework and how you handled platform-specific edge cases?**
 -------------------------------------------------------------------------------------------------------------------------------------------
