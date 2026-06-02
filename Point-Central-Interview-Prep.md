@@ -79,10 +79,13 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 
 1. What is your favorite aspect about working for PointCentral?
 2. What would success look like in this role?
-3. Given the current volatility in the broader tech sector, how does PointCentral’s backing by Alarm.com influence the team’s long-term stability, roadmap, and funding for new initiatives?
-4. I'm fascinated by the IoT aspect of this role, especially given my early career background in mechanical design and HVAC systems. Can you share more about the hardware integrations (like BLE) and how the React Native app interfaces with physical property tech?"
-5. The job description emphasizes collaborating on product development rather than blindly building to a spec. Can you share a recent example of a feature that was heavily driven or reshaped by engineering input?
-6. I noticed the role mentions an interest in helping with C# backend development. My most recent backend work has been in Scala; what does the onboarding or cross-training look like for engineers stepping into the backend here?
-7. You mentioned a small team of full-stack developers. What does the current balance look like between mobile-first engineers versus backend-first engineers, and where is the biggest gap you are hoping this role will fill?
-8. When would I hear about next steps?
+3. What would my day to day in this role look like?
+4. What are some of the major challenges faced by this company?
+5. What does the training period look like?
+6. I am fascinated with the IoT aspect of this role. Can you share more about how this team works with the teams dealing with the physical property tech.
+7. Can you share a recent example of a feature that was heavily driven or reshaped by engineering input.
+8. I noticed from the job description that there is opportunity to help with backend development. What does onboarding or cross-training look like for stepping into some of the backend work in this role?
+9. What does the current balance look like between mobile focused engineers vs backend-focused engineers? Also where is the biggest gap you are hoping this role will fill?
+10. When would I hear about next steps?
+
    
