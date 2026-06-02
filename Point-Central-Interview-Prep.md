@@ -22,10 +22,11 @@
 
 4. **What is your greatest accomplishment at Iterable?**
 ---------------------------------------------------------------------------------------------------------------------------------------------
-"Successfully filling in the role for managing the team's enablement of the European Data Center. Several senior team members were on leave. As a junior engineer, I was tasked with making the SDK changes to integrate with the new Data Center. I decided to fill in the role of managing the team's work at stakeholder meetings without my manager telling me to do so. He was thrilled and allowed me to fill the responsibility. This lead to the successful configuration of my team's services on time with limited team resources."
+"The release of embedded messaging. This was the largest scale project I was a part of and drove a lot of the implementation and decision making on the SDKs." 
 
 7. **Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.**
 ------------------------------------------------------------------------------------------------------------------------------------------
+As a junior engineer, I was tasked with making the SDK changes to integrate with the new Data Center. Several senior team members were on leave. I decided to fill in the role of managing the team's work at stakeholder meetings without my manager telling me to do so. He was thrilled and allowed me to fill the responsibility. During this experience, I reported back to the team, kept members of the team accountable, and had valuable exposure to our backend systems and integrations. This lead to the successful configuration of my team's services on time with limited team resources."
 
 5. **You've been part of teams during periods of massive revenue growth. Can you talk about how you ensure mobile SDKs or applications remain performant and scalable during that kind of rapid expansion?**
 -------------------------------------------------------------------------------------------------------------------------------------------
