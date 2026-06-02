@@ -2,6 +2,8 @@
 
    * response should be tailored specifically to how its relevant to the role and the company
 
+   "I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. At Iterable, I have worked on various high impact projects as a member of the channels team dealing with multiple messaging channels such as in-app, push, SMS and embedded messaging." 
+
 * What is one of your greatest weaknesses?
 
    * employer may be looking for red flags
