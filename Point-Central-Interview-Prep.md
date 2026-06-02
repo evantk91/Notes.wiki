@@ -14,7 +14,13 @@
 
    "I have always been interested in leveraging my education as a mechanical engineer in the technology sector. I am fascinated by the prospect of working on an application that solves the friction points of managing properties. As a mechanical engineer, I worked on multiple energy audits of large scale facilities in the State of Hawaii. Being able to work on the team that the develops the platform that will facilitates real-world impacts coming from gathering intelligence across multiple devices really excites me"
 
-3. **What is one of your greatest weaknesses?**
+3. **Can you tell me about a difficult work situation and how you overcame it?**
+
+-------------------------------------------------------------------------------------------------------
+
+   "Yes, my team was deep into the embedded messaging project with pressing deadlines. I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure."
+
+4. **What is one of your greatest weaknesses?**
 
    * employer may be looking for red flags
    * are you able to acknowledge your flaws?
