@@ -24,20 +24,23 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 "Successfully filling in the role for managing the team's enablement of the European Data Center. Several senior team members were on leave. As a junior engineer, I was tasked with making the SDK changes to integrate with the new Data Center. I decided to fill in the role of managing the team's work at stakeholder meetings without my manager telling me to do so. He was thrilled and allowed me to fill the responsibility. This lead to the successful configuration of my team's services on time with limited team resources."
 
+7. **Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.**
+------------------------------------------------------------------------------------------------------------------------------------------
+
 5. **You've been part of teams during periods of massive revenue growth. Can you talk about how you ensure mobile SDKs or applications remain performant and scalable during that kind of rapid expansion?**
 -------------------------------------------------------------------------------------------------------------------------------------------
+"During my time at Iterable, I saw the number of customers expand to more than 1000 and the ARR grow from 100k to 200k. With the mobile SDKs being public, we took "
 
 6. **Tell me about a time you were handed a high-level architecture or concept. How do you manage the hands-on technical execution and implementation of a complex feature, like an embedded messaging channel, across multiple platforms?**
 ------------------------------------------------------------------------------------------------------------------------------------------
 
-7. **Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.**
-------------------------------------------------------------------------------------------------------------------------------------------
 
 8. **We want high-quality experiences across iOS and Android using React Native. Can you walk me through a major launch you led on a React Native framework and how you handled platform-specific edge cases?**
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 9. **We are looking into leveraging AI technologies in our app development. How are you currently upskilling or exploring AI-assisted development tools in your day-to-day workflow?**
 --------------------------------------------------------------------------------------------------------------------------------------------
+"At Iterable, I used cursor primarily in my day-to-day development. Recently, I have attended the Google NEXT conference and attended a lot of talks on the new development lifecycle for Google engineers. One topic of interest that really fascinated me was using spec-driven development and shifting the focus of engineering to really writing quality specs. I would be keen on using spec-driven development in mobile development at PointCentral. I am also currently taking a class on AI-assisted development at Udacity."
 
 10. **What is one of your greatest weaknesses?**
 
