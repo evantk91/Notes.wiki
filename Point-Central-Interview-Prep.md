@@ -34,7 +34,9 @@
 
    * bias to action
    * I tend to want to understand a problem fully before diving in
-   * This is a skill that I am working on 
+   * This is a skill that I am working on
+
+4.  
 
 * **what makes you unique?**
 
@@ -42,6 +44,10 @@
 
 
 
-* Questions for the hiring manager
-   * What is your favorite thing about working for PointCentral?
-   * What would success look like in this role?
+* **Questions for the hiring manager**
+
+1. What is your favorite thing about working for PointCentral?
+2. What would success look like in this role?
+3. Given the current volatility in the broader tech sector, how does PointCentral’s backing by Alarm.com influence the team’s long-term stability, roadmap, and funding for new initiatives?
+4. I'm fascinated by the IoT aspect of this role, especially given my early career background in mechanical design and HVAC systems. Can you share more about the hardware integrations (like BLE) and how the React Native app interfaces with physical property tech?"
+   
