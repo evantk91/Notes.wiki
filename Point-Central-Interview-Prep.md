@@ -22,7 +22,13 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-   "I have always been interested in leveraging my education as a mechanical engineer in the technology sector. I am fascinated by the prospect of working on an application that solves the friction points of managing properties. As a mechanical engineer, I worked on multiple energy audits of large scale facilities in the State of Hawaii. Being able to work on the team that the develops the platform that will facilitates real-world impacts coming from gathering intelligence across multiple devices really excites me"
+* I have always been interested in leveraging my education as a mechanical engineer in the technology sector. 
+
+* I am fascinated by the prospect of working on an application that solves the friction points of managing properties. 
+
+* As a mechanical engineer, I worked on multiple energy audits of large scale facilities in the State of Hawaii. 
+
+* Being able to work on the team that the develops the platform that will facilitates real-world impacts coming from gathering intelligence across multiple devices really excites me
 
 3. **Can you tell me about a difficult work situation and how you overcame it?**
 
