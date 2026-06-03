@@ -69,7 +69,13 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 
 9. **We are looking into leveraging AI technologies in our app development. How are you currently upskilling or exploring AI-assisted development tools in your day-to-day workflow?**
 --------------------------------------------------------------------------------------------------------------------------------------------
-"At Iterable, I used cursor primarily in my day-to-day development. Recently, I have attended the Google NEXT conference and attended a lot of talks on the new development lifecycle for Google engineers. One topic of interest that really fascinated me was using spec-driven development and shifting the focus of engineering to really writing quality specs. I would be keen on using spec-driven development in mobile development at PointCentral. I am also currently taking a class on AI-assisted development at Udacity."
+* At Iterable, I used cursor primarily in my day-to-day development. 
+
+* Recently, I have attended the Google NEXT conference and attended a lot of talks on the new development lifecycle for Google engineers. 
+
+* One topic of interest that really fascinated me was using spec-driven development and shifting the focus of engineering to really writing quality specs. 
+
+* I would be keen on using spec-driven development in mobile development at PointCentral. I am also currently taking a class on AI-assisted development at Udacity."
 
 10. **What is one of your greatest weaknesses?**
 
