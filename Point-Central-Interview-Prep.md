@@ -14,7 +14,7 @@
 
 * I loved developing tester applications to test the messaging channels that I developed in the mobile SDKs. 
 
-* What excites me about this role is being able to develop production applications that provide real world solutions to improve the residential experience for both owners and tenants"\
+* What excites me about this role is being able to develop production applications that provide real world solutions to improve the residential experience for both owners and tenants
 
 2. **Why do you want to work here?**
 
