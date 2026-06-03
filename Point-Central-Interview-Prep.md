@@ -74,7 +74,7 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 ---------------------------------------------
 **Closing statement:**
 
-"" 
+"I really enjoyed our conversation. This role and team seem like a great fit for what I am looking for. What are the next steps in the process?" 
 
 --------------------------------------------
 **Questions for the hiring manager**
