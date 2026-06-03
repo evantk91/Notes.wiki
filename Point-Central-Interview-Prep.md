@@ -88,6 +88,5 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 7. Can you share a recent example of a feature that was heavily driven or reshaped by engineering input.
 8. I noticed from the job description that there is opportunity to help with backend development. What does onboarding or cross-training look like for stepping into some of the backend work in this role?
 9. What does the current balance look like between mobile focused engineers vs backend-focused engineers? Also where is the biggest gap you are hoping this role will fill?
-10. When would I hear about next steps?
 
    
