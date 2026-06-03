@@ -79,7 +79,11 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 
 ------------------------------------------------------
 
-"One of my weaknesses is researching a solution too much before action. I tend to carefully research an area of the code base and map out a plan of action before acting. This has lead to some instances of adding unnecessary pressure on past projects. I am working on having more bias to action and reaching out to senior coworkers for guidance more often to improve this behavior"
+* One of my weaknesses is researching a solution too much before action.
+ 
+* I tend to carefully research an area of the code base and map out a plan of action before acting. This has lead to some instances of adding unnecessary pressure on past projects. 
+
+* I am working on having more bias to action and reaching out to senior coworkers for guidance more often to improve this behavior
 
 11. What is your preferred work environment/leadership style?
 -----------------------------------------------------------------
