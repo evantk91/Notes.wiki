@@ -34,11 +34,13 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
+* embedded messaging delivery under tight deadlines and limited team bandwidth
+
    "Yes, my team was deep into the embedded messaging project with pressing deadlines. I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure."
 
 4. **What is your greatest accomplishment at Iterable?**
 ---------------------------------------------------------------------------------------------------------------------------------------------
-"The release of embedded messaging. This was the largest scale project I was a part of and drove a lot of the implementation and decision making on the SDKs." 
+* The release of embedded messaging. This was the largest scale project I was a part of and drove a lot of the implementation and decision making on the SDKs." 
 
 5. **Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.**
 ------------------------------------------------------------------------------------------------------------------------------------------
