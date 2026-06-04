@@ -43,4 +43,14 @@
 
    greet(person: "Bob")
    ```
+* inout - allows parameters to be passed in by reference
+   * this allows the parameter to be modified
+
+      ```
+      function doubleNumber(number: inout Int) {
+         number *= 2
+      }
+
+      doubleNumber(number: &myValue)
+      ```
  
