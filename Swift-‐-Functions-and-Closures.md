@@ -43,7 +43,7 @@
 
    greet(person: "Bob")
    ```
-* inout - allows parameters to be passed in by reference
+* **inout** - allows parameters to be passed in by reference
    * this allows the parameter to be modified
 
       ```
@@ -53,4 +53,10 @@
 
       doubleNumber(number: &myValue)
       ```
- 
+* recursive functions - function that calls itself with an end condition
+
+   ```
+   func factorial(_ n: Int) -> Int {
+      return n <= 1 ? 1 : n * factorial(n-1)
+   }
+   ```
