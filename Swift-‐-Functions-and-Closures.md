@@ -53,7 +53,7 @@
 
       doubleNumber(number: &myValue)
       ```
-* recursive functions - function that calls itself with an end condition
+* **recursive functions** - function that calls itself with an end condition
 
    ```
    func factorial(_ n: Int) -> Int {
