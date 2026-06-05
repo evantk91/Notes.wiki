@@ -154,9 +154,9 @@
    * custom abstractions
       * T is the generic type
       
-      ```
-      func applyOperation<T>(_ array: [T], operation: (T) -> T) -> [T] {
-         return array.map(operation)
-      }
-      ```
+         ```
+         func applyOperation<T>(_ array: [T], operation: (T) -> T) -> [T] {
+            return array.map(operation)
+         }
+         ```
    
