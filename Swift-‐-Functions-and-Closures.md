@@ -105,4 +105,12 @@
 
       var increment = createIncrementer()
       ```
+    * Anonymous functions - declaring a function without a name
+      * very useful when using functions as arguments
+      
+        ```
+        let ascendingNumbers = numbers.sorted(by: { (a: Int, b: Int) -> Bool in
+           return a < b
+        })
+        ```
    
