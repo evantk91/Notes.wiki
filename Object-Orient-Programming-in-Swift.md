@@ -54,20 +54,41 @@
    * special method that gets called to create a new instance
    * a default initializer is provided matching the structure's properties
    * custom initializers are useful when you want to provide additional functionality
+      * default values
 
-      ```
-      struct Circle {
-         var radius: Double
-         var color: String
+         ```
+         struct Circle {
+            var radius: Double
+            var color: String
 
-         // Initializer with a default parameter value
-         init(radius: Double, color: String = "Red") {
-            self.radius = radius
-            self.color = color
+            // Initializer with a default parameter value
+            init(radius: Double, color: String = "Red") {
+               self.radius = radius
+               self.color = color
+            }
+
+            func describe() {
+               print("Circle with radius: \(radius) and color: \(color)")
+            }
          }
+         ```
+      * perform calculations
 
-         func describe() {
-            print("Circle with radius: \(radius) and color: \(color)")
+         ```
+         struct Temperature {
+            var celsius: Double
+            var fahrenheit: Double
+
+            // Custom initializer that takes only Celsius and calculates Fahrenheit
+            init(celsius: Double) {
+               self.celsius = celsius
+               self.fahrenheit = celsius * 9 / 5 + 32
+            }
+
+            // Custom initializer that takes only Fahrenheit and calculates Celsius
+            init(fahrenheit: Double) {
+               self.fahrenheit = fahrenheit
+               self.celsius = (fahrenheit - 32) * 5 / 9
+            }
          }
-      }
-      ```
+         ```
