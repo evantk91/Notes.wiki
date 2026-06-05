@@ -60,3 +60,32 @@
       return n <= 1 ? 1 : n * factorial(n-1)
    }
    ```
+* functions as data
+   * functions can be passed as arguments and have a type
+
+      ```
+      func executeTwice(function: (String) -> Void, value: String) {
+         function(value)
+         function(value)
+      }
+
+      func greet(person: String) {
+         print("Hello, \(person)!")
+      }
+
+      let myPrintFunction = greet
+      executeTwice(function: myPrintFunction, value: "Jane")
+      ```
+   * we can return functions as well
+   
+      ```
+      func outerFunction() -> () -> String {
+         func innerFunction() -> String {
+            return "I am a nested function."
+         }
+
+         return innerFunction
+      }
+
+      var functionAsData = outerFunction()
+      ```
