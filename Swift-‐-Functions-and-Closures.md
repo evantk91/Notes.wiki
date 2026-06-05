@@ -114,5 +114,20 @@
         })
         ```
       * simplifications
-        
+         * eliminate type information
+         * use shorthand argument names
+         * remove keyword
+
+            ```
+            let sortedNumbers = numbers.sorted(by: { (a: Int, b: Int) -> Bool in
+               return a < b
+            })
+
+            let sortedNumbers = numbers.sorted(by: { a, b in return a < b })
+
+            let sortedNumbers = numbers.sorted(by: { return $0 < $1 })
+
+            let sortedNumbers = numbers.sorted(by: { $0 < $1 })
+            ```
+            
    
