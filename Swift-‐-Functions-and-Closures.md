@@ -151,4 +151,12 @@
          let numbers = [1, 2, 3, 4, 5]
          let sum = numbers.reduce(0) { $0 + $1 }
          ```
+   * custom abstractions
+      * T is the generic type
+      
+      ```
+      func applyOperation<T>(_ array: [T], operation: (T) -> T) -> [T] {
+         return array.map(operation)
+      }
+      ```
    
