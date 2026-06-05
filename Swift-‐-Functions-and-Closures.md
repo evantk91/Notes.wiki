@@ -89,3 +89,20 @@
 
       var functionAsData = outerFunction()
       ```
+* Closures
+   * block of code that has captured a reference from the surrounding context
+   * the following example captures the context of count in the incremeter inner function
+
+      ```
+      func createIncrementer() -> () -> Int {
+        var count = 0
+        func incrementer() -> Int {
+          count += 1
+          return count
+        }
+        return incrementer
+      }
+
+      var increment = createIncrementer()
+      ```
+   
