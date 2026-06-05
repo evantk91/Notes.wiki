@@ -16,6 +16,7 @@
    var myCar = Car(make: "Honda", model: "Civic")
    ```
 * property observers
+   * property observers allow you to monitor changes in a property 
 
    ```
    struct Car {
@@ -30,5 +31,4 @@
          }
       }
    }
-
    ```
