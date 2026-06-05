@@ -129,5 +129,25 @@
 
             let sortedNumbers = numbers.sorted(by: { $0 < $1 })
             ```
-            
+* Abstractions
+   * common built in higher-order function
+      * **map** - returns result of applying transformation to each element
+         
+         ```
+         let numbers = [1, 2, 3, 4, 5]
+         let squaredNumbers = numbers.map { $0 * $0 }
+         ```
+      * **filter** - returns array containing all elements satisfying predicate
+         * **predicate** is a function that determines whether a condition is true or false
+         
+         ```
+         let numbers = [1, 2, 3, 4, 5]
+         let evenNumbers = numbers.filter { $0 % 2 == 0 }
+         ```
+      * **reduce** - combines all elements based on function
+
+         ```
+         let numbers = [1, 2, 3, 4, 5]
+         let sum = numbers.reduce(0) { $0 + $1 }
+         ```
    
