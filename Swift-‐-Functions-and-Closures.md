@@ -140,10 +140,11 @@
       * **filter** - returns array containing all elements satisfying predicate
          * **predicate** is a function that determines whether a condition is true or false
          
-         ```
-         let numbers = [1, 2, 3, 4, 5]
-         let evenNumbers = numbers.filter { $0 % 2 == 0 }
-         ```
+            ```
+            let numbers = [1, 2, 3, 4, 5]
+            let evenNumbers = numbers.filter { $0 % 2 == 0 }
+            ```
+
       * **reduce** - combines all elements based on function
 
          ```
