@@ -15,3 +15,20 @@
 
    var myCar = Car(make: "Honda", model: "Civic")
    ```
+* property observers
+
+   ```
+   struct Car {
+      var make: String
+      var model: String
+      var mileage: Int {
+         willSet(newMileage) {
+            print("Will set mileage to \(newMileage). Current mileage is \(mileage).")
+         }
+         didSet(previousMileage) {
+            print("Did set mileage to \(mileage). Previous mileage was \(previousMileage).")
+         }
+      }
+   }
+
+   ```
