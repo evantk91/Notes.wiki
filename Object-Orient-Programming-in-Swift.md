@@ -92,3 +92,40 @@
             }
          }
          ```
+* Value types vs reference types
+   * structures are value types, classes are reference types
+   * value is copied for value types
+   * reference types use a reference to the same existing instance
+
+      ```
+      struct Car {
+         var make: String
+         var model: String
+      }
+
+      var myCar = Car(make: "Honda", model: "Civic")
+      var anotherCar = myCar
+      anotherCar.make = "Ford"
+
+      print(myCar.make)      // Prints "Honda"
+      print(anotherCar.make) // Prints "Ford"
+      ```
+
+      ```
+      class Car {
+         var make: String
+         var model: String
+
+         init(make: String, model: String) {
+            self.make = make
+            self.model = model
+         }
+      }
+
+      var myCar = Car(make: "Honda", model: "Civic")
+      var anotherCar = myCar // anotherCar is now a reference to the same Car object as myCar
+      anotherCar.make = "Ford"
+
+      print(myCar.make)      // Prints "Ford"
+      print(anotherCar.make) // Prints "Ford"
+      ```
