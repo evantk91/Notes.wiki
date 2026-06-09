@@ -129,3 +129,4 @@
       print(myCar.make)      // Prints "Ford"
       print(anotherCar.make) // Prints "Ford"
       ```
+   * when you assign a reference type to another variable, both variables point to the same memory location
