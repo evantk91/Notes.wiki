@@ -186,5 +186,13 @@
    * **interface** is how you interact with an object, serves as a data contract
    * **implementation** is how each method works and how each property is stored
    * separation is important for encapsulation, ease of use, and collaboration
+* Access control
    * **private** keyword - restricts use of an entity to the scope in which its defined
    * **final** keyword - cannot be overridden by any subclass
+* Type properties and methods
+   * shared across all instances of the type
+   * use **static** for final type properties, and use **class** for overridable computed properties
+   * useful when there is
+      * shared state
+      * utility functions
+      * constants
