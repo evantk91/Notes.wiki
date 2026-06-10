@@ -162,3 +162,22 @@
          }
       }
       ```
+   * overriding methods and properties
+
+      ```
+      class StringInstrument: MusicalInstrument {
+         // properties and initializers...
+
+         override func play() {
+            print("Plucking the strings of the \(name).")
+         }
+      }
+      ```
+      * we can also extend methods
+ 
+          ```
+          override func clean() {
+             print("Loosening the strings before cleaning the \(name).")
+             super.clean()
+          }
+          ```
