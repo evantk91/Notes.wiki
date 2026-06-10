@@ -181,3 +181,10 @@
              super.clean()
           }
           ```
+
+* interface and implementation
+   * **interface** is how you interact with an object, serves as a data contract
+   * **implementation** is how each method works and how each property is stored
+   * separation is important for encapsulation, ease of use, and collaboration
+   * **private** keyword - restricts use of an entity to the scope in which its defined
+   * **final** keyword - cannot be overridden by any subclass
