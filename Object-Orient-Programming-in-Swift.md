@@ -130,3 +130,35 @@
       print(anotherCar.make) // Prints "Ford"
       ```
    * when you assign a reference type to another variable, both variables point to the same memory location
+* Class inheritance
+   * classes support inheritance and structs do not
+   * subclass inherits all the properties and methods of the superclass
+
+      ```
+      class MusicalInstrument {
+         var name: String
+         var family: String
+
+         init(name: String, family: String) {
+            self.name = name
+            self.family = family
+         }
+
+         func play() {
+            print("Playing the \(name).")
+         }
+      }
+
+      class StringInstrument: MusicalInstrument {
+         var numberOfStrings: Int
+
+         init(name: String, family: String, numberOfStrings: Int) {
+            self.numberOfStrings = numberOfStrings
+            super.init(name: name, family: family)
+         }
+
+         func tune() {
+            print("Tuning the \(name).")
+         }
+      }
+      ```
