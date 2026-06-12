@@ -15,4 +15,9 @@
       
          ```
          typealias Point2D = (x: Double, y: Double)
+         ```
+      * you can also create alias for generic types
+
+         ```
+         typealias IntegerArray = Array<Int>
          ``` 
