@@ -218,3 +218,38 @@
          }
       }
       ```
+* Deinitialization
+   * process that occurs just before an instance is deallocated from memory
+   * Automatic reference counting
+      * when you create an instance, ARC allocates memory to store info about that instance
+      * ARC keeps track of the number of instances
+      * when references drop to zero, ARC frees up memory used by the object
+      * ****deinit**** serves as a hook to clean up any resources the object was managing
+
+         ```
+         class LogFile {
+            var fileHandle: FileHandle? // hypothetical FileHandle class
+
+            init?() {
+               // Open the file for writing; return nil if it fails
+               if let handle = FileHandle(forWritingAtPath: "logfile.txt") {
+                  self.fileHandle = handle
+               } else {
+                  return nil
+               }
+            }
+
+            func writeLog(_ message: String) {
+               // Convert string to data and write to file
+               if let data = message.data(using: .utf8) {
+                  fileHandle?.write(data)
+               }
+            }
+
+            deinit {
+               // Close the file
+               print("LogFile is being deinitialized. Closing file.")
+               fileHandle?.closeFile()
+            }
+         }
+         ```
