@@ -102,4 +102,16 @@
          case completed(String)
          case pending(Int)
       }
+      ```
+   * raw values - default values associated with each enum case
+
+      ```
+      enum Planet: Int {
+         case mercury = 1
+         case venus = 2
+         case earth = 3
+         // ...
+      }
+
+      let earthOrder = Planet.earth.rawValue  // Output will be 3
       ``` 
