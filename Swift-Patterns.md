@@ -79,4 +79,27 @@
 
          var currentSoil: Soil
       }
+      ```
+* enumerations
+   * enforce type safety by restricting the values to a predefined set
+   * add semantic meaning
+
+      ```
+      enum CompassDirection {
+         case north
+         case south
+         case east
+         case west
+      }
+
+      var currentDirection: CompassDirection
+      currentDirection = .north
+      ```
+   * associated values - allows you to store additional information along with each case
+
+      ```
+      enum TaskStatus {
+         case completed(String)
+         case pending(Int)
+      }
       ``` 
