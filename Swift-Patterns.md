@@ -65,4 +65,18 @@
          } else {
             print("Unable to retrieve department head name")
          }
-         ``` 
+         ```
+* Nested types
+   * enhances code organization and readability
+   * namespace management - allowing for simple, generic naming
+  
+      ```
+      struct Garden {
+         struct Soil {
+            var pHLevel: Double
+            var moisture: Double
+         }
+
+         var currentSoil: Soil
+      }
+      ``` 
