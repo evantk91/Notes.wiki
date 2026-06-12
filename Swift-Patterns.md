@@ -20,4 +20,49 @@
 
          ```
          typealias IntegerArray = Array<Int>
+         ```
+* optionals
+   * allows variables to have a "no-value" state
+   * prevents use of magic numbers - arbitrary value to represent a particular state
+   * optionals must be unwrapped before being combined with non-optional types
+      * forced unwrapping - only use when a variable is known to be non-nil
+         
+         ```
+         var name: String? = "John"
+         let unwrappedName = name!
+         ```
+      * optional binding
+
+         ```
+         if let unwrappedFirstName = firstName, let unwrappedLastName = lastName {
+            print("Full name is \(unwrappedFirstName) \(unwrappedLastName)")
+         }
+         ```
+      * guard - allows you to use unwrapped value in the outer scope
+
+         ```
+         func printUppercased(_ name: String?) {
+            guard let unwrappedName = name else {
+               print("Name is nil, cannot uppercase.")
+               return
+            }
+            print(unwrappedName.uppercased())
+         }
+         ```
+   * nil-coalescing
+      * provides default value if the optional is nil
+         
+         ```
+         let unwrappedName = name ?? "Unknown"
+         ```
+   * optional chaining
+      * chaining multiple optionals together
+      * chain fails gracefully if any link is nil
+
+         ```
+         if let headName = org?.department?.head?.name {
+            print("Department head name is \(headName)")
+         } else {
+            print("Unable to retrieve department head name")
+         }
          ``` 
