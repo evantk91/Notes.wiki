@@ -220,6 +220,7 @@
       ```
 * Deinitialization
    * process that occurs just before an instance is deallocated from memory
+   * property of class instances and not structures
    * Automatic reference counting
       * when you create an instance, ARC allocates memory to store info about that instance
       * ARC keeps track of the number of instances
