@@ -196,3 +196,25 @@
       * shared state
       * utility functions
       * constants
+* container types
+   * data structures that hold a collection of items
+   * subscript keyword - define custom accessors
+
+      ```
+      class Playlist {
+         private var songs: [String]
+
+         init(songs: [String]) {
+            self.songs = songs
+         }
+
+         subscript(index: Int) -> String {
+            get {
+               return songs[index]
+            }
+            set {
+               songs[index] = newValue
+            }
+         }
+      }
+      ```
