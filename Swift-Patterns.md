@@ -114,4 +114,14 @@
       }
 
       let earthOrder = Planet.earth.rawValue  // Output will be 3
+      ```
+
+* Generics
+   * allow you to perform the same operation on different types of data
+   * function
+
+      ```
+      func functionName<T>(parameter: T) -> ReturnType {
+         // function body
+      }
       ``` 
