@@ -124,4 +124,19 @@
       func functionName<T>(parameter: T) -> ReturnType {
          // function body
       }
-      ``` 
+      ```
+   * the type parameter can be given a descriptive name
+   * generic types
+   
+      ```
+      struct GenericType<T> {
+         var property: T
+      }
+      ```
+   * generic enumerations
+
+      ```
+      enum GenericEnum<T> {
+         case value(T)
+      }
+      ```
