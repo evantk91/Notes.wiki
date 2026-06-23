@@ -189,3 +189,29 @@
          }
       }
       ```
+* Protocols
+   * defines a set of rules that a type must implement if it conforms to that protocol
+   * protocols do not provide the implementations they merely lay out the expectations
+   * example
+      
+      ```
+      protocol Identifiable {
+         var id: String { get }
+         func displayID()
+      }
+      ```
+
+      ```
+      class Admin: Identifiable {
+         var id: String
+
+         init(id: String) {
+            self.id = id
+         }
+
+         func displayID() {
+            print("Admin ID: \(self.id)")
+         }
+      }
+      ```
+   
