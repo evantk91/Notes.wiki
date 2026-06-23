@@ -185,7 +185,7 @@
       ```
       extension Double {
          var squared: Double {
-            return self * self // Recall that when there is no set, we can omit the get keyword (it is implied)
+            return self * self
          }
       }
       ```
