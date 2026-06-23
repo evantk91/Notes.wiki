@@ -134,9 +134,16 @@
       }
       ```
    * generic enumerations
-
+      
       ```
       enum GenericEnum<T> {
          case value(T)
+      }
+      ```
+   *  adding constraints
+
+      ```
+      func functionName<T: SomeClassOrType>(parameter: T) {
+         // function body
       }
       ```
