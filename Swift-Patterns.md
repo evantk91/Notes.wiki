@@ -147,3 +147,10 @@
          // function body
       }
       ```
+   * **where** clause - specifies additional requirements on type parameters
+
+      ```
+      func genericFunction<T, U>(param1: T, param2: U) where T == U {
+         // function body
+      }
+      ```
