@@ -214,4 +214,16 @@
          }
       }
       ```
+   * protocol inheritance
+      * allows you to create a new protocol that incorporates the requirements of one or more existing protocols
+
+         ```
+         protocol Drawable {
+            func draw()
+         }
+
+         protocol Colored: Drawable {
+            var color: String { get set }
+         }
+         ```
    
