@@ -154,3 +154,28 @@
          // function body
       }
       ```
+
+* Extensions
+   * allows you to add new functionality to existing classes, structures, enumerations or protocol types
+   * allows you to enhance capabilities without modifying the original source code
+
+      ```
+      extension SomeType {
+         // new functionalities added here
+      }
+      ```
+
+   * several reasons
+      * code segmentation and organization
+      * enhancing third-party libraries and SDKs
+      * incremental development and testing
+      * code reusability
+      * improved readability
+      * easier code reviews
+   * type constraints
+   
+      ```
+      extension SomeType where SomeCondition {
+         // extension content
+      }
+      ```
