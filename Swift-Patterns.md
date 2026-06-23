@@ -179,3 +179,13 @@
          // extension content
       }
       ```
+   * computed properties can be added using an extension
+   * note: extensions cannot add stored properties or property observers
+
+      ```
+      extension Double {
+         var squared: Double {
+            return self * self // Recall that when there is no set, we can omit the get keyword (it is implied)
+         }
+      }
+      ```
