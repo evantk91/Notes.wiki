@@ -10,3 +10,12 @@
    * e-commerce apps
    * content-driven apps
    * gaming apps
+* Well planned layout - efficient, usable, and aesthetic
+* Views and containers
+   * containers - act as boundaries that can hold other UI components
+   * views - a single element that serves a primary function
+   * tables - displays rows of data
+* principles for organizing content
+   * prioritize content
+   * limit clutter
+   * consistency
