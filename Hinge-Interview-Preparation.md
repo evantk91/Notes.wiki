@@ -54,3 +54,7 @@ Potential questions:
 
 * During this experience, I reported back to the team, kept members of the team accountable, and had valuable exposure to our backend systems and integrations. This lead to the successful configuration of my team's services on time with limited team resources."
 
+5. **What is your greatest accomplishment at Iterable?**
+---------------------------------------------------------------------------------------------------------------------------------------------
+* The release of embedded messaging. This was the largest scale project I was a part of and drove a lot of the implementation and decision making on the SDKs." 
+
