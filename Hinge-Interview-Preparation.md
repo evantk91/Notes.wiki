@@ -89,3 +89,9 @@ Potential questions:
 * Later in my tenure, I was put into a backend role where I had to learn the backend architecture with limited time to scale up. 
 
 * I was able to deliver several small impactful projects fairly quickly.
+
+**Closing statement:**
+--------------------------------------------------------------------
+
+I really enjoyed our conversation. This role and team seem like a great fit for what I am looking for. What are the next steps in the process? 
+
