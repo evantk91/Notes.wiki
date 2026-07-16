@@ -57,3 +57,16 @@ Potential questions:
 ---------------------------------------------------------------------------------------------------------------------------------------------
 * The release of embedded messaging. This was the largest scale project I was a part of and drove a lot of the implementation and decision making on the SDKs." 
 
+6. **Tell me about a time you were handed a high-level architecture or concept. How do you manage the hands-on technical execution and implementation of a complex feature, like an embedded messaging channel, across multiple platforms?**
+------------------------------------------------------------------------------------------------------------------------------------------
+* One example I can point to was the architecture of the embedded messaging channel on the React Native SDK. 
+
+* I implemented a lot of the feature on the native SDKs (Android SDK and iOS SDK). 
+
+* I laid out the blueprint and technical execution details for the embedded messaging channel on the React Native SDK. 
+
+* The work was broken down into milestones which allowed features to built in parallel, which allowed for parts of the broader feature could be released to customers as they were completed. 
+
+* The implementation of the channel was handed off to a coworker after I had been transitioned into a backend role. 
+
+* I got the feedback from my more senior coworker that the architectural groundwork I had laid was instrumental in the successful implementation on the React Native SDK on the new architecture of React Native."
