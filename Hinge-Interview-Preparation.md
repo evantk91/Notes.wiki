@@ -6,7 +6,7 @@
 
 Potential questions:
 
-1. Tell me about yourself
+1. **Tell me about yourself**
 -----------------------------------------------
 
 * I have always loved problem solving ever since I was fascinated by mazes as a kid. 
@@ -21,7 +21,7 @@ Potential questions:
 
 * What excites me about this role is being able to develop production application features that solve the barriers that we face connecting to the right people in the ever-evolving modern dating scene.
 
-2. Why do you want to work here?
+2. **Why do you want to work here?**
 ------------------------------------------------------
 
 * I have a passion for connecting people and developing solutions for bringing people together
@@ -32,8 +32,7 @@ Potential questions:
 
 * I have had my own personal success using the Hinge app and found my current girlfriend using your app
 
-3. Can you tell me about a difficult work situation and how you overcame it?
-
+3. **Can you tell me about a difficult work situation and how you overcame it?**
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 * Yes, my team was deep into the embedded messaging project with pressing deadlines.
@@ -42,7 +41,7 @@ Potential questions:
 
 * There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure.
 
-4. Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.
+4. **Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.**
 ------------------------------------------------------------------------------------------------------------------------------------------
 * As a junior engineer, I was tasked with making the SDK changes to integrate with the new Data Center. 
 
