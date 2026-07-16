@@ -70,3 +70,12 @@ Potential questions:
 * The implementation of the channel was handed off to a coworker after I had been transitioned into a backend role. 
 
 * I got the feedback from my more senior coworker that the architectural groundwork I had laid was instrumental in the successful implementation on the React Native SDK on the new architecture of React Native."
+
+10. **What is one of your greatest weaknesses?**
+------------------------------------------------------
+
+* One of my weaknesses is researching a solution too much before action.
+ 
+* I tend to carefully research an area of the code base and map out a plan of action before acting. This has lead to some instances of adding unnecessary pressure on past projects. 
+
+* I am working on having more bias to action and reaching out to senior coworkers for guidance more often to improve this behavior
