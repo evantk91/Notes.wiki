@@ -24,4 +24,10 @@ Potential questions:
 2. Why do you want to work here?
 ------------------------------------------------------
 
-* 
+* I have a passion for connecting people and developing solutions for bringing people together
+
+* At Iterable, I had a passion for solving the challenges our customers had marketing to the people to connect them to the brands that give joy to their everyday lives
+
+* At Hinge, I want to bring the same passion to creating features that help people find connection
+
+* I have had my own personal success using the Hinge app and found my current girlfriend using your app
