@@ -42,7 +42,7 @@ Potential questions:
 
 * There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure.
 
-5. Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.
+4. Our engineers collaborate closely with Product and Business teams. Describe a situation where you had to represent your technical team in broader business meetings—perhaps during an international expansion—and lead the specific implementation efforts.
 ------------------------------------------------------------------------------------------------------------------------------------------
 * As a junior engineer, I was tasked with making the SDK changes to integrate with the new Data Center. 
 
