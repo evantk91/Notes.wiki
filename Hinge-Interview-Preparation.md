@@ -31,3 +31,9 @@ Potential questions:
 * At Hinge, I want to bring the same passion to creating features that help people find connection
 
 * I have had my own personal success using the Hinge app and found my current girlfriend using your app
+
+3. **Can you tell me about a difficult work situation and how you overcame it?**
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+"Yes, my team was deep into the embedded messaging project with pressing deadlines. I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure."
