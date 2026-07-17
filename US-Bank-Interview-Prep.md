@@ -10,13 +10,13 @@ response should be tailored specifically to how its relevant to the role and the
 
 * My name is Evan
 
-* I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. I started as an intern working on the React Native SDK and advanced to a mid level engineer building high impact features on the Android and iOS SDKs.
+* I have nearly 5 years of experience as a software engineer at Iterable working in marketing tech. I started as an intern working on a complex project providing the mobile inbox to our React Native SDK and advanced to a mid level engineer leading the delivery of embedded messaging and unknown user activation on the Android and iOS SDKs.
 
-* Later in my career with Iterable, I transitioned to a backend role working on several projects to support the SMS, push, and WhatsApp channels  
+* The delivery of the embedded messaging channel was one of my proudest achievements and a great differentiator of Iterable from competitors which played a key driver of the growth of Iterable to an over 200M ARR portfolio of customers 
 
-* I bring a unique systems oriented mindset coming from a mechanical design background.
+* One of my greatest strengths is a strong growth mindset which is demonstrated by transistioning to a backend role working on several projects to support the SMS, push, and WhatsApp channels while playing a key role in helping start the SDK team in the Lisbon office  
 
-* My favorite part about working with the mobile SDKs was the high impact my work had on the success of the company. Alot of our customers use our mobile SDKs to connect to our platform and use our messaging channels. Through this experience, I was able to work with a large variety of use cases across a vast portfolio of brands.
+* The most rewarding part about working with the mobile SDKs was the high impact my work had on the success of the company. Alot of our customers use our mobile SDKs to connect to our platform and use our messaging channels. My passion came from working with a large variety of use cases across a vast portfolio of brands.
 
 2. **Why do you want to work here?**
 
