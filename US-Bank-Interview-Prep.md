@@ -32,3 +32,19 @@ response should be tailored specifically to how its relevant to the role and the
 
 * Being able to work on the team that the develops the platform that will facilitates real-world impacts coming from gathering intelligence across multiple devices really excites me
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+Example coding question
+
+Write a method named "countOccurences" which will take two parameters and return an integer
+
+1. parameter 1: A sorted array of integers
+2. parameter 2: an int value
+
+This method will return the number of times X occcurs in the array
+
+Example: Array = [2, 3, 4, 4, 4, 5, 6, 7], X = 4
+
+```
+```
+
+
