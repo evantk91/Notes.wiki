@@ -12,7 +12,7 @@ response should be tailored specifically to how its relevant to the role and the
 
 * I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. I started as an intern working on the React Native SDK and advanced to a mid level engineer building high impact features on the Android and iOS SDKs.
 
-* Later in my career with Iterable, I transitioned to a backend role working on several projects to support our SMS, push and WhatsApp channels  
+* Later in my career with Iterable, I transitioned to a backend role working on several projects to support the SMS, push, and WhatsApp channels  
 
 * I bring a unique systems oriented mindset coming from a mechanical design background.
 
