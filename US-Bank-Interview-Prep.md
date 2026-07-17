@@ -1,14 +1,20 @@
 1.  **Tell us about yourself**
 
-   * response should be tailored specifically to how its relevant to the role and the company
+   * create an elevator pitch
+   * answer with poise and confidence
+   * keep it concise and relevant 
+
+response should be tailored specifically to how its relevant to the role and the company
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-* I have always loved problem solving ever since I was fascinated by mazes as a kid. 
+* My name is Evan
+
+* I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. 
 
 * I bring a unique systems oriented mindset coming from a mechanical design background. 
 
-* I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. 
+
 
 * At Iterable, I have worked on various high impact projects as a member of the channels team dealing with multiple messaging channels such as in-app, push, SMS and embedded messaging that are directly interacted with by end users. 
 
