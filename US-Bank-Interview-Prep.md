@@ -121,15 +121,15 @@ As a junior engineer, I was tasked with making the SDK changes to integrate with
 --------------------------------------------
 **Questions for the hiring manager**
 
-1. What is your favorite aspect about working for PointCentral?
+1. What is your favorite aspect about working for US Bank?
 2. What would success look like in this role?
 3. What would my day to day in this role look like?
 4. What are some of the major challenges faced by this company?
 5. What does the training period look like?
-6. I am fascinated with the IoT aspect of this role. Can you share more about how this team works with the teams dealing with the physical property tech.
-7. Can you share a recent example of a feature that was heavily driven or reshaped by engineering input.
-8. I noticed from the job description that there is opportunity to help with backend development. What does onboarding or cross-training look like for stepping into some of the backend work in this role?
-9. What does the current balance look like between mobile focused engineers vs backend-focused engineers? Also where is the biggest gap you are hoping this role will fill?
+6. Can you share a recent example of a feature that was heavily driven or reshaped by engineering input.
+7. I noticed from the job description that there is opportunity to help with backend development. What does onboarding or cross-training look like for stepping into some of the backend work in this role?
+8. What does the current balance look like between mobile focused engineers vs backend-focused engineers? Also where is the biggest gap you are hoping this role will fill?
+
 
 
 Example coding question
