@@ -10,17 +10,13 @@ response should be tailored specifically to how its relevant to the role and the
 
 * My name is Evan
 
-* I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. 
+* I have spent the last four and a half years as a software engineer at Iterable working in marketing tech. I started as an intern working on the React Native SDK and advanced to a mid level engineer building high impact features on the Android and iOS SDKs.
 
-* I bring a unique systems oriented mindset coming from a mechanical design background. 
+* Later in my career with Iterable, I transitioned to a backend role working on several projects to support our SMS, push and WhatsApp channels  
 
+* I bring a unique systems oriented mindset coming from a mechanical design background.
 
-
-* At Iterable, I have worked on various high impact projects as a member of the channels team dealing with multiple messaging channels such as in-app, push, SMS and embedded messaging that are directly interacted with by end users. 
-
-* I loved developing tester applications to test the messaging channels that I developed in the mobile SDKs. 
-
-* What excites me about this role is being able to develop production applications that provide real world solutions to improve the residential experience for both owners and tenants
+* My favorite part about working with the mobile SDKs was the working on a vital part of the product ecosystem that directly addresses our customers needs and working with a large variety of use cases across the large portfolio of brands that used our platform. 
 
 2. **Why do you want to work here?**
 
