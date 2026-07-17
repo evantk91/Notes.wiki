@@ -16,7 +16,7 @@ response should be tailored specifically to how its relevant to the role and the
 
 * I bring a unique systems oriented mindset coming from a mechanical design background.
 
-* My favorite part about working with the mobile SDKs was the working on a vital part of the product ecosystem that directly addresses our customers needs and working with a large variety of use cases across the large portfolio of brands that used our platform. 
+* My favorite part about working with the mobile SDKs was serving a leading role in the direction of the vital part of the product ecosystem that directly provides the messaging in our customers applications and working with a large variety of use cases across the vast portfolio of brands that use our platform. 
 
 2. **Why do you want to work here?**
 
