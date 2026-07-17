@@ -144,6 +144,17 @@ This method will return the number of times X occcurs in the array
 Example: Array = [2, 3, 4, 4, 4, 5, 6, 7], X = 4
 
 ```
+func countOccurances(_ nums: [Int], _ x: Int) -> Int {
+   var count = 0
+
+   for num in nums {
+      if num == x {
+         count += 1
+      }
+   }
+
+   return count
+}
 ```
 
 
