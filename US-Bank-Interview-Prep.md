@@ -22,13 +22,11 @@ response should be tailored specifically to how its relevant to the role and the
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-* I have always been interested in leveraging my education as a mechanical engineer in the technology sector. 
+* There are two main reasons why I want to bring my career to U.S. Bank.
 
-* I am fascinated by the prospect of working on an application that solves the friction points of managing properties. 
+* First is the scale and impact of the technology. At Iterable, I loved building SDKs and backend systems that supported a massive, diverse portfolio of global brands. But moving to a premier financial institution like U.S. Bank takes that to the next level. The software built here isn't just driving marketing campaigns—it’s mission-critical infrastructure that millions of people rely on every single day. The engineering discipline required to maintain that level of reliability and security is exactly the kind of environment I want to grow in.
 
-* As a mechanical engineer, I worked on multiple energy audits of large scale facilities in the State of Hawaii. 
-
-* Being able to work on the team that the develops the platform that will facilitates real-world impacts coming from gathering intelligence across multiple devices really excites me
+* Second, I’m looking for a place where I can invest my skills for the long term. U.S. Bank has a reputation for stability, strong engineering standards, and an collaborative culture — which stood out to me when looking at how you set up engineering teams. I want to bring my blend of mobile SDK expertise, backend adaptability, and developer-first mindset to a team where I can dig deep, solve complex enterprise problems, and build a lasting career.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 Example coding question
