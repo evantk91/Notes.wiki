@@ -17,4 +17,9 @@
    * `/clear` - clears chat history
    * use compact when you finish a milestone to clear history
    * `/rewind` - return to a previous state in code or conversation
+* tools and permissions
+   * functions that allow Claude to do things
+   * claude needs permissions to use tools which it asks user for
+   * permissions are stored locally in the `settings.local.json` file
+   * `/permissions` command is used to edit permissions
       
