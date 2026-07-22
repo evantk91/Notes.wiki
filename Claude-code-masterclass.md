@@ -22,4 +22,7 @@
    * claude needs permissions to use tools which it asks user for
    * permissions are stored locally in the `settings.local.json` file
    * `/permissions` command is used to edit permissions
+* custom commands
+   * use for running common commands
+   * place in a commands directory under `.claude`
       
