@@ -9,3 +9,12 @@
       ```
       Can you create a btn class and styles using the theme colors in @app/global.css. Then apply that class to the link in the navbar.
       ```
+   * images and other files can also be added as context
+* Context window
+   * session context has a limit
+   * claude calls `/compact` when the 95% of the limit - ]creates a small summary and deletes chat history
+   * `/context` - diagrams current context window
+   * `/clear` - clears chat history
+   * use compact when you finish a milestone to clear history
+   * `/rewind` - return to a previous state in code or conversation
+      
