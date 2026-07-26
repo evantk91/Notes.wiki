@@ -27,4 +27,7 @@
    * place in a commands directory under `.claude`
    * bash mode - use ! to enter bash mode
       * bash mode can be used in the custom command to make the command more efficient
+* Hooks
+   * hooking into lifecycle events
+   * use `/hooks` command
       
