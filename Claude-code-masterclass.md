@@ -30,4 +30,21 @@
 * Hooks
    * hooking into lifecycle events
    * use `/hooks` command
+   * example hook: calls prettier on file when the Write or Edit tool is triggered
+
+      ```
+      "hooks": {
+         "PostToolUse": [
+            {
+               "matcher": "Write|Edit",
+               "hooks": [
+                  {
+                     "type": "command",
+                     "command": "jq -r '.tool_input.file_path' | { read fp; [[ \"$fp\" =~ \\.tsx?$ ]] && npx prettier --write \"$fp\"; } 2>/dev/null || true"
+                  }
+               ]
+            }
+         ]
+      }
+      ```
       
