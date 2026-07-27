@@ -1,3 +1,4 @@
+* [text](url)
 * Claude.md file
    * used by claude for context for each claude session
    * general project wide guidance
