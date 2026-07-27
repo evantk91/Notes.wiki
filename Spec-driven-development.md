@@ -1,1 +1,1 @@
-* 
+* High level spec -> technical plan -> implement feature
