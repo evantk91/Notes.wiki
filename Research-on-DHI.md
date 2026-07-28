@@ -14,9 +14,9 @@ response should be tailored specifically to how its relevant to the role and the
 
 * Driven by a growth mindset, I later transitioned into backend development to support our core SMS and push channels, while also helping stand up and mentor a new international engineering team in our Lisbon office.
 
-* What I enjoy most is building reliable, developer-facing tools that support a huge variety of use cases and over the last year Ive made coding agents and spec-driven development the core of how I build
+* What I enjoy most is building reliable, developer-facing tools that support a huge variety of use cases. And over the last year Ive made coding agents and spec-driven development the core of how I build
 
-* That mix of full-stack adaptability, a developer-focused mindset and modern AI tooling is what Im excited to bring to the team building the next generation of how we find work in this ever-evolving market
+* That mix of full-stack adaptability, a developer-focused mindset and modern AI tooling is what Im excited to bring to the team building the next generation of how we find work.
 
 
 * Why do you want to work here?
