@@ -46,3 +46,10 @@ response should be tailored specifically to how its relevant to the role and the
    * I've got a real candidate's-eye view of this space and what the search experience feels like from the other side. 
    * You're rebuilding that exact journey, and helping people land the right job genuinely changes their life.
    * Being close to a user problem that actually matters is the kind of work I want to do.
+
+Follow up questions:
+1. You mentioned calibrating level at offer — what does that key off, and where do you see someone with my background likely landing?
+2. How does the team actually use agents day to day — is it mostly individual workflow, or are there shared tools and conventions the team has built up?
+3. What is the hybrid expectation for this role?
+4. What does the timeline look like from here, and how many stages are in the technical loop?
+5. What's a problem the team is actively wrestling with right now on the candidate or recruiter experience?
