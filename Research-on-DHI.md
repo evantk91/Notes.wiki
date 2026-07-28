@@ -14,7 +14,7 @@ response should be tailored specifically to how its relevant to the role and the
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-* Hi, I’m Evan. I’m a software engineer with nearly five years of experience building high-impact SDKs and backend systems, most recently at Iterable.
+* I’m a software engineer with nearly five years of experience building high-impact SDKs and backend systems, most recently at Iterable.
 
 * I started there as an intern—launching the Mobile Inbox on our React Native SDK—and progressed to a mid-level engineer leading the execution of our Embedded Messaging channel across iOS and Android. This channel became a major competitive differentiator, directly supporting the company’s growth past $200M ARR. 
 
