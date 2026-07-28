@@ -8,6 +8,12 @@ response should be tailored specifically to how its relevant to the role and the
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
+* Thanks Denise - really glad to connect
+
+* A quick bit of context: Corey Hodge referred me and speaks really highly of the team. But happy to walk you through my background...
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 * Hi, I’m Evan. I’m a software engineer with nearly five years of experience building high-impact SDKs and backend systems, most recently at Iterable.
 
 * I started there as an intern—launching the Mobile Inbox on our React Native SDK—and progressed to a mid-level engineer leading the execution of our Embedded Messaging channel across iOS and Android. This channel became a major competitive differentiator, directly supporting the company’s growth past $200M ARR. 
@@ -18,5 +24,15 @@ response should be tailored specifically to how its relevant to the role and the
 
 * That mix of full-stack adaptability, a developer-focused mindset and modern AI tooling is what Im excited to bring to the team building the next generation of how we find work.
 
+2. **Why did you leave Iterable?**
+
+---------------------------------------
+* My role was eliminated in May as part of a restructuring, not due to performance
+
+* It was a strong five years and I am proud of what I contributed
+
+* It gave me room to be intentional about what I want next rather than jumping at the nearest thing
+
+* That is what got me focused on roles like this one
 
 * Why do you want to work here?
