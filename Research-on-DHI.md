@@ -25,8 +25,7 @@ response should be tailored specifically to how its relevant to the role and the
 * That mix of full-stack adaptability, a developer-focused mindset and modern AI tooling is what Im excited to bring to the team building the next generation of how we find work.
 
 2. **Why did you leave Iterable?**
-
----------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------
 * My role was eliminated in May as part of a restructuring, not due to performance
 
 * It was a strong five years and I am proud of what I contributed
@@ -35,4 +34,10 @@ response should be tailored specifically to how its relevant to the role and the
 
 * That is what got me focused on roles like this one
 
-* Why do you want to work here?
+3. **Why do you want to work here?**
+------------------------------------------------------------------------------------------------------------------------------------------
+* Two things. 
+
+* First, the AI-native part — a lot of teams say it now, but for me it's already how I build day to day, and I want to be somewhere that's just the default rather than something I have to justify. 
+
+* Second, I'm in the job market myself right now, so I've got a real candidate's-eye view of this space and what the search experience feels like from the other side. You're rebuilding that exact journey, and being close to the user's actual problem is the kind of work I want to do.
