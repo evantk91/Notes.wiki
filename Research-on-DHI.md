@@ -44,5 +44,5 @@ response should be tailored specifically to how its relevant to the role and the
 
 * Second, I'm in the job market myself right now
    * I've got a real candidate's-eye view of this space and what the search experience feels like from the other side. 
-   * You're rebuilding that exact journey, and being close to the user's actual problem is the kind of work I want to do.
-   * I want to work for a company that really impacts peoples lives and helps them find their best outcomes
+   * You're rebuilding that exact journey, and helping people land the right job genuinely changes their life.
+   * Being close to a user problem that actually matters is the kind of work I want to do.
