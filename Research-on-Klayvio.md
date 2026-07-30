@@ -11,7 +11,7 @@
 
 * I owned the Android SDK and contributed across our React Native and iOS SDKs plus owned several smaller projects on the backend messaging services. 
 
-* The work I'm proudest of is leading our embedded in-app messaging channel end to end — from design through release, building the client-side rendering and the event pipelines behind it. 
+* The work I'm proudest of is leading our embedded messaging channel end to end on the SDK — from design through release, building the client-side rendering and the event pipelines behind it. 
 
 * What draws me to this Klaviyo role is that it's almost exactly the domain I've been living in — SDKs as the foundational layer, in-app messaging, cross-platform work — just at a company I'd be excited to grow with.
 
