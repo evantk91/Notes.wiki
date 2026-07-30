@@ -7,7 +7,7 @@
 ---------------------------------------
 * I'm a software engineer with about five years building production cross-platform mobile applications and developer-facing SDKs. 
 
-* Most of that was at Iterable, a customer engagement platform, where I owned the Android SDK and contributed across our React Native and iOS SDKs plus the backend messaging services. 
+* Most of that was at Iterable, a customer engagement platform, where I owned the Android SDK and contributed across our React Native and iOS SDKs plus owned several smaller projects on the backend messaging services. 
 
 * The work I'm proudest of is leading our embedded in-app messaging channel end to end — from design through release, building the client-side rendering and the event pipelines behind it. 
 
