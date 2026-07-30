@@ -29,3 +29,22 @@ Two reasons.
 
 3. Why did you leave Iterable?
 -------------------------------------
+* My role was eliminated in May as part of a restructuring, not due to performance
+
+* It was a strong five years and I am proud of what I contributed
+
+* It gave me room to be intentional about what I want next rather than jumping at the nearest thing
+
+* That is what got me focused on roles like this one
+
+* Klaviyo role stood out, because the domain and the team's scope line up so closely with what I do best
+
+4. "What are your salary expectations?"
+
+----------------------------------------------------------------------------------
+
+* I saw the posted range of $116 to $174K and it's in a reasonable zone for me. 
+
+* I'd want to understand the full picture — base, equity, and bonus — before landing on a specific number, and I'd expect the offer to reflect the depth of SDK ownership I'm bringing. 
+
+* Can you share where in that range this role typically lands for someone with my background?
