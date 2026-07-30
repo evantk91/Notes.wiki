@@ -48,3 +48,19 @@ Two reasons.
 * I'd want to understand the full picture — base, equity, and bonus — before landing on a specific number, and I'd expect the offer to reflect the depth of SDK ownership I'm bringing. 
 
 * Can you share where in that range this role typically lands for someone with my background?
+
+5. "This role is in-office in Boston, five days a week. How does that work for you?"
+
+---------------------------------------------------------------------------------------
+
+* I want to be upfront — I'm based in Denver, so I'd want to understand how firm the five-days-in-Boston expectation is and what the relocation timeline and support would look like. 
+
+* I'm taking that seriously rather than glossing over it, because I'd rather we both know it works before going deep.
+
+* I am open to relocating for the right role and situation
+
+Questions:
+
+* What does the interview process look like from here, and what's the timeline?
+* The posting mentions the team is greenfielding several features this year, including mobile inbox — is this hire tied to that expansion, and what would the first few months likely focus on?
+* How does the team think about the balance between Android ownership and the cross-platform / backend work? How much does someone typically flex across surfaces?
