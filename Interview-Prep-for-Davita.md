@@ -64,7 +64,11 @@
 8. **Tell me about working with cross-functional teams**
 ----------------------------------------------------------------------------------------------------------------------------------
 
-At Iterable I worked in an agile/Kanban environment partnering constantly with Product, QA, and other platform teams. Owning an SDK actually forces good cross-functional habits — my "users" were external engineering teams, so I had to design clear API contracts, own release engineering and versioning, and communicate changes carefully because a breaking change would ripple into other companies' apps. That made me disciplined about specs, documentation, and thinking about the consumer of my work.
+* At Iterable I worked in an agile/Kanban environment partnering constantly with Product, QA, and other platform teams.
+ 
+* Owning an SDK actually forces good cross-functional habits — my "users" were external engineering teams, so I had to design clear API contracts, own release engineering and versioning, and communicate changes carefully because a breaking change would ripple into other companies' apps. 
+
+* That made me disciplined about specs, documentation, and thinking about the consumer of my work.
 
 9. **What is one of your greatest weaknesses?**
 
