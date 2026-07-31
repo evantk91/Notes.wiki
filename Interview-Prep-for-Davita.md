@@ -10,6 +10,10 @@ My primary ownership was Android, but I contributed to the iOS SDKs in Swift as 
 
 I had a strong five-year run at Iterable and owned meaningful surface area. [Fill in your real reason — role wound down, ready for something new, etc.] I'm drawn to this because it's a focused, hands-on native mobile role with a clear scope and timeline, and I like that it's Android-first with cross-platform work — which is exactly where I'm strongest. The contract structure works well for me right now, and the fact that it runs through end of 2026 with potential to extend is appealing.
 
+4. **Do you have healthcare experience? How do you think about handling sensitive data?**
+
+I haven't worked in healthcare directly, but I've spent years handling sensitive user data under real compliance constraints. Delivering the European Data Center integration was fundamentally a data-governance problem — making sure user data was routed and stored in the right region to meet residency requirements like GDPR. So concepts like data minimization, encryption in transit and at rest, controlling exactly where data lives and who can touch it, and building those guarantees into an SDK other teams depend on — that's been core to my work. Applying that mindset to PHI and HIPAA is a shift in the specific rules, not the discipline. And on a customer engagement platform, PII handling was never optional.
+
 4. **Tell me about a hard bug or a tough technical problem.**
 
 5. **Tell me about working with cross-functional teams**
