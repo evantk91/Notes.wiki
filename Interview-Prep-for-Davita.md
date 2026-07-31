@@ -83,7 +83,9 @@
 10. What is one of your greatest strengths?
 
 ----------------------------------------------------------------------------------------------------------------------------------
-I would say I have a strong growth mindset. During my time at Iterable, I started as an SDK engineer and owned our various SDKs. Later in my tenure, I was put into a backend role where I had to learn the backend architecture with limited time to scale up. I was able to deliver several small impactful projects fairly quickly.
+* I would say I have a strong growth mindset. 
+* During my time at Iterable, I started as an SDK engineer and owned our various SDKs. 
+* Later in my tenure, I was put into a backend role where I had to learn the backend architecture with limited time to scale up. I was able to deliver several small impactful projects fairly quickly.
 
 10. **You lead heavily with AI-native / agentic development. Tell me about that.**
 ----------------------------------------------------------------------------------------------------------------------------------
