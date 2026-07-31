@@ -38,7 +38,11 @@
 
 5. **Do you have healthcare experience? How do you think about handling sensitive data?**
 
-I haven't worked in healthcare directly, but I've spent years handling sensitive user data under real compliance constraints. Delivering the European Data Center integration was fundamentally a data-governance problem — making sure user data was routed and stored in the right region to meet residency requirements like GDPR. So concepts like data minimization, encryption in transit and at rest, controlling exactly where data lives and who can touch it, and building those guarantees into an SDK other teams depend on — that's been core to my work. Applying that mindset to PHI and HIPAA is a shift in the specific rules, not the discipline. And on a customer engagement platform, PII handling was never optional.
+* I haven't worked in healthcare directly, but I've spent years handling sensitive user data under real compliance constraints. 
+
+* Delivering the European Data Center integration was fundamentally a data-governance problem — making sure user data was routed and stored in the right region to meet residency requirements like GDPR. So concepts like data minimization, encryption in transit and at rest, controlling exactly where data lives and who can touch it, and building those guarantees into an SDK other teams depend on — that's been core to my work. 
+
+* Applying that mindset to PHI and HIPAA is a shift in the specific rules, not the discipline. And on a customer engagement platform, PII handling was never optional.
 
 6. **Tell me about a time you were handed a high-level architecture or concept. How do you manage the hands-on technical execution and implementation of a complex feature, like an embedded messaging channel, across multiple platforms?**
 ------------------------------------------------------------------------------------------------------------------------------------------
