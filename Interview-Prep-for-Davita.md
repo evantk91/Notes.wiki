@@ -1,18 +1,40 @@
 1. **Walk me through your Android experience**
 
-For most of my time at Iterable I owned the Android SDK — a Kotlin and Java library that external engineering teams dropped into their own apps to power messaging and engagement. Owning an SDK meant I lived in the parts of the Android platform you can't get wrong: activity and application lifecycle, threading and background work, push via FCM, and staying backward-compatible across a wide range of Android versions and host apps I didn't control. On top of that I led the embedded messaging channel end to end, which was actual client-side work — rendering native in-app experiences driven by eligibility criteria, and wiring up the event pipeline behind them. So I've worked both sides: the low-level platform correctness an SDK demands, and the client-side rendering and event handling that looks more like feature development.
+* For most of my time at Iterable I owned the Android SDK — a Kotlin and Java library that external engineering teams dropped into their own apps to power messaging and engagement. 
+
+* Owning an SDK meant I lived in the parts of the Android platform you can't get wrong: activity and application lifecycle, threading and background work, push via FCM, and staying backward-compatible across a wide range of Android versions and host apps I didn't control. 
+
+* On top of that I led the embedded messaging channel end to end, which was actual client-side work — rendering native in-app experiences driven by eligibility criteria, and wiring up the event pipeline behind them. 
+
+* So I've worked both sides: the low-level platform correctness an SDK demands, and the client-side rendering and event handling that looks more like feature development.
 
 2. **This role wants solid iOS/Swift alongside Android. Walk me through your iOS experience.**
 
-My primary ownership was Android, but I contributed to the iOS SDKs in Swift as part of keeping our mobile SDKs at feature parity — when we shipped something like the European Data Center routing or a new capability, it had to land across Android, iOS, and React Native together, so I worked in the Swift codebase and Xcode regularly rather than in isolation. I also built our React Native SDK in TypeScript, which sits on top of both native layers, so I'm comfortable moving between the platforms and reasoning about both. I'd describe myself as Android-primary with genuine hands-on iOS contribution, and someone who ramps fast on the iOS side because I already know the native concepts — I just apply them in Swift and UIKit/SwiftUI instead.
+* My primary ownership was Android, but I contributed to the iOS SDKs in Swift as part of keeping our mobile SDKs at feature parity — when we shipped something like the European Data Center routing or a new capability, it had to land across Android, iOS, and React Native together, so I worked in the Swift codebase and Xcode regularly rather than in isolation. 
+
+* I also built our React Native SDK in TypeScript, which sits on top of both native layers, so I'm comfortable moving between the platforms and reasoning about both. I'd describe myself as Android-primary with genuine hands-on iOS contribution, and someone who ramps fast on the iOS side because I already know the native concepts — I just apply them in Swift and UIKit/SwiftUI instead.
+
+* I also built out alot of the functionality for embedded messaging on iOS and made alot of engineering decisions along the way
 
 3. **Why did you leave Iterable / why contract work?**
 
-I had a strong five-year run at Iterable and owned meaningful surface area. [Fill in your real reason — role wound down, ready for something new, etc.] I'm drawn to this because it's a focused, hands-on native mobile role with a clear scope and timeline, and I like that it's Android-first with cross-platform work — which is exactly where I'm strongest. The contract structure works well for me right now, and the fact that it runs through end of 2026 with potential to extend is appealing.
+* My role was eliminated in May as part of a restructuring, not due to performance
+
+* It was a strong five years and I am proud of what I contributed
+
+* It gave me room to be intentional about what I want next rather than jumping at the nearest thing
+
+* I'm drawn to this because it's a focused, hands-on native mobile role with a clear scope and timeline, and I like that it's Android-first with cross-platform work — which is exactly where I'm strongest. 
+
+* The contract structure works well for me right now, and the fact that it runs through end of 2026 with potential to extend is appealing.
 
 4. **Can you tell me about a difficult work situation and how you overcame it?**
 
-Yes, my team was deep into the embedded messaging project with pressing deadlines. I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure.
+* Yes, my team was deep into the embedded messaging project with pressing deadlines. 
+
+* I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. 
+
+* There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure.
 
 5. **Do you have healthcare experience? How do you think about handling sensitive data?**
 
