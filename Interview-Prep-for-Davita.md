@@ -10,19 +10,52 @@ My primary ownership was Android, but I contributed to the iOS SDKs in Swift as 
 
 I had a strong five-year run at Iterable and owned meaningful surface area. [Fill in your real reason — role wound down, ready for something new, etc.] I'm drawn to this because it's a focused, hands-on native mobile role with a clear scope and timeline, and I like that it's Android-first with cross-platform work — which is exactly where I'm strongest. The contract structure works well for me right now, and the fact that it runs through end of 2026 with potential to extend is appealing.
 
-4. **Do you have healthcare experience? How do you think about handling sensitive data?**
+4. **Can you tell me about a difficult work situation and how you overcame it?**
+
+Yes, my team was deep into the embedded messaging project with pressing deadlines. I was one of two SDK engineers doing a lot of the implementation of the feature on the native SDKs. My coworker was out of the country for a period of a month and I had to hold down the fort while he was away. There was a miscommunication with product on a key feature which created a significant amount of additional work to be done. I was able to calmly meet with the stakeholders and implement the requirements to deliver on time under a great deal of stress and pressure.
+
+5. **Do you have healthcare experience? How do you think about handling sensitive data?**
 
 I haven't worked in healthcare directly, but I've spent years handling sensitive user data under real compliance constraints. Delivering the European Data Center integration was fundamentally a data-governance problem — making sure user data was routed and stored in the right region to meet residency requirements like GDPR. So concepts like data minimization, encryption in transit and at rest, controlling exactly where data lives and who can touch it, and building those guarantees into an SDK other teams depend on — that's been core to my work. Applying that mindset to PHI and HIPAA is a shift in the specific rules, not the discipline. And on a customer engagement platform, PII handling was never optional.
 
-4. **Tell me about a hard bug or a tough technical problem.**
+6. **Tell me about a time you were handed a high-level architecture or concept. How do you manage the hands-on technical execution and implementation of a complex feature, like an embedded messaging channel, across multiple platforms?**
+------------------------------------------------------------------------------------------------------------------------------------------
+* One example I can point to was the architecture of the embedded messaging channel on the React Native SDK. 
 
-5. **Tell me about working with cross-functional teams**
+* I implemented a lot of the feature on the native SDKs (Android SDK and iOS SDK). 
+
+* I laid out the blueprint and technical execution details for the embedded messaging channel on the React Native SDK. 
+
+* The work was broken down into milestones which allowed features to built in parallel, which allowed for parts of the broader feature could be released to customers as they were completed. 
+
+* The implementation of the channel was handed off to a coworker after I had been transitioned into a backend role. 
+
+* I got the feedback from my more senior coworker that the architectural groundwork I had laid was instrumental in the successful implementation on the React Native SDK on the new architecture of React Native."
+
+7. **Tell me about a hard bug or a tough technical problem.**
+----------------------------------------------------------------------------------------------------------------------------------
+
+8. **Tell me about working with cross-functional teams**
+----------------------------------------------------------------------------------------------------------------------------------
 
 At Iterable I worked in an agile/Kanban environment partnering constantly with Product, QA, and other platform teams. Owning an SDK actually forces good cross-functional habits — my "users" were external engineering teams, so I had to design clear API contracts, own release engineering and versioning, and communicate changes carefully because a breaking change would ripple into other companies' apps. That made me disciplined about specs, documentation, and thinking about the consumer of my work.
 
-6. **You lead heavily with AI-native / agentic development. Tell me about that.**
+9. **What is one of your greatest weaknesses?**
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+* One of my weaknesses is researching a solution too much before action.
+ 
+* I tend to carefully research an area of the code base and map out a plan of action before acting. This has lead to some instances of adding unnecessary pressure on past projects. 
+
+* I am working on having more bias to action and reaching out to senior coworkers for guidance more often to improve this behavior
+
+10. **You lead heavily with AI-native / agentic development. Tell me about that.**
+----------------------------------------------------------------------------------------------------------------------------------
 
 I use Cursor and Claude Code as primary development environments — agent-driven implementation, refactoring, and test generation across production code, not just chat. It's a natural extension of the spec-driven mindset I already had from designing public SDK APIs: I define the contract clearly and have agents implement against it, then I review rigorously. It makes me faster and lets me spend more of my judgment on design and correctness.
+
+----------------------------------------------------------------------------------------------------------------------------------
 
 **Handling the two gaps (quick reference)**
 
