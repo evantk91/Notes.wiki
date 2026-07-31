@@ -20,7 +20,13 @@ At Iterable I worked in an agile/Kanban environment partnering constantly with P
 
 I use Cursor and Claude Code as primary development environments — agent-driven implementation, refactoring, and test generation across production code, not just chat. It's a natural extension of the spec-driven mindset I already had from designing public SDK APIs: I define the contract clearly and have agents implement against it, then I review rigorously. It makes me faster and lets me spend more of my judgment on design and correctness.
 
-Follow up questions:
+**Handling the two gaps (quick reference)**
+
+SDK author vs. full-app builder: Don't hide it — reframe it. "Owning an SDK means I know the platform more deeply than a lot of app developers, because I couldn't rely on a single app's assumptions — my code ran inside many apps across many Android versions. Building screens and navigation on top of that foundation is the part I'm most comfortable ramping into." Then point to the embedded-messaging client-side rendering as your closest app-level work.
+
+Swift depth / years: Covered above — Android-primary, credible iOS contributor, fast ramp, honest about the split. You're at ~5 years total which sits right at the low edge of their 5–7 band; if tenure comes up, note that your prior mechanical-engineering career and bootcamp pivot mean you bring more overall engineering maturity than the software-years number alone suggests.
+
+**Follow up questions:**
 
 * What does the mobile stack look like today — Kotlin + Compose, or older XML/Java? Is there an existing iOS app in Swift, or greenfield?
 Is this role primarily Android with some iOS support, or a true even split? (Clarifies the Swift expectation early — better to surface it than have it surface you.)
