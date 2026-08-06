@@ -15,4 +15,15 @@
       4. draft the spec and save in _specs folder
       5. respond with a short summary
    * provide a spec template named template.md
+
+* plan mode
+   * toggle to plan mode
+   * claude spins up subagent whose speciality is to gather research about codebase
+   * main agent generates a detailed plan markdown file
+   * allows model to refer back to it when it needs to
+
+* implementation
+   * select model using `model` command
+   * extended thinking - when model spends more time reasoning, correct itself
+   * extended thinking is enabled by default - toggle using `config` command 
        
