@@ -5,8 +5,8 @@
 
 * spec command
    * custom command telling claude to
-      1. check current branch and abort if there are uncommitted changes
-      2. parse the arguments with a user input 
+1. check current branch and abort if there are uncommitted changes
+1. parse the arguments with a user input 
          
          ```
          User inputs: $ARGUMENTS
