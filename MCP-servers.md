@@ -13,3 +13,6 @@
    * user scope
       * setup config is available for all projects
       * good for common personal utilities
+* `mcp` command
+   * lists mcp servers
+   * update mcp server settings/avaliable tools
