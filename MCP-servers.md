@@ -5,7 +5,7 @@
 * MCP scope:
    * local scope
       * default
-      * setup config lives in .claude.json
+      * setup config lives in `.claude.json`
       * good for sensitive information
    * project scope
       * setup config gets added directly to .mcp.json within project
