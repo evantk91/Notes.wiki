@@ -25,5 +25,8 @@
 * implementation
    * select model using `model` command
    * extended thinking - when model spends more time reasoning, correct itself
-   * extended thinking is enabled by default - toggle using `config` command 
+   * extended thinking is enabled by default - toggle using `config` command
+
+* update Claude.md when a major feature is implemented so claude has memory of the current status of the codebase
+* you can version it such as Claude.1.md 
        
