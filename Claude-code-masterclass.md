@@ -1,3 +1,4 @@
 * [Commands, context, tools and hooks](https://github.com/evantk91/Notes/wiki/Command,-context,-tools-and-hooks)
 * [Spec driven development](https://github.com/evantk91/Notes/wiki/Spec-driven-development)
+* MCP server
      
