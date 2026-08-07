@@ -16,3 +16,4 @@
 * `mcp` command
    * lists mcp servers
    * update mcp server settings/avaliable tools
+* Add instructions to CLAUDE.md for using any new MCP server
