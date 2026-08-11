@@ -8,3 +8,4 @@
 
 * Plugins
    * combination of commands, MCP servers, agents, skills
+   * marketplace - catalog of plugins in the form of a json file
