@@ -5,3 +5,6 @@
 * progressive disclosure - skills are only gets added to the context window when it is needed
 * Skills are much better for heavily detailed and specialized repeatable tasks
 * Skills can be broken down into multiple files
+
+* Plugins
+   * combination of commands, MCP servers, agents, skills
