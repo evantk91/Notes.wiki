@@ -2,4 +2,5 @@
 * [Spec driven development](https://github.com/evantk91/Notes/wiki/Spec-driven-development)
 * [MCP Servers](https://github.com/evantk91/Notes/wiki/MCP-servers)
 * Skills and Plugins
+* Agents
      
