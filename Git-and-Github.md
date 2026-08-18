@@ -12,4 +12,6 @@
    * `git diff <hash1> <hash2>` - prints diff between two commits
 * undoing changes
    * `git revert` - undoes previous commit by making a new commit
-   * `git reset` - moves project back to previous commit
+   * `git reset` - moves project back to previous commit, leaves working directory and unstages changes
+   * `git reset --hard` - rewind completely to commit, changes working directory
+   * `git reflog` - notebook of all changes
