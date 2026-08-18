@@ -16,3 +16,5 @@
    * `git reset --hard` - rewind completely to commit, changes working directory
    * `git reflog` - notebook of all changes
 * `.gitignore` - lists files to be ignored by git operations
+* branching
+   * `git branch` - creates new branch
