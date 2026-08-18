@@ -10,3 +10,6 @@
    * `git show <hash>` - commit details
    * `git log --stat` - history with additional details
    * `git diff <hash1> <hash2>` - prints diff between two commits
+* undoing changes
+   * `git revert` - undoes previous commit by making a new commit
+   * `git reset` - moves project back to previous commit
