@@ -15,3 +15,4 @@
    * `git reset` - moves project back to previous commit, leaves working directory and unstages changes
    * `git reset --hard` - rewind completely to commit, changes working directory
    * `git reflog` - notebook of all changes
+* `.gitignore` - lists files to be ignored by git operations
