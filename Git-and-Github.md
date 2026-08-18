@@ -33,3 +33,7 @@
    * `git stash push -u` - stashes untracked files as well  
    * `git stash push -m` - adding a stash message
    * `git stash list` - lists all stored stashes
+* amending changes
+   * `git commit --amend` - instead of creating a new commit you can amend commits
+* shortcuts
+   * `git commit -am` - stages and commits all changes 
