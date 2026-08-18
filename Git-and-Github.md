@@ -5,3 +5,8 @@
    * `git restore --staged <filename>` - removes change from staging area
    * `git restore <filename>` - restore file to last commit
    * `git rm --cached <filename>` - git stops tracking the file
+* commit history
+   * `git log --oneline` - condensed history
+   * `git show <hash>` - commit details
+   * `git log --stat` - history with additional details
+   * `git diff <hash1> <hash2>` - prints diff between two commits
