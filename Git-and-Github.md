@@ -18,3 +18,18 @@
 * `.gitignore` - lists files to be ignored by git operations
 * branching
    * `git branch` - creates new branch
+   * `git switch` - switches branches
+   * `git switch -c <branch-name>` - creates and switches to new branch
+   * `git merge` - brings the feature branch into target history
+   * `git branch -d` - deletes branch
+* different types of merges
+   * merge commit - preserves commit history, causes merge conflict
+   * squash merge (git merge --squash) - squashes into a single commit, cleaner history on main branch
+* merge commands
+   * `git merge --abort` - aborts the merge if you dont want to resolve merge conflict
+* stashing changes
+   * `git stash push` - puts changes into a stash and cleans the working tree
+   * `git stash pop` - takes the changes from the stash
+   * `git stash push -u` - stashes untracked files as well  
+   * `git stash push -m` - adding a stash message
+   * `git stash list` - lists all stored stashes
