@@ -38,4 +38,5 @@
 * shortcuts
    * `git commit -am` - stages and commits all changes
 * Github
-   *  
+   * issues - track anything that needs attention
+   * branches can be made linked to a specific issue
