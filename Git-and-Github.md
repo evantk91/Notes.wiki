@@ -40,3 +40,4 @@
 * Github
    * issues - track anything that needs attention
    * branches can be made linked to a specific issue
+   * draft PRs
