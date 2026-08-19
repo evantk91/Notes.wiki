@@ -41,3 +41,7 @@
    * issues - track anything that needs attention
    * branches can be made linked to a specific issue
    * draft PRs
+   * rebasing
+      * rebases where local branch diverges from
+      * merge conflicts can be resolved locally
+   * forking
