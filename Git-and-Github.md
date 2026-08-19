@@ -36,4 +36,6 @@
 * amending changes
    * `git commit --amend` - instead of creating a new commit you can amend commits
 * shortcuts
-   * `git commit -am` - stages and commits all changes 
+   * `git commit -am` - stages and commits all changes
+* Github
+   *  
