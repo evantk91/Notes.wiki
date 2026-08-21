@@ -5,3 +5,19 @@
    * **Abstraction** - focus on what it does, not how it works
 * Android Architecture
    * Apps layer -> Application framework -> Android Runtime (ART) and core libraries -> Linux Kernel (Foundation)
+* App Components
+   * Activities
+   * Services
+   * Broadcast Receivers
+   * Content Providers
+* Android Manifest
+   * Application class - app's brain
+      * first class created before any activity
+      * global configuration
+      * app wide setup
+   * intent
+      * communication across apps
+      * launcher intent
+   * permissions
+      * normal permissions
+      * dangerous permissions
