@@ -21,3 +21,4 @@
    * permissions
       * normal permissions
       * dangerous permissions
+* XML layouts
