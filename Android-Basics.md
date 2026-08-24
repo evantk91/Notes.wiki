@@ -21,4 +21,4 @@
    * permissions
       * normal permissions
       * dangerous permissions
-* XML layouts
+* [XML layouts](https://github.com/evantk91/Notes/wiki/XML-layouts)
