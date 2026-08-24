@@ -6,7 +6,7 @@
 * Android Architecture
    * Apps layer -> Application framework -> Android Runtime (ART) and core libraries -> Linux Kernel (Foundation)
 * App Components
-   * Activities
+   * [Activities](https://github.com/evantk91/Notes/wiki/Activities)
    * Services
    * Broadcast Receivers
    * Content Providers
