@@ -37,3 +37,7 @@
          </intent-filter>
       </activity>
       ```
+
+   * this is where up is useful
+      * there may be no back history
+      * up allows for the user to return to the parent
