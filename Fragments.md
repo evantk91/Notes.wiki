@@ -31,7 +31,7 @@
       * starting things that require focus
       * resuming paused operations
 ------------------------------------------------
-When leaving the screen
+* When leaving the screen
    7. onPause - fragment losing focus
       * pausing animations
       * saving temporary state
