@@ -30,8 +30,6 @@
    6. onResume - fragment is interactive
       * starting things that require focus
       * resuming paused operations
-------------------------------------------------
-* When leaving the screen
    7. onPause - fragment losing focus
       * pausing animations
       * saving temporary state
