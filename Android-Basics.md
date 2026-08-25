@@ -22,4 +22,4 @@
       * normal permissions
       * dangerous permissions
 * [XML layouts](https://github.com/evantk91/Notes/wiki/XML-layouts)
-* User Interaction Patterns
+* [User Interaction Patterns](https://github.com/evantk91/Notes/wiki/User-Interaction-Patterns)
