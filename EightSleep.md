@@ -8,9 +8,7 @@ response should be tailored specifically to how its relevant to the role and the
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-* Thanks Denise - really glad to connect
-
-* A quick bit of context: Corey Hodge referred me and speaks really highly of the team. But happy to walk you through my background...
+* Thanks Mackenzie - really glad to connect and happy to walk you through my background...
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
