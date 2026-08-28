@@ -1,2 +1,2 @@
 * [Android Basics](https://github.com/evantk91/Notes/wiki/Android-Basics)
-* MVVM architecture
+* [MVVM Architecture](https://github.com/evantk91/Notes/wiki/Android-Basics)
