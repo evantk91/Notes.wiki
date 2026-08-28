@@ -30,7 +30,7 @@
 SavedStateHandle implementation:
 
 * "Dont keep activities" option in developer options - triggers process death
-* Parcelize annotation
+* **Parcelize** annotation
 
    ```
    @Parcelize data class Movie(
@@ -39,4 +39,16 @@ SavedStateHandle implementation:
      val watched: Boolean = false
    ) : Parcelable
    ```
-* SaveStateHandle is pass into the view model and the state is pulled from the savedStateHandle
+* **SaveStateHandle** is pass into the view model and the state is pulled from the savedStateHandle
+
+   ```
+   class MovieViewModel(private val savedStateHandle: SavedStateHandle) : ViewModel() {
+
+      private val defaultMovies = listOf(
+         Movie(id = 1, title = "The Shawshank Redemption", watched = false)
+      )
+
+      val movies: LiveData<List<Movie>> = savedStateHandle.getLiveData("movies", defaultMovies)
+      ...
+   }
+   ```
