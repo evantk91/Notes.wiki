@@ -1,1 +1,8 @@
-*
+* breaking down the app into a separated architecture makes projects predictable, easy to read and highly resistant to bugs
+* **Unidirectional Data Flow** - state flows down and events flow up
+* **God activity** - single massive class that is responsible for everything
+* **MVC** (model, view, controller) vs **MVP** (model, view, presenter) vs. **MVVM** (model, view, view model)
+* **MVVM**
+   * model - data layer
+   * view - observes UI state, user actions
+   * view model - connects model and views 
