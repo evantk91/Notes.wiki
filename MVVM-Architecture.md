@@ -7,13 +7,3 @@
    * view - observes UI state, user actions
    * [View Model](https://github.com/evantk91/Notes/wiki/View-Model) - connects model and views
 * State management 
-* Remote vs Local state
-   * **Remote state** - data originating outside application
-      * asynchronous
-      * shared
-      * cached
-      * remote data ages
-   * **Local state** - completely lives in application
-      * synchronous
-      * predictable
-      * fast
