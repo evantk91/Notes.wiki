@@ -8,3 +8,20 @@
       * synchronous
       * predictable
       * fast
+* Proper state management is about categorizing an app's memory and selecting the most efficient preservation method
+* Two types of state
+   * Application state - source of truth for the app
+   * UI state - transient and governed by UI logic
+* Three tiers of state lifetime
+   * ephemeral
+   * configuration-aware
+   * persistent
+* **State hoisting** - elevating state to a common ancestor like a view model
+   * only state that needs to be shared or needs to outlive component should be hoisted
+* **SaveStateHandle** - extends view model to survive process death
+   * automatically serializes map when application stops and restores it upon recreation
+* Selecting the right mechanism
+   1. **Does it need to survive navigation?** if no local component state
+   2. **Does it need to survive rotation?** if yes, use view model
+   3. **Does it need to survive system-initiated process death?** Use SavedStateHandle
+   4. **Does it need to survive explicit user dismissal?** Use persistant storage
