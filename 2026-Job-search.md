@@ -3,4 +3,4 @@
 * [Research on Training Peaks](https://github.com/evantk91/Notes/wiki/Research-on-TrainingPerks)
 * [text](url)
 * [Klaviyo](https://github.com/evantk91/Notes/wiki/Klaviyo-blurb)
-* EightSleep
+* [EightSleep](https://github.com/evantk91/Notes/wiki/EightSleep)
