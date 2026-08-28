@@ -27,6 +27,8 @@
    4. **Does it need to survive explicit user dismissal?** Use persistant storage
 
 ------------------------------
+SavedStateHandle implementation:
+
 * "Dont keep activities" option in developer options - triggers process death
 * Parcelize annotation
 
@@ -37,3 +39,4 @@
      val watched: Boolean = false
    ) : Parcelable
    ```
+* SaveStateHandle is pass into the view model and the state is pulled from the savedStateHandle
