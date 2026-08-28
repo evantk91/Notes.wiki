@@ -6,4 +6,4 @@
    * model - data layer
    * view - observes UI state, user actions
    * [View Model](https://github.com/evantk91/Notes/wiki/View-Model) - connects model and views
-* State management 
+* [State management](https://github.com/evantk91/Notes/wiki/State-management) 
