@@ -5,4 +5,4 @@
 * **MVVM**
    * model - data layer
    * view - observes UI state, user actions
-   * view model - connects model and views 
+   * [View Model](https://github.com/evantk91/Notes/wiki/View-Model) - connects model and views 
