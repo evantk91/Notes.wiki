@@ -25,3 +25,15 @@
    2. **Does it need to survive rotation?** if yes, use view model
    3. **Does it need to survive system-initiated process death?** Use SavedStateHandle
    4. **Does it need to survive explicit user dismissal?** Use persistant storage
+
+------------------------------
+* "Dont keep activities" option in developer options - triggers process death
+* Parcelize annotation
+
+   ```
+   @Parcelize data class Movie(
+     val id: Int,
+     val title: String,
+     val watched: Boolean = false
+   ) : Parcelable
+   ```
