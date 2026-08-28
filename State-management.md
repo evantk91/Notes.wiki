@@ -52,3 +52,14 @@ SavedStateHandle implementation:
       ...
    }
    ```
+* we save values to the savedStateHandle using 
+
+   ```
+   savedStateHandle["movies"]
+   ```
+
+* Use the viewModels delegate which automatically provides SaveStateHandle to view model constructor
+
+   ```
+   private val viewModel: MovieViewModel by viewModels()
+   ```
