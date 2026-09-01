@@ -7,4 +7,4 @@
    * view - observes UI state, user actions
    * [View Model](https://github.com/evantk91/Notes/wiki/View-Model) - connects model and views
 * [State management](https://github.com/evantk91/Notes/wiki/State-management)
-* Navigation component 
+* [Navigation Component](https://github.com/evantk91/Notes/wiki/Navigation-component) 
