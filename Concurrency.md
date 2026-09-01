@@ -18,3 +18,10 @@
      * structured concurrency - coroutine never outlives its scope, parent jobs can have child jobs
   * launched in **coroutine scope** built into activity and fragments
   * error is propagated to handle in one central place
+
+* Implementation:
+  * `viewModelScope.launch` to start coroutines
+  * `withContext(Dispatchers.IO)` to perform network and database work
+  * `async/await` is used to run multiple operations in parallel
+  * `Job` reference is used for tracking and storing a coroutine
+  * `ensureActive()` is used for cooperative cancellation and handling `CancellationExceptions`
