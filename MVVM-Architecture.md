@@ -8,4 +8,4 @@
    * [View Model](https://github.com/evantk91/Notes/wiki/View-Model) - connects model and views
 * [State management](https://github.com/evantk91/Notes/wiki/State-management)
 * [Navigation Component](https://github.com/evantk91/Notes/wiki/Navigation-component)
-* Authentication 
+* [Authentication](https://github.com/evantk91/Notes/wiki/Android-%E2%80%90-Authentication) 
