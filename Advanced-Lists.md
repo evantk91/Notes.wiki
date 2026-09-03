@@ -11,5 +11,5 @@
    * **ListAdapter** solves this issue by using **DiffUtil.ItemCallback**
       * DiffUtil.ItemCallback implements a comparison function that compares the old and new items
       * ListAdapter internally runs the calculation on a background thread
-      * when submitList is called with a new list, the adapter computes the minimum number of insertions, removals and changes needed to transform the old list to the new list and displatches only the targeted updates on the main thread
+      * when **submitList** is called with a new list, the adapter computes the minimum number of insertions, removals and changes needed to transform the old list to the new list and displatches only the targeted updates on the main thread
       * this avoids the full redraw of the visible items
