@@ -12,4 +12,4 @@
 * [Concurrency](https://github.com/evantk91/Notes/wiki/Concurrency)
 * [Repository Pattern](https://github.com/evantk91/Notes/wiki/Repository-Pattern)
 * Databases
-* Advanced Lists
+* [Advanced Lists](https://github.com/evantk91/Notes/wiki/Advanced-Lists)
