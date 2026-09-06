@@ -14,3 +14,4 @@
 * Databases
 * [Advanced Lists](https://github.com/evantk91/Notes/wiki/Advanced-Lists)
 * [Validation](https://github.com/evantk91/Notes/wiki/Validation)
+* Error Handling 
