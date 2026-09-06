@@ -13,3 +13,4 @@
 * [Repository Pattern](https://github.com/evantk91/Notes/wiki/Repository-Pattern)
 * Databases
 * [Advanced Lists](https://github.com/evantk91/Notes/wiki/Advanced-Lists)
+* Validation
