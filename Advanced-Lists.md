@@ -16,8 +16,35 @@
 -------------------------------
 * **Compose Lists**
    * declarative approach
-   * **LazyColumn** and **LazyRow** - automatically manages view recycling, track visible items, handles item diffing, and provides overscroll effects
+   * **lazy**
+      * only items currently visible are composed
+      * performant for large datasets
+   * **LazyColumn** and **LazyRow**
+      * LazyColumn for vertically scrolling list
+      * LazyRow for horizontally scrolling list
+      * automatically manages view recycling, track visible items, handles item diffing, and provides overscroll effects
    * less boilerplate code
-   * **lazy** - only items currently visible are composed
-   * state is the core mechanism used to trigger UI updates
-   * the lazy component actively observes the state and recomposes
+     * state is the core mechanism used to trigger UI updates
+   * the lazy component actively observes the state and **recomposes**
+   * implementation:
+     * Defining content - use items to generate a list from a dataset
+
+        ```
+        LazyColumn {
+           items(myDataset) { item ->
+              ItemComposable(data = item)
+           }
+        }
+        ```
+     * Optimizing performance - provides a stable unique key for each item to allow for tracking recompositions
+
+        ```
+        LazyColumn {
+           items(
+              items = myDataset,
+              key = { item -> item.id }
+           ) { item ->
+              ItemComposable(data = item)
+           }
+        }
+        ```
