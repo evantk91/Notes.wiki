@@ -13,3 +13,11 @@
       * ListAdapter internally runs the calculation on a background thread
       * when **submitList** is called with a new list, the adapter computes the minimum number of insertions, removals and changes needed to transform the old list to the new list and displatches only the targeted updates on the main thread
       * this avoids the full redraw of the visible items
+-------------------------------
+* **Compose Lists**
+   * declarative approach
+   * **LazyColumn** and **LazyRow** - automatically manages view recycling, track visible items, handles item diffing, and provides overscroll effects
+   * less boilerplate code
+   * **lazy** - only items currently visible are composed
+   * state is the core mechanism used to trigger UI updates
+   * the lazy component actively observes the state and recomposes
