@@ -67,3 +67,4 @@
       }
    }
    ```
+   * Inside a box you can plave items in nie different positions: `TopStart`, `TopCenter`, `TopEnd`, `CenterStart`, `Center`, `CenterEnd`, `BottomStart`, `BottomCenter`, `BottomEnd`
