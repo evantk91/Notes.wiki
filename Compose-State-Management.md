@@ -1,5 +1,5 @@
-* Recompostion - automatically updates screen when state changes
-* State hoisting - move state up to the parent component and pass state down to the children
+* **Recompostion** - automatically updates screen when state changes
+* **State hoisting** - move state up to the parent component and pass state down to the children
 
    ```
    @Composable
@@ -27,7 +27,7 @@
    ```
    * `mutableStateOf` - indicates data that triggers UI updates
    * `remember` - teels compose to keep the value across recompositions
-* stateless composable - gets state from parent, reusable across screens
+* **stateless composable** - gets state from parent, reusable across screens
  
    ```
    @Composable
