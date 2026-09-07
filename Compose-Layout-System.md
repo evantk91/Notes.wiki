@@ -26,3 +26,22 @@
    * `Modifier.padding` - adds padding around all content
    * `verticalArrangement = Arrangement.spacedBy(16.dp)` - adds space between each child inside the Column
    * `weight(1f)` - take all remaining space inside the column
+
+* Build toolbar using a Row
+
+   ```
+   @Composable
+   fun CustomToolbar() {
+      Row(
+         modifier = Modifier.fillMaxWidth().padding(8.dp),
+         verticalAlignment = Alignment.CenterVertically,
+         horizontalArrangement = Arrangement.SpaceBetween
+      ) {
+         IconButton(onClick = { }) { / *Menu icon* / }
+
+         Text(text = "Dashboard")
+
+         IconButton(onClick = { }) { / *Profile icon* / }
+      }
+   }
+   ```
