@@ -28,3 +28,4 @@
          }
       }
       ```
+   * **modifier** is used to change how a composable looks or behaves
