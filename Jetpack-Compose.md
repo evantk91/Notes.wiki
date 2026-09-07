@@ -7,3 +7,24 @@
       * composition
       * layout
       * drawing
+* Implementation:
+   * annotate with `@Compose`
+   * capitalize the name
+
+      ```
+      @Composable
+      fun GreetingCard(name: String) {
+         Column(
+            modifier = Modifier.padding(24.dp)
+         ) {
+            Text(
+               text = "Hello,",
+               color = MaterialTheme.colorScheme.primary
+            )
+            Text(
+               text = name,
+               style = MaterialTheme.typography.headlineMedium
+            )
+         }
+      }
+      ```
