@@ -45,3 +45,25 @@
       }
    }
    ```
+* Using a box to layer items on top of each other
+
+   ```
+   @Composable
+   fun StatusBanner() {
+      Box(
+         modifier = Modifier.fillMaxWidth().height(100.dp).padding(16.dp)
+      ) {
+         Icon(
+            imageVector = Icons.Default.Info,
+            contentDescription = null,
+            modifier = Modifier.size(80.dp).align(Alignment.CenterEnd),
+            tint = Color.White.copy(alpha = 0.3f)
+         )
+
+         Column(modifier = Modifier.align(Alignment.CenterStart)) {
+            Text(text = "Welcome Back!")
+            Text(text = "All systems operational")
+         }
+      }
+   }
+   ```
