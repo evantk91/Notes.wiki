@@ -19,6 +19,37 @@
       * `sealed class` - only the classes I list here can be a screen
       * `object` is used when screen does not need any data, `data class` is used when data is passed
 2. Set Up the Central NavHost
+   * NavHost is the main container managing all the screens
+      ```
+      @Composable
+      fun MainApp() {
+         val navController = rememberNavController()
+
+         Scaffold(
+            bottomBar = { BottomNavigationBar(navController, bottomNavItems) }
+         ) { innerPadding ->
+            NavHost(
+               navController = navController,
+               startDestination = Screen.TeamsList,
+               modifier = Modifier.padding(innerPadding)
+            ) {
+               composable<Screen.TeamsList> { TeamsScreen(navController) }
+
+               composable<Screen.TeamDetail> { backStackEntry ->
+                  val detail: Screen.TeamDetail = backStackEntry.toRoute()
+                  TeamDetailScreen(navController, detail.teamId)
+               }
+
+               composable<Screen.Standings> { StandingsScreen() }
+            }
+         }
+      }
+      ```
+      * `NavController` is the object that controls navigation
+         * knows which screen is shown
+         * keeps track of the history
+         * performs movement between screens
+      * NavHost is passed the controller, the start destination and any modifiers
 3. Navigate between screens
  
    
