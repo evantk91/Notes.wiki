@@ -49,7 +49,51 @@
          * knows which screen is shown
          * keeps track of the history
          * performs movement between screens
-      * NavHost is passed the controller, the start destination and any modifiers
+      * `NavHost` is passed the controller, the start destination and any modifiers
+      * TeamDetail needs data
+         * `backStackEntry` gives us information about the current navigation event
+         * `backStackEntry.toRoute()` convets this information into the Screen.TeamDetail object
+      
 3. Navigate between screens
+
+   ```
+   @Composable
+   fun TeamsScreen(navController: NavHostController) {
+      LazyColumn {
+         items(MockData.teams) { team ->
+            TeamItem(team) {
+               navController.navigate(Screen.TeamDetail(team.id))
+            }
+         }
+      }
+   }
+   ```
+   * `TeamScreen` receives `navController`
+   * when a user taps a `TeamItem`
+      * creates a new `Screen.TeamDetail` object with the selected team's ID
+      * tells navController to go to that screen
+   * `navController.popBackStack()` - removes current screen from the back stack and returns to the previous one
+
+4. Bottom Navigation Bar
+
+   ```
+   NavigationBarItem(
+      selected = isSelected,
+      onClick = {
+         navController.navigate(item.route) {
+            popUpTo(navController.graph.findStartDestination().id) { saveState = true }
+            launchSingleTop = true
+            restoreState = true
+         }
+      },
+      icon = { Icon(item.icon, contentDescription = null) },
+      label = { Text(item.label) }
+   )
+   ```
+   * `popUpTo(navController.graph.findStartDestination().id) { saveState = true }`
+      * remove all screens from the backstack until we reach the start destination
+      * saves the state of those removed screens
+   * `launchSingleTop = true` - prevents opening of the same screen multiple times
+   * `restoreState = true` - restores the state of the screen we are going to
  
    
