@@ -33,4 +33,5 @@
 * [Compose State Management](https://github.com/evantk91/Notes/wiki/Compose-State-Management)
 * Material 3
 * [Compose Navigation](https://github.com/evantk91/Notes/wiki/Compose-Navigation)
-* Advanced Patterns
+* [Custom Layouts](https://github.com/evantk91/Notes/wiki/Custom-layouts)
+* View models and Compose
