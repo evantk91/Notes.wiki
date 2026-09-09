@@ -23,10 +23,9 @@
    }
    ```
    
-      * `@HiltViewModel` - tells Hilt library that this class is a view model to manage
-      * Hilt will create the view model and provide dependencies
-      * `@Inject constructor(...)` tells Hilt how to build the class
-
+   * `@HiltViewModel` - tells Hilt library that this class is a view model to manage
+   * Hilt will create the view model and provide dependencies
+   * `@Inject constructor(...)` tells Hilt how to build the class
 * **StateFlow**
    * special kind of data stream that always has a current value
    * when you collect a state flow, you get the current value then get new values every time state changes
