@@ -1,3 +1,4 @@
+* Some tasks may take a long time and need to be guaranteed
 * Background tasks fall into three categories
    * immediate
    * long running - music playback or navigation
@@ -11,3 +12,5 @@
    * **WorkRequest** - defines how and when
    * **WorkManager** - service that schedules the work
 * Work moves through states: enqueued -> running -> success, failure or retry
+-------------------------------------
+Implementation:
