@@ -37,3 +37,4 @@
 * [View Models and Compose](https://github.com/evantk91/Notes/wiki/View-Models-and-Compose)
 * [Lazy Layouts](https://github.com/evantk91/Notes/wiki/Lazy-Layouts)
 * [Background Work](https://github.com/evantk91/Notes/wiki/Background-Work)
+* Notifications
