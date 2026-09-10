@@ -35,4 +35,4 @@
 * [Compose Navigation](https://github.com/evantk91/Notes/wiki/Compose-Navigation)
 * [Custom Layouts](https://github.com/evantk91/Notes/wiki/Custom-layouts)
 * [View Models and Compose](https://github.com/evantk91/Notes/wiki/View-Models-and-Compose)
-* Lazy Layouts
+* [Lazy Layouts](https://github.com/evantk91/Notes/wiki/Lazy-Layouts)
