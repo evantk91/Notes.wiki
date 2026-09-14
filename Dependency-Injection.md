@@ -69,7 +69,68 @@
          ```
          * `@AndroidEntryPoint` - tells Hilt to inject dependencies into this Android class
          * Hilt fills any `@Inject` fields before the Activity starts running
+         * field uses `lateinit var` since the field is set after the object is created
          * For view models, use `@HiltViewModel` instead
+   * injecting into view models
+      * most real apps use view models as the main place for logic
+
+         ```
+         @HiltViewModel
+         class MainViewModel @Inject constructor(
+            private val themePreferences: ThemePreferences
+         ) : ViewModel() {
+
+            fun checkTheme(): Boolean {
+               return themePreferences.isDarkMode()
+            }
+         }
+         ```
+         * view models use **constructor injection**
+
+   * providing external classes with modules
+      * if we need to inject a class that we cannot change, we create a **Hilt module**
+      
+         ```
+         @Module
+         @InstallIn(SingletonComponent::class)
+         object NetworkModule {
+
+            @Provides
+            @Singleton
+            fun provideRetrofit(): Retrofit {
+               return Retrofit.Builder()
+                  .baseUrl("https://api.example.com/")
+                  .build()
+            }
+         }
+         ```
+         * `@Module` - tells Hilt that this object provides dependencies
+         * `@InstallIn(SingletonComponent::class)` - dependencies should be part of Hilt container
+         * `@Provides` - marks function that creates a dependency
+-------------------------------
+Advanced Hilt patterns:
+* Bind an interface to its implementation
+   * We often use interfaces to hide the details of a class
+   * Hilt needs to know about the connection between the interface and the implementation
+   * Hilt module:
+
+      ```
+      @Module
+      @InstallIn(SingletonComponent::class)
+      abstract class DataModule {
+
+         @Binds
+         @Singleton
+         abstract fun bindDataRepository(
+            dataRepositoryImpl: DataRepositoryImpl
+         ): DataRepository
+      }
+      ```
+      * module gives Hilt extra information about how to build dependencies
+      * `@InstallIn` tells Hilt the scope of the module
+      * `@Binds`
+         * connects the interface to its implementation
+         * when asked for a `DataRepository`, give the `DataRepositoryImpl` instead 
 
 
       
