@@ -67,9 +67,9 @@
             }
          }
          ```
-            * `@AndroidEntryPoint` - tells Hilt to inject dependencies into this Android class
-            * Hilt fills any `@Inject` fields before the Activity starts running
-            * For view models, use `@HiltViewModel` instead
+         * `@AndroidEntryPoint` - tells Hilt to inject dependencies into this Android class
+         * Hilt fills any `@Inject` fields before the Activity starts running
+         * For view models, use `@HiltViewModel` instead
 
 
       
