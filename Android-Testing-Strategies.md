@@ -6,3 +6,4 @@
 * Test-driven development
    * use tests to define exactly what your code supposed to do
    * red, green, refactor
+* Test Doubles
