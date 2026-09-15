@@ -14,4 +14,6 @@
 
       // Tests go here...
    }
-   ``` 
+   ```
+   * `@Before` - tells JUnit to run this function before each test
+   * **test isolation** - by creating a new view model before each test, we test in isolation 
