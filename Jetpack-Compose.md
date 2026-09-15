@@ -38,4 +38,4 @@
 * [Lazy Layouts](https://github.com/evantk91/Notes/wiki/Lazy-Layouts)
 * [Background Work](https://github.com/evantk91/Notes/wiki/Background-Work)
 * [Notifications](https://github.com/evantk91/Notes/wiki/Android-Notifications)
-* Dependency Injection
+* [Dependency Injection](https://github.com/evantk91/Notes/wiki/Dependency-Injection)
