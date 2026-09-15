@@ -147,7 +147,42 @@ Advanced Hilt patterns:
       class PublicApiService : ApiService {
          override fun fetchData() = "Public data"
       }
-      ``` 
+      ```
+   
+   * We create special tags called **qualifiers**
+
+      ```
+      @Qualifier
+      @Retention(AnnotationRetention.BINARY)
+      annotation class InternalApi
+
+      @Qualifier
+      @Retention(AnnotationRetention.BINARY)
+      annotation class PublicApi
+      ```
+      * `@Qualifier` - meta-annotation, this is a special tag that helps distinguish between similar dependencies
+      * `@Retention(AnnotationRetention.BINARY)` - controls when the annotation is kept
+      * `annotation class` - class used only as a label
+
+   * provide dependencies using @Provides
+      * API classes come from external library
+
+         ```
+         @Module
+         @InstallIn(SingletonComponent::class)
+         object NetworkModule {
+
+            @InternalApi
+            @Provides
+            @Singleton
+            fun provideInternalApi(): ApiService = InternalApiService()
+
+            @PublicApi
+            @Provides
+            @Singleton
+            fun providePublicApi(): ApiService = PublicApiService()
+         }
+         ```  
 
 
       
