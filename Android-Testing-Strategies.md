@@ -7,4 +7,4 @@
    * use tests to define exactly what your code supposed to do
    * red, green, refactor
 * [Test Doubles](https://github.com/evantk91/Notes/wiki/Test-Doubles)
-* UI testing
+* [UI testing](https://github.com/evantk91/Notes/wiki/UI-testing)
