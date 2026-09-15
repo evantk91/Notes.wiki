@@ -108,7 +108,7 @@
          * `@InstallIn(SingletonComponent::class)` - dependencies should be part of Hilt container
          * `@Provides` - marks function that creates a dependency
 -------------------------------
-Advanced Hilt patterns:
+**Advanced Hilt patterns:**
 * Bind an interface to its implementation
    * We often use interfaces to hide the details of a class
    * Hilt needs to know about the **connection** between the interface and the implementation
@@ -189,6 +189,18 @@ Advanced Hilt patterns:
          * we can set up complex objects with many parameters
       * qualifier marks the functions so Hilt can tell them apart
       * `@Singleton` - create object only once and reuse it everywhere          
+* Inject with correct qualifier
+   * here we update to annotate the api service with the qualifier
+
+      ```
+      @Singleton
+      class DataRepositoryImpl @Inject constructor(
+         @PublicApi private val apiService: ApiService
+      ) : DataRepository {
+
+         override fun getMessage() = "Repository says: ${apiService.fetchData()}"
+      }
+      ```
 
 
       
