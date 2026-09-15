@@ -16,3 +16,4 @@
       Text("Login")
    }
    ```
+   * test tags add information to the semantics tree
