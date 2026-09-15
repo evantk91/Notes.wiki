@@ -47,3 +47,9 @@
       assertEquals(2, fakeDatabase.getAllUsers().size)
    }
    ```
+   
+   * TestApi(users) is a mocked API services that alays returns the list we give it
+* When to use mocks over fakes
+   * when an interface has many methods and you only use one or two in a test
+   * when you only care about whether a method was called, not the final state
+   * when making a fake would be very complex
