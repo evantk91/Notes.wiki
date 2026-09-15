@@ -111,7 +111,7 @@
 Advanced Hilt patterns:
 * Bind an interface to its implementation
    * We often use interfaces to hide the details of a class
-   * Hilt needs to know about the connection between the interface and the implementation
+   * Hilt needs to know about the **connection** between the interface and the implementation
    * Hilt module:
 
       ```
@@ -130,7 +130,24 @@ Advanced Hilt patterns:
       * `@InstallIn` tells Hilt the scope of the module
       * `@Binds`
          * connects the interface to its implementation
-         * when asked for a `DataRepository`, give the `DataRepositoryImpl` instead 
+         * when asked for a `DataRepository`, give the `DataRepositoryImpl` instead
+* create qualifier annotations
+   * when two implementations share the same interface
+   * Hilt does not know which to provide
+ 
+      ```
+      interface ApiService {
+         fun fetchData(): String
+      }
+
+      class InternalApiService : ApiService {
+         override fun fetchData() = "Internal data"
+      }
+
+      class PublicApiService : ApiService {
+         override fun fetchData() = "Public data"
+      }
+      ``` 
 
 
       
