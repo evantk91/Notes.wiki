@@ -164,25 +164,31 @@ Advanced Hilt patterns:
       * `@Retention(AnnotationRetention.BINARY)` - controls when the annotation is kept
       * `annotation class` - class used only as a label
 
-   * provide dependencies using @Provides
-      * API classes come from external library
+* provide dependencies using @Provides
+   * API classes come from external library
 
-         ```
-         @Module
-         @InstallIn(SingletonComponent::class)
-         object NetworkModule {
+      ```
+      @Module
+      @InstallIn(SingletonComponent::class)
+      object NetworkModule {
 
-            @InternalApi
-            @Provides
-            @Singleton
-            fun provideInternalApi(): ApiService = InternalApiService()
+         @InternalApi
+         @Provides
+         @Singleton
+         fun provideInternalApi(): ApiService = InternalApiService()
 
-            @PublicApi
-            @Provides
-            @Singleton
-            fun providePublicApi(): ApiService = PublicApiService()
-         }
-         ```  
+         @PublicApi
+         @Provides
+         @Singleton
+         fun providePublicApi(): ApiService = PublicApiService()
+      }
+      ```
+      * use object here since methods are not abstract
+      * `@Provides` 
+         * tells Hilt what to inject using creation code
+         * we can set up complex objects with many parameters
+      * qualifier marks the functions so Hilt can tell them apart
+      * `@Singleton` - create object only once and reuse it everywhere          
 
 
       
