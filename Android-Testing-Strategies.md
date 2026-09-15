@@ -8,3 +8,4 @@
    * red, green, refactor
 * [Test Doubles](https://github.com/evantk91/Notes/wiki/Test-Doubles)
 * [UI testing](https://github.com/evantk91/Notes/wiki/UI-testing)
+* Advanced testing
