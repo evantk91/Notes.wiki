@@ -16,4 +16,21 @@
       Text("Login")
    }
    ```
-   * test tags add information to the semantics tree
+   * test tags add information to the semantics tree, which is a hidden layer that describes the UI for tools
+* Set up the test class
+
+   ```
+   @HiltAndroidTest
+   class LoginScreenTest {
+
+      @get:Rule(order = 0)
+      val hiltRule = HiltAndroidRule(this)
+
+      @get:Rule(order = 1)
+      val composeTestRule = createAndroidComposeRule<MainActivity>()
+
+      // Tests...
+   }
+   ```
+   * `@HiltAndroidTest` - tells Hilt to create a special test version of the dependency graph
+   * `HiltAndroidRule` - JUnit rule that initializes Hilt before each test
