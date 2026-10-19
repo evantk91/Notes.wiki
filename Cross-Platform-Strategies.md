@@ -1,0 +1,13 @@
+* Three dominant frameworks
+   * React Native
+      * uses Javascript and relies on a software "bridge"
+      * fastest path for teams with web dev experience looking to launch a MVP
+   * Flutter
+      * bypasses native components entirely
+      * uses SKIA graphics engine to draw a completely custom UI
+   * Kotlin Multiplatform 
+      * share the app's business logic while plugging that logic into native UI toolkits
+* Evaluation criteria
+   * performance - compiled approaches (KMP, flutter) are more performant
+   * platform API access - KMP provides direct line to native hardware APIs
+   * team skills - RN leverages existing web developers, KMP leverages native experience
