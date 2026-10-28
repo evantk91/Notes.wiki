@@ -3,3 +3,5 @@
 * [Jetpack Compose](https://github.com/evantk91/Notes/wiki/Jetpack-Compose)
 * [Android Testing Strategies](https://github.com/evantk91/Notes/wiki/Android-Testing-Strategies)
 * [Advanced Android Concepts](https://github.com/evantk91/Notes/wiki/Advanced-Android-Concepts)
+* Kotlin Multiplatform
+* Responsive Design
