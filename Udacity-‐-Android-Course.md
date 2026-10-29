@@ -4,4 +4,4 @@
 * [Android Testing Strategies](https://github.com/evantk91/Notes/wiki/Android-Testing-Strategies)
 * [Advanced Android Concepts](https://github.com/evantk91/Notes/wiki/Advanced-Android-Concepts)
 * [Kotlin Multiplatform](https://github.com/evantk91/Notes/wiki/Kotlin-Multiplatform)
-* Responsive Design
+* [Responsive Design](https://github.com/evantk91/Notes/wiki/Android-%E2%80%90-Responsive-Design)
