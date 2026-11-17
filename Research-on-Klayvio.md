@@ -1,4 +1,4 @@
-* Thanks Brian - really glad to connect
+* Thanks Ciaran - really glad to connect
 
 * A quick bit of context: Sam Cao referred me and we used to work together at Iterable. But happy to walk you through my background...
 -----------------------------------------
