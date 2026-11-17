@@ -27,6 +27,8 @@ Two reasons.
 
 * The posting mentions greenfield work like mobile inbox and being willing to grow beyond Android into iOS, backend, and web. At Iterable I deliberately worked across all of those surfaces rather than staying in one lane, and that's how I like to operate. The chance to keep doing that on a team that explicitly values high ownership is a strong fit.
 
+* I also love the challenge of working on a breadth of use cases across a variety of different customers
+
 3. Why did you leave Iterable?
 -------------------------------------
 * My role was eliminated in May as part of a restructuring, not due to performance
