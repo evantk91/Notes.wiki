@@ -21,7 +21,7 @@ Two reasons.
 
 * First, the domain overlap is unusual — I've spent years on exactly this problem: mobile SDKs as the integration layer that external engineering teams build against, plus the in-app messaging products that sit on top of them. 
 
-* That's the core of what the Mobile App Growth team owns, so I'd be productive quickly. 
+* That's the core of what the Mobile team owns, so I'd be productive quickly. 
 
 * Second, I'm drawn to the breadth. 
 
