@@ -18,10 +18,19 @@
 * I started out as a mechanical engineer, so building software that drives real hardware appeals to me.
 * I miss seeing my work show up in something physical, and this job brings my SDK experience and my engineering background together.
 * Brother has been around for 115+ years and invests in its people. The teaching side of this role is where I want to grow next.
+
 -----------------------------------------------------------
 3. Why did you leave Iterable?
------------------------------------------------------------
+-------------------------------------
+* My role was eliminated in May as part of a restructuring, not due to performance
 
+* It was a strong five years and I am proud of what I contributed
+
+* It gave me room to be intentional about what I want next rather than jumping at the nearest thing
+
+* That is what got me focused on roles like this one
+
+* Brother role stood out, because the domain and the team's scope line up so closely with what I do best
 
 
 
