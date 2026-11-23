@@ -14,9 +14,14 @@
 --------------------------------------------------------
 2. Why Brother?
 --------------------------------------------------------
-
+* I've spent five years building SDKs that other companies' engineers build on, and Brother's mobile printing SDK is the same kind of work.
+* I started out as a mechanical engineer, so building software that drives real hardware appeals to me.
+* I miss seeing my work show up in something physical, and this job brings my SDK experience and my engineering background together.
+* Brother has been around for 115+ years and invests in its people. The teaching side of this role is where I want to grow next.
+-----------------------------------------------------------
 3. Why did you leave Iterable?
---------------------------------------------------------
+-----------------------------------------------------------
+
 
 
 
