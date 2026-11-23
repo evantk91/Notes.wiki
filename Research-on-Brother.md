@@ -32,7 +32,14 @@
 
 * Brother role stood out, because the domain and the team's scope line up so closely with what I do best
 
+--------------------------------------------------------------------------------------------
+6. How do you use AI in your work?
+--------------------------------------------------------------------------------------------
+* It's core to how I build. I use Cursor and Claude Code as my primary environments — agent-driven, not just chat — for implementation, refactoring, and test generation across production code. 
 
+* I lean on spec-driven development: I define the contract and let agents implement against it, which is a natural extension of designing public SDK APIs for external consumers, since you're already thinking in terms of clear contracts. 
+
+* I've also been exploring MCP tooling for connecting agents to external systems. It lets me credibly own more surface area, which I noticed is exactly how the posting frames the role.
 
 Questions for the recruiter:
 
