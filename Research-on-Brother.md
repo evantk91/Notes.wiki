@@ -14,3 +14,16 @@
 --------------------------------------------------------
 2. Why Brother?
 --------------------------------------------------------
+
+3. Why did you leave Iterable?
+--------------------------------------------------------
+
+
+
+Questions for the recruiter:
+
+1.  Does this role sit in the Westminster, CO office?
+2.  Which SDK platforms is the team focused on right now, and what is the C# used for?
+3.  How is the role split between building the SDK and supporting customers directly?
+4.  The posting mentions a "parent dev team." Is that Brother Industries in Japan, and how does collaboration work across time zones?
+5.  What does the interview process look like after this call?
